@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2285",
-    "scraped_at": "2026-11-30T01:00:53.970Z",
+    "scraped_at": "2026-11-30T01:01:59.526Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,7 +11,7 @@
     "date": "2026-11-29 17:00:00",
     "roundText": "Alta 9na",
     "currentInningNum": 9,
-    "lastPlayByPlay": "Luis Garcias Jr Elevado de Sacrificio Robo de Base - Tercera Base",
+    "lastPlayByPlay": "Gilberto Jimenez Sencillo y 1 Carrera Impulsada ",
     "counts": {
       "balls": 0,
       "strikes": 0,
@@ -19,14 +19,14 @@
     },
     "base_state": {
       "battingTeam": "awayTeam",
-      "base": 4
+      "base": 2
     },
     "base_runners": {
-      "on1B": false,
+      "on1B": true,
       "on2B": false,
-      "on3B": true,
+      "on3B": false,
       "runners": 1,
-      "mask": 4
+      "mask": 2
     },
     "betting": {
       "moneyline": {
@@ -53,8 +53,8 @@
         "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/d8b8a0a312b685f33e63d453b0d2db83.png",
         "permalink": "/equipo/gigantes-del-cibao",
         "totals": {
-          "R": 6,
-          "H": 8,
+          "R": 7,
+          "H": 9,
           "E": 0,
           "H2": 6
         },
@@ -322,15 +322,15 @@
         },
         {
           "num": 9,
-          "away": 0,
+          "away": 1,
           "home": 0
         }
       ],
       "extras": false,
       "totals": {
         "away": {
-          "R": 6,
-          "H": 8,
+          "R": 7,
+          "H": 9,
           "E": 0
         },
         "home": {
@@ -375,7 +375,7 @@
           },
           {
             "num": 9,
-            "R": 6
+            "R": 7
           }
         ],
         "home": [
@@ -1091,10 +1091,17 @@
           },
           {
             "reference_id": "20815-1-81",
-            "text": "Gilberto Jimenez al bate",
+            "text": "Gilberto Jimenez Sencillo y 1 Carrera Impulsada ",
+            "scored": true,
+            "is_primary": true,
+            "ts": 1796000477
+          },
+          {
+            "reference_id": "20815-1-82",
+            "text": "Nomar Mazara al bate",
             "scored": false,
             "is_primary": true,
-            "ts": 1796000376
+            "ts": 1796000483
           }
         ]
       }
@@ -1216,8 +1223,8 @@
         "num": 9,
         "half": "top",
         "label": "Alta 9na",
-        "total_plays": 4,
-        "scoring_plays": 0
+        "total_plays": 5,
+        "scoring_plays": 1
       }
     ],
     "innings_raw": [
@@ -1281,7 +1288,7 @@
         "num": 9,
         "part": 1,
         "is_last": 1,
-        "awayTeamRuns": 0,
+        "awayTeamRuns": 1,
         "homeTeamRuns": 0
       }
     ],
