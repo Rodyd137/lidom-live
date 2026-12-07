@@ -1,13 +1,13 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2297",
-    "scraped_at": "2026-12-07T10:02:51.819Z",
+    "scraped_at": "2026-12-07T23:47:14.180Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
     "id": 2297,
     "season_id": 23,
-    "status": 1,
+    "status": 4,
     "date": "2026-12-07 19:30:00",
     "roundText": "Alta 1ra",
     "currentInningNum": 1,
@@ -40,9 +40,9 @@
       "over_under": null
     },
     "pitchers": {
-      "winning": null,
-      "losing": null,
-      "save": null
+      "winning": "",
+      "losing": "",
+      "save": ""
     },
     "teams": {
       "away": {
@@ -59,9 +59,9 @@
           "H2": 0
         },
         "probables": {
-          "pitcher": null,
-          "era": null,
-          "record": null,
+          "pitcher": "",
+          "era": "",
+          "record": "",
           "debut": false
         },
         "players": []
@@ -80,12 +80,112 @@
           "H2": 0
         },
         "probables": {
-          "pitcher": null,
-          "era": null,
-          "record": null,
+          "pitcher": "Albert Abreu",
+          "era": "",
+          "record": "",
           "debut": false
         },
-        "players": []
+        "players": [
+          {
+            "id": 6016,
+            "team_id": 1,
+            "name": "Gustavo Nuñez",
+            "abbreviation": "Gustavo Nuñez",
+            "number": null,
+            "dob": null,
+            "height": "",
+            "image": null,
+            "position": ""
+          },
+          {
+            "id": 6034,
+            "team_id": 1,
+            "name": "C. Adames",
+            "abbreviation": "C. Adames",
+            "number": null,
+            "dob": null,
+            "height": "",
+            "image": null,
+            "position": ""
+          },
+          {
+            "id": 6018,
+            "team_id": 1,
+            "name": "Ramon Hernandez",
+            "abbreviation": "Ramon Hernandez",
+            "number": null,
+            "dob": null,
+            "height": "",
+            "image": null,
+            "position": ""
+          },
+          {
+            "id": 6102,
+            "team_id": 1,
+            "name": "A. Ortiz",
+            "abbreviation": "A. Ortiz",
+            "number": null,
+            "dob": null,
+            "height": "",
+            "image": null,
+            "position": ""
+          },
+          {
+            "id": 6290,
+            "team_id": 1,
+            "name": "Miguel Andujar",
+            "abbreviation": "M. Andujar",
+            "number": null,
+            "dob": null,
+            "height": "",
+            "image": null,
+            "position": ""
+          },
+          {
+            "id": 6216,
+            "team_id": 1,
+            "name": "Bryan Lavastida",
+            "abbreviation": "B. Lavastida",
+            "number": null,
+            "dob": null,
+            "height": "",
+            "image": null,
+            "position": ""
+          },
+          {
+            "id": 6271,
+            "team_id": 1,
+            "name": "Ronny Mauricio",
+            "abbreviation": "R. Mauricio",
+            "number": null,
+            "dob": null,
+            "height": "",
+            "image": null,
+            "position": ""
+          },
+          {
+            "id": 6201,
+            "team_id": 1,
+            "name": "Elier Hernandez",
+            "abbreviation": "E. Hernandez",
+            "number": null,
+            "dob": null,
+            "height": "",
+            "image": null,
+            "position": ""
+          },
+          {
+            "id": 6022,
+            "team_id": 1,
+            "name": "E. Florial",
+            "abbreviation": "E. Florial",
+            "number": null,
+            "dob": null,
+            "height": "",
+            "image": null,
+            "position": ""
+          }
+        ]
       }
     },
     "comment": "",
@@ -300,16 +400,16 @@
       {
         "id": 2296,
         "date": "2026-12-07 19:00:00",
-        "status": 1,
-        "roundText": "Alta 1ra",
+        "status": 2,
+        "roundText": "Baja 2da",
         "awayTeam": {
           "id": 4,
           "name": "Leones",
           "abbr": "LE",
           "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/3657a463e594aec7d83697355ad2e541.png",
           "runs": 0,
-          "hits": 0,
-          "errors": 0,
+          "hits": 1,
+          "errors": 1,
           "permalink": "/equipo/leones-del-escogido"
         },
         "homeTeam": {
@@ -326,8 +426,8 @@
       {
         "id": 2298,
         "date": "2026-12-07 19:30:00",
-        "status": 1,
-        "roundText": "Alta 1ra",
+        "status": 2,
+        "roundText": "Baja 1ra",
         "awayTeam": {
           "id": 3,
           "name": "Aguilas",
@@ -344,7 +444,7 @@
           "abbr": "EO",
           "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/bc83c5669a23ea41ef5f755bfbd50ebd.png",
           "runs": 0,
-          "hits": 0,
+          "hits": 1,
           "errors": 0,
           "permalink": "/equipo/estrellas-orientales"
         }
