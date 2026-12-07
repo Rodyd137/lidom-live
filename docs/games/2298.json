@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2298",
-    "scraped_at": "2026-12-07T23:53:37.277Z",
+    "scraped_at": "2026-12-07T23:54:40.873Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -9,24 +9,24 @@
     "season_id": 23,
     "status": 2,
     "date": "2026-12-07 19:30:00",
-    "roundText": "Baja 1ra",
-    "currentInningNum": 1,
-    "lastPlayByPlay": "David Villar Ponche (K) ",
+    "roundText": "Alta 2da",
+    "currentInningNum": 2,
+    "lastPlayByPlay": "Aderlin Rodríguez Sencillo ",
     "counts": {
-      "balls": 0,
-      "strikes": 0,
-      "outs": 3
+      "balls": 2,
+      "strikes": 1,
+      "outs": 0
     },
     "base_state": {
-      "battingTeam": "homeTeam",
-      "base": 1
+      "battingTeam": "awayTeam",
+      "base": 2
     },
     "base_runners": {
-      "on1B": false,
+      "on1B": true,
       "on2B": false,
       "on3B": false,
-      "runners": 0,
-      "mask": 1
+      "runners": 1,
+      "mask": 2
     },
     "betting": {
       "moneyline": {
@@ -54,7 +54,7 @@
         "permalink": "/equipo/aguilas-cibaenas",
         "totals": {
           "R": 0,
-          "H": 0,
+          "H": 1,
           "E": 0,
           "H2": 0
         },
@@ -92,6 +92,39 @@
             "team_id": 3,
             "name": "Leody Taveras",
             "abbreviation": "L. Taveras",
+            "number": null,
+            "dob": null,
+            "height": "",
+            "image": null,
+            "position": ""
+          },
+          {
+            "id": 6120,
+            "team_id": 3,
+            "name": "Aderlin Rodríguez",
+            "abbreviation": "A. Rodriguez",
+            "number": null,
+            "dob": null,
+            "height": "",
+            "image": null,
+            "position": ""
+          },
+          {
+            "id": 6389,
+            "team_id": 3,
+            "name": "Emmanuel Rodríguez",
+            "abbreviation": "E. Rodríguez",
+            "number": null,
+            "dob": null,
+            "height": "",
+            "image": null,
+            "position": ""
+          },
+          {
+            "id": 6277,
+            "team_id": 3,
+            "name": "Rober Moore",
+            "abbreviation": "R. Moore",
             "number": null,
             "dob": null,
             "height": "",
@@ -231,7 +264,7 @@
       "totals": {
         "away": {
           "R": 0,
-          "H": 0,
+          "H": 1,
           "E": 0
         },
         "home": {
@@ -389,6 +422,27 @@
             "ts": 1796687393
           }
         ]
+      },
+      {
+        "num": 2,
+        "half": "top",
+        "label": "Alta 2da",
+        "plays": [
+          {
+            "reference_id": "20925-1-9",
+            "text": "Aderlin Rodríguez Sencillo ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1796687626
+          },
+          {
+            "reference_id": "20925-1-10",
+            "text": "Emmanuel Rodríguez al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1796687640
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -405,20 +459,27 @@
         "label": "Baja 1ra",
         "total_plays": 5,
         "scoring_plays": 0
+      },
+      {
+        "num": 2,
+        "half": "top",
+        "label": "Alta 2da",
+        "total_plays": 2,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
       {
         "num": 1,
         "part": 2,
-        "is_last": 1,
+        "is_last": 0,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
       },
       {
         "num": 2,
         "part": 1,
-        "is_last": 0,
+        "is_last": 1,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
       },
