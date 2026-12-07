@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2296",
-    "scraped_at": "2026-12-07T23:56:48.865Z",
+    "scraped_at": "2026-12-07T23:57:52.830Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -9,16 +9,16 @@
     "season_id": 23,
     "status": 2,
     "date": "2026-12-07 19:00:00",
-    "roundText": "Baja 2da",
-    "currentInningNum": 2,
-    "lastPlayByPlay": "Noelvi Marte   Out: Rodado al Segunda Base - Primera Base",
+    "roundText": "Alta 3ra",
+    "currentInningNum": 3,
+    "lastPlayByPlay": "Erik Gonzales Ponche (K) ",
     "counts": {
       "balls": 0,
       "strikes": 0,
-      "outs": 3
+      "outs": 2
     },
     "base_state": {
-      "battingTeam": "homeTeam",
+      "battingTeam": "awayTeam",
       "base": 1
     },
     "base_runners": {
@@ -597,6 +597,27 @@
             "ts": 1796687400
           }
         ]
+      },
+      {
+        "num": 3,
+        "half": "top",
+        "label": "Alta 3ra",
+        "plays": [
+          {
+            "reference_id": "20908-1-23",
+            "text": "Victor Robles Out: Línea al Jardinero Izquierdo",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1796687840
+          },
+          {
+            "reference_id": "20908-1-24",
+            "text": "Erik Gonzales Ponche (K) ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1796687868
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -627,6 +648,13 @@
         "label": "Baja 2da",
         "total_plays": 5,
         "scoring_plays": 0
+      },
+      {
+        "num": 3,
+        "half": "top",
+        "label": "Alta 3ra",
+        "total_plays": 2,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
@@ -640,14 +668,14 @@
       {
         "num": 2,
         "part": 2,
-        "is_last": 1,
+        "is_last": 0,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
       },
       {
         "num": 3,
         "part": 1,
-        "is_last": 0,
+        "is_last": 1,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
       },
@@ -725,7 +753,7 @@
         "id": 2298,
         "date": "2026-12-07 19:30:00",
         "status": 2,
-        "roundText": "Alta 2da",
+        "roundText": "Baja 2da",
         "awayTeam": {
           "id": 3,
           "name": "Aguilas",
