@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-08T01:40:10.644Z",
+    "scraped_at": "2026-12-08T01:41:14.585Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -517,12 +517,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 2,
         "status": 2,
         "date": "2026-12-07 19:00:00",
         "part": 2,
-        "lastPlayByPlay": "",
-        "atBat": "Kelvin Gutierrez",
+        "lastPlayByPlay": "Kelvin Gutierrez Base por Bolas ",
+        "atBat": "Yordany de los Santos",
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -566,9 +566,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 2,
+        "balls": 1,
         "outs": 0,
-        "strikes": 1
+        "strikes": 0
       },
       {
         "id": 2297,
@@ -688,9 +688,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 1,
         "outs": 1,
-        "strikes": 0
+        "strikes": 2
       }
     ],
     "upcoming": [
@@ -17386,12 +17386,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 2,
         "status": 2,
         "date": "2026-12-07 19:00:00",
         "part": 2,
-        "lastPlayByPlay": "",
-        "atBat": "Kelvin Gutierrez",
+        "lastPlayByPlay": "Kelvin Gutierrez Base por Bolas ",
+        "atBat": "Yordany de los Santos",
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -17435,9 +17435,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 2,
+        "balls": 1,
         "outs": 0,
-        "strikes": 1
+        "strikes": 0
       },
       {
         "id": 2297,
@@ -17557,9 +17557,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 1,
         "outs": 1,
-        "strikes": 0
+        "strikes": 2
       }
     ],
     "2026-12-08": [
@@ -19884,22 +19884,22 @@
       "date": "2026-12-07 19:00:00",
       "roundText": "Baja 8va",
       "currentInningNum": 8,
-      "lastPlayByPlay": "",
+      "lastPlayByPlay": "Kelvin Gutierrez Base por Bolas ",
       "counts": {
-        "balls": 2,
-        "strikes": 1,
+        "balls": 1,
+        "strikes": 0,
         "outs": 0
       },
       "base_state": {
         "battingTeam": "homeTeam",
-        "base": 1
+        "base": 2
       },
       "base_runners": {
-        "on1B": false,
+        "on1B": true,
         "on2B": false,
         "on3B": false,
-        "runners": 0,
-        "mask": 1
+        "runners": 1,
+        "mask": 2
       },
       "betting": {
         "moneyline": {
@@ -20856,10 +20856,17 @@
           "plays": [
             {
               "reference_id": "20913-2-66",
-              "text": "Kelvin Gutierrez al bate",
+              "text": "Kelvin Gutierrez Base por Bolas ",
               "scored": false,
               "is_primary": true,
-              "ts": 1796693913
+              "ts": 1796694042
+            },
+            {
+              "reference_id": "20913-2-67",
+              "text": "Yordany de los Santos al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1796694046
             }
           ]
         }
@@ -20974,7 +20981,7 @@
           "num": 8,
           "half": "bottom",
           "label": "Baja 8va",
-          "total_plays": 1,
+          "total_plays": 2,
           "scoring_plays": 0
         }
       ],
@@ -22054,8 +22061,8 @@
       "currentInningNum": 6,
       "lastPlayByPlay": "Robinson Cano Ponche (K) ",
       "counts": {
-        "balls": 0,
-        "strikes": 0,
+        "balls": 1,
+        "strikes": 2,
         "outs": 1
       },
       "base_state": {
