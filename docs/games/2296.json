@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2296",
-    "scraped_at": "2026-12-08T00:51:07.569Z",
+    "scraped_at": "2026-12-08T00:52:11.491Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -9,16 +9,16 @@
     "season_id": 23,
     "status": 2,
     "date": "2026-12-07 19:00:00",
-    "roundText": "Alta 5ta",
+    "roundText": "Baja 5ta",
     "currentInningNum": 5,
-    "lastPlayByPlay": "Vidal Brujan  Out: Rodado al Segunda Base - Primera Base",
+    "lastPlayByPlay": "",
     "counts": {
-      "balls": 0,
-      "strikes": 0,
-      "outs": 3
+      "balls": 2,
+      "strikes": 2,
+      "outs": 0
     },
     "base_state": {
-      "battingTeam": "awayTeam",
+      "battingTeam": "homeTeam",
       "base": 1
     },
     "base_runners": {
@@ -59,7 +59,7 @@
           "H2": 4
         },
         "probables": {
-          "pitcher": "Winston Santos",
+          "pitcher": "Juan Mercedes",
           "era": "",
           "record": "",
           "debut": false
@@ -793,6 +793,20 @@
             "ts": 1796690944
           }
         ]
+      },
+      {
+        "num": 5,
+        "half": "bottom",
+        "label": "Baja 5ta",
+        "plays": [
+          {
+            "reference_id": "20910-2-45",
+            "text": "Kelvin Gutierrez al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1796691108
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -858,6 +872,13 @@
         "label": "Alta 5ta",
         "total_plays": 9,
         "scoring_plays": 3
+      },
+      {
+        "num": 5,
+        "half": "bottom",
+        "label": "Baja 5ta",
+        "total_plays": 1,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
@@ -891,7 +912,7 @@
       },
       {
         "num": 5,
-        "part": 1,
+        "part": 2,
         "is_last": 1,
         "awayTeamRuns": 3,
         "homeTeamRuns": 0
