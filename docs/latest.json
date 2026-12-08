@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-08T03:14:02.969Z",
+    "scraped_at": "2026-12-08T03:15:07.119Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -581,16 +581,16 @@
         "base": 1,
         "status": 2,
         "date": "2026-12-07 19:30:00",
-        "part": 2,
-        "lastPlayByPlay": "A. Ortiz  Out: Rodado al Campo Corto - Primera Base",
-        "atBat": null,
+        "part": 1,
+        "lastPlayByPlay": "Felix Reyes Ponche (K) ",
+        "atBat": "Manuel Peña",
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
         "savingPitcher": "",
-        "roundText": "Baja 7ma",
-        "currentInningNum": 7,
-        "battingTeam": "homeTeam",
+        "roundText": "Alta 8va",
+        "currentInningNum": 8,
+        "battingTeam": "awayTeam",
         "adImage": null,
         "adLink": "",
         "banner": "",
@@ -622,13 +622,13 @@
           "runs_half": 4,
           "errors": 1,
           "hits": 7,
-          "pitcher": "Carlos Vargas",
+          "pitcher": "Wander Suero",
           "era": "",
           "debut": 0,
           "record": ""
         },
         "balls": 0,
-        "outs": 3,
+        "outs": 1,
         "strikes": 0
       },
       {
@@ -17451,8 +17451,8 @@
         "status": 2,
         "date": "2026-12-07 19:30:00",
         "part": 1,
-        "lastPlayByPlay": "",
-        "atBat": null,
+        "lastPlayByPlay": "Felix Reyes Ponche (K) ",
+        "atBat": "Manuel Peña",
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -17491,13 +17491,13 @@
           "runs_half": 4,
           "errors": 1,
           "hits": 7,
-          "pitcher": "Carlos Vargas",
+          "pitcher": "Wander Suero",
           "era": "",
           "debut": 0,
           "record": ""
         },
         "balls": 0,
-        "outs": 0,
+        "outs": 1,
         "strikes": 0
       },
       {
@@ -21262,11 +21262,11 @@
       "date": "2026-12-07 19:30:00",
       "roundText": "Alta 8va",
       "currentInningNum": 8,
-      "lastPlayByPlay": "",
+      "lastPlayByPlay": "Felix Reyes Ponche (K) ",
       "counts": {
         "balls": 0,
         "strikes": 0,
-        "outs": 0
+        "outs": 1
       },
       "base_state": {
         "battingTeam": "awayTeam",
@@ -21431,7 +21431,7 @@
             "H2": 4
           },
           "probables": {
-            "pitcher": "Carlos Vargas",
+            "pitcher": "Wander Suero",
             "era": "",
             "record": "",
             "debut": false
@@ -22205,6 +22205,27 @@
               "ts": 1796699418
             }
           ]
+        },
+        {
+          "num": 8,
+          "half": "top",
+          "label": "Alta 8va",
+          "plays": [
+            {
+              "reference_id": "20922-1-62",
+              "text": "Felix Reyes Ponche (K) ",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1796699675
+            },
+            {
+              "reference_id": "20922-1-63",
+              "text": "Manuel Peña al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1796699680
+            }
+          ]
         }
       ],
       "plays_summary_by_inning": [
@@ -22304,6 +22325,13 @@
           "half": "bottom",
           "label": "Baja 7ma",
           "total_plays": 4,
+          "scoring_plays": 0
+        },
+        {
+          "num": 8,
+          "half": "top",
+          "label": "Alta 8va",
+          "total_plays": 2,
           "scoring_plays": 0
         }
       ],
