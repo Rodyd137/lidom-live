@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-08T02:25:04.683Z",
+    "scraped_at": "2026-12-08T02:26:08.969Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -582,8 +582,8 @@
         "status": 2,
         "date": "2026-12-07 19:30:00",
         "part": 2,
-        "lastPlayByPlay": "",
-        "atBat": "A. Ortiz",
+        "lastPlayByPlay": "A. Ortiz Out: Línea al Jardinero Izquierdo",
+        "atBat": "Miguel Andujar",
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -628,8 +628,8 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 0,
-        "strikes": 1
+        "outs": 1,
+        "strikes": 0
       },
       {
         "id": 2298,
@@ -642,16 +642,16 @@
         "base": 1,
         "status": 2,
         "date": "2026-12-07 19:30:00",
-        "part": 2,
-        "lastPlayByPlay": "Leonardo Bernal  Out: Elevado al Jardinero Central",
+        "part": 1,
+        "lastPlayByPlay": "",
         "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
         "savingPitcher": null,
-        "roundText": "Baja 8va",
-        "currentInningNum": 8,
-        "battingTeam": "homeTeam",
+        "roundText": "Alta 9na",
+        "currentInningNum": 9,
+        "battingTeam": "awayTeam",
         "adImage": null,
         "adLink": "",
         "banner": "",
@@ -689,7 +689,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 3,
+        "outs": 0,
         "strikes": 0
       }
     ],
@@ -17451,8 +17451,8 @@
         "status": 2,
         "date": "2026-12-07 19:30:00",
         "part": 2,
-        "lastPlayByPlay": "",
-        "atBat": "A. Ortiz",
+        "lastPlayByPlay": "A. Ortiz Out: Línea al Jardinero Izquierdo",
+        "atBat": "Miguel Andujar",
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -17497,8 +17497,8 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 0,
-        "strikes": 1
+        "outs": 1,
+        "strikes": 0
       },
       {
         "id": 2298,
@@ -21172,7 +21172,7 @@
           "id": 2298,
           "date": "2026-12-07 19:30:00",
           "status": 2,
-          "roundText": "Baja 8va",
+          "roundText": "Alta 9na",
           "awayTeam": {
             "id": 3,
             "name": "Aguilas",
@@ -21262,11 +21262,11 @@
       "date": "2026-12-07 19:30:00",
       "roundText": "Baja 5ta",
       "currentInningNum": 5,
-      "lastPlayByPlay": "",
+      "lastPlayByPlay": "A. Ortiz Out: Línea al Jardinero Izquierdo",
       "counts": {
         "balls": 0,
-        "strikes": 1,
-        "outs": 0
+        "strikes": 0,
+        "outs": 1
       },
       "base_state": {
         "battingTeam": "homeTeam",
@@ -22052,10 +22052,17 @@
           "plays": [
             {
               "reference_id": "20919-2-44",
-              "text": "A. Ortiz al bate",
+              "text": "A. Ortiz Out: Línea al Jardinero Izquierdo",
               "scored": false,
               "is_primary": true,
-              "ts": 1796696616
+              "ts": 1796696734
+            },
+            {
+              "reference_id": "20919-2-45",
+              "text": "Miguel Andujar al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1796696738
             }
           ]
         }
@@ -22128,7 +22135,7 @@
           "num": 5,
           "half": "bottom",
           "label": "Baja 5ta",
-          "total_plays": 1,
+          "total_plays": 2,
           "scoring_plays": 0
         }
       ],
@@ -22228,7 +22235,7 @@
           "id": 2298,
           "date": "2026-12-07 19:30:00",
           "status": 2,
-          "roundText": "Baja 8va",
+          "roundText": "Alta 9na",
           "awayTeam": {
             "id": 3,
             "name": "Aguilas",
@@ -22316,16 +22323,16 @@
       "season_id": 23,
       "status": 2,
       "date": "2026-12-07 19:30:00",
-      "roundText": "Baja 8va",
-      "currentInningNum": 8,
-      "lastPlayByPlay": "Leonardo Bernal  Out: Elevado al Jardinero Central",
+      "roundText": "Alta 9na",
+      "currentInningNum": 9,
+      "lastPlayByPlay": "",
       "counts": {
         "balls": 0,
         "strikes": 0,
-        "outs": 3
+        "outs": 0
       },
       "base_state": {
-        "battingTeam": "homeTeam",
+        "battingTeam": "awayTeam",
         "base": 1
       },
       "base_runners": {
@@ -23514,14 +23521,14 @@
         {
           "num": 8,
           "part": 2,
-          "is_last": 1,
+          "is_last": 0,
           "awayTeamRuns": 0,
           "homeTeamRuns": 0
         },
         {
           "num": 9,
           "part": 1,
-          "is_last": 0,
+          "is_last": 1,
           "awayTeamRuns": 0,
           "homeTeamRuns": 0
         }
