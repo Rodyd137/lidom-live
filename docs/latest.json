@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-08T02:14:23.994Z",
+    "scraped_at": "2026-12-08T02:15:27.885Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -578,12 +578,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 4,
+        "base": 6,
         "status": 2,
         "date": "2026-12-07 19:30:00",
         "part": 1,
-        "lastPlayByPlay": "Rafael Lantigua   Out: Rodado al Lanzador - Primera Base",
-        "atBat": "Ronny Simon",
+        "lastPlayByPlay": "Ronny Simon Base por Bolas ",
+        "atBat": "Thayron Liranzo",
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -594,7 +594,10 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": "",
+        "gameAlert": {
+          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/5a81ade1bc235d3d3edaf9081cba9bdd.png",
+          "text": "Cambio de Lanzador"
+        },
         "awayTeam": {
           "id": 6,
           "name": "Toros",
@@ -627,9 +630,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 3,
+        "balls": 0,
         "outs": 1,
-        "strikes": 1
+        "strikes": 0
       },
       {
         "id": 2298,
@@ -643,7 +646,7 @@
         "status": 2,
         "date": "2026-12-07 19:30:00",
         "part": 1,
-        "lastPlayByPlay": "Emmanuel Rodríguez Ponche (K) ",
+        "lastPlayByPlay": "Rober Moore Out: Elevado al Jardinero Central",
         "atBat": null,
         "comment": "",
         "winningPitcher": null,
@@ -655,10 +658,7 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": {
-          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/5a81ade1bc235d3d3edaf9081cba9bdd.png",
-          "text": "Cambio de Lanzador"
-        },
+        "gameAlert": "",
         "awayTeam": {
           "id": 3,
           "name": "Aguilas",
@@ -692,7 +692,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 1,
+        "outs": 2,
         "strikes": 0
       }
     ],
@@ -17450,12 +17450,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 4,
+        "base": 6,
         "status": 2,
         "date": "2026-12-07 19:30:00",
         "part": 1,
-        "lastPlayByPlay": "Rafael Lantigua   Out: Rodado al Lanzador - Primera Base",
-        "atBat": "Ronny Simon",
+        "lastPlayByPlay": "Ronny Simon Base por Bolas ",
+        "atBat": "Thayron Liranzo",
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -17466,7 +17466,10 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": "",
+        "gameAlert": {
+          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/5a81ade1bc235d3d3edaf9081cba9bdd.png",
+          "text": "Cambio de Lanzador"
+        },
         "awayTeam": {
           "id": 6,
           "name": "Toros",
@@ -17499,9 +17502,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 3,
+        "balls": 0,
         "outs": 1,
-        "strikes": 1
+        "strikes": 0
       },
       {
         "id": 2298,
@@ -17515,7 +17518,7 @@
         "status": 2,
         "date": "2026-12-07 19:30:00",
         "part": 1,
-        "lastPlayByPlay": "Emmanuel Rodríguez Ponche (K) ",
+        "lastPlayByPlay": "Rober Moore Out: Elevado al Jardinero Central",
         "atBat": null,
         "comment": "",
         "winningPitcher": null,
@@ -17527,10 +17530,7 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": {
-          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/5a81ade1bc235d3d3edaf9081cba9bdd.png",
-          "text": "Cambio de Lanzador"
-        },
+        "gameAlert": "",
         "awayTeam": {
           "id": 3,
           "name": "Aguilas",
@@ -17564,7 +17564,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 1,
+        "outs": 2,
         "strikes": 0
       }
     ],
@@ -21268,22 +21268,22 @@
       "date": "2026-12-07 19:30:00",
       "roundText": "Alta 5ta",
       "currentInningNum": 5,
-      "lastPlayByPlay": "Rafael Lantigua   Out: Rodado al Lanzador - Primera Base",
+      "lastPlayByPlay": "Ronny Simon Base por Bolas ",
       "counts": {
-        "balls": 3,
-        "strikes": 1,
+        "balls": 0,
+        "strikes": 0,
         "outs": 1
       },
       "base_state": {
         "battingTeam": "awayTeam",
-        "base": 4
+        "base": 6
       },
       "base_runners": {
-        "on1B": false,
+        "on1B": true,
         "on2B": false,
         "on3B": true,
-        "runners": 1,
-        "mask": 4
+        "runners": 2,
+        "mask": 6
       },
       "betting": {
         "moneyline": {
@@ -22023,10 +22023,17 @@
             },
             {
               "reference_id": "20919-1-40",
-              "text": "Ronny Simon al bate",
+              "text": "Ronny Simon Base por Bolas ",
               "scored": false,
               "is_primary": true,
-              "ts": 1796695936
+              "ts": 1796696086
+            },
+            {
+              "reference_id": "20919-1-41",
+              "text": "Thayron Liranzo al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1796696089
             }
           ]
         }
@@ -22092,7 +22099,7 @@
           "num": 5,
           "half": "top",
           "label": "Alta 5ta",
-          "total_plays": 3,
+          "total_plays": 4,
           "scoring_plays": 0
         }
       ],
@@ -22282,11 +22289,11 @@
       "date": "2026-12-07 19:30:00",
       "roundText": "Alta 8va",
       "currentInningNum": 8,
-      "lastPlayByPlay": "Emmanuel Rodríguez Ponche (K) ",
+      "lastPlayByPlay": "Rober Moore Out: Elevado al Jardinero Central",
       "counts": {
         "balls": 0,
         "strikes": 0,
-        "outs": 1
+        "outs": 2
       },
       "base_state": {
         "battingTeam": "awayTeam",
@@ -23265,6 +23272,13 @@
               "scored": false,
               "is_primary": true,
               "ts": 1796695917
+            },
+            {
+              "reference_id": "20931-1-66",
+              "text": "Rober Moore Out: Elevado al Jardinero Central",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1796696120
             }
           ]
         }
@@ -23372,7 +23386,7 @@
           "num": 8,
           "half": "top",
           "label": "Alta 8va",
-          "total_plays": 1,
+          "total_plays": 2,
           "scoring_plays": 0
         }
       ],
