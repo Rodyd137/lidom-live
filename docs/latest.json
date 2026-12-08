@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-08T02:10:05.525Z",
+    "scraped_at": "2026-12-08T02:11:12.009Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -578,12 +578,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 4,
         "status": 2,
         "date": "2026-12-07 19:30:00",
         "part": 1,
-        "lastPlayByPlay": "",
-        "atBat": "George Valera ",
+        "lastPlayByPlay": "George Valera  Triple! Jardinero Central",
+        "atBat": "Rafael Lantigua ",
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -644,7 +644,7 @@
         "date": "2026-12-07 19:30:00",
         "part": 1,
         "lastPlayByPlay": "",
-        "atBat": null,
+        "atBat": "Emmanuel Rodríguez",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -688,9 +688,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 1,
         "outs": 0,
-        "strikes": 0
+        "strikes": 1
       }
     ],
     "upcoming": [
@@ -17447,12 +17447,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 4,
         "status": 2,
         "date": "2026-12-07 19:30:00",
         "part": 1,
-        "lastPlayByPlay": "",
-        "atBat": "George Valera ",
+        "lastPlayByPlay": "George Valera  Triple! Jardinero Central",
+        "atBat": "Rafael Lantigua ",
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -17513,7 +17513,7 @@
         "date": "2026-12-07 19:30:00",
         "part": 1,
         "lastPlayByPlay": "",
-        "atBat": null,
+        "atBat": "Emmanuel Rodríguez",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -17557,9 +17557,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 1,
         "outs": 0,
-        "strikes": 0
+        "strikes": 1
       }
     ],
     "2026-12-08": [
@@ -21262,7 +21262,7 @@
       "date": "2026-12-07 19:30:00",
       "roundText": "Alta 5ta",
       "currentInningNum": 5,
-      "lastPlayByPlay": "",
+      "lastPlayByPlay": "George Valera  Triple! Jardinero Central",
       "counts": {
         "balls": 0,
         "strikes": 0,
@@ -21270,14 +21270,14 @@
       },
       "base_state": {
         "battingTeam": "awayTeam",
-        "base": 1
+        "base": 4
       },
       "base_runners": {
         "on1B": false,
         "on2B": false,
-        "on3B": false,
-        "runners": 0,
-        "mask": 1
+        "on3B": true,
+        "runners": 1,
+        "mask": 4
       },
       "betting": {
         "moneyline": {
@@ -22003,10 +22003,17 @@
           "plays": [
             {
               "reference_id": "20919-1-38",
-              "text": "George Valera  al bate",
+              "text": "George Valera  Triple! Jardinero Central",
               "scored": false,
               "is_primary": true,
-              "ts": 1796695796
+              "ts": 1796695839
+            },
+            {
+              "reference_id": "20919-1-39",
+              "text": "Rafael Lantigua  al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1796695866
             }
           ]
         }
@@ -22072,7 +22079,7 @@
           "num": 5,
           "half": "top",
           "label": "Alta 5ta",
-          "total_plays": 1,
+          "total_plays": 2,
           "scoring_plays": 0
         }
       ],
@@ -22264,8 +22271,8 @@
       "currentInningNum": 8,
       "lastPlayByPlay": "",
       "counts": {
-        "balls": 0,
-        "strikes": 0,
+        "balls": 1,
+        "strikes": 1,
         "outs": 0
       },
       "base_state": {
@@ -23233,6 +23240,20 @@
               "ts": 1796695686
             }
           ]
+        },
+        {
+          "num": 8,
+          "half": "top",
+          "label": "Alta 8va",
+          "plays": [
+            {
+              "reference_id": "20931-1-65",
+              "text": "Emmanuel Rodríguez al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1796695863
+            }
+          ]
         }
       ],
       "plays_summary_by_inning": [
@@ -23333,6 +23354,13 @@
           "label": "Baja 7ma",
           "total_plays": 6,
           "scoring_plays": 2
+        },
+        {
+          "num": 8,
+          "half": "top",
+          "label": "Alta 8va",
+          "total_plays": 1,
+          "scoring_plays": 0
         }
       ],
       "innings_raw": [
