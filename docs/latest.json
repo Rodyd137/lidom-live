@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-08T00:29:47.193Z",
+    "scraped_at": "2026-12-08T00:30:51.251Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -521,8 +521,8 @@
         "status": 2,
         "date": "2026-12-07 19:00:00",
         "part": 1,
-        "lastPlayByPlay": "",
-        "atBat": null,
+        "lastPlayByPlay": "Miguel Amaya Out: Línea al Tercera Base",
+        "atBat": "Victor Robles",
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -567,7 +567,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 0,
+        "outs": 1,
         "strikes": 0
       },
       {
@@ -582,8 +582,8 @@
         "status": 2,
         "date": "2026-12-07 19:30:00",
         "part": 2,
-        "lastPlayByPlay": "Fernando Tatis Jr Sencillo ",
-        "atBat": "Raimel Tapia",
+        "lastPlayByPlay": "Raimel Tapia Out: Elevado al Jardinero Izquierdo",
+        "atBat": "Marco Luciano ",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -627,9 +627,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 1,
         "outs": 1,
-        "strikes": 0
+        "strikes": 1
       },
       {
         "id": 2297,
@@ -17393,8 +17393,8 @@
         "status": 2,
         "date": "2026-12-07 19:00:00",
         "part": 1,
-        "lastPlayByPlay": "",
-        "atBat": null,
+        "lastPlayByPlay": "Miguel Amaya Out: Línea al Tercera Base",
+        "atBat": "Victor Robles",
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -17439,7 +17439,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 0,
+        "outs": 1,
         "strikes": 0
       },
       {
@@ -17454,8 +17454,8 @@
         "status": 2,
         "date": "2026-12-07 19:30:00",
         "part": 2,
-        "lastPlayByPlay": "Fernando Tatis Jr Sencillo ",
-        "atBat": "Raimel Tapia",
+        "lastPlayByPlay": "Raimel Tapia Out: Elevado al Jardinero Izquierdo",
+        "atBat": "Marco Luciano ",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -17499,9 +17499,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 1,
         "outs": 1,
-        "strikes": 0
+        "strikes": 1
       },
       {
         "id": 2297,
@@ -19890,11 +19890,11 @@
       "date": "2026-12-07 19:00:00",
       "roundText": "Alta 5ta",
       "currentInningNum": 5,
-      "lastPlayByPlay": "",
+      "lastPlayByPlay": "Miguel Amaya Out: Línea al Tercera Base",
       "counts": {
         "balls": 0,
         "strikes": 0,
-        "outs": 0
+        "outs": 1
       },
       "base_state": {
         "battingTeam": "awayTeam",
@@ -20602,6 +20602,27 @@
               "ts": 1796689625
             }
           ]
+        },
+        {
+          "num": 5,
+          "half": "top",
+          "label": "Alta 5ta",
+          "plays": [
+            {
+              "reference_id": "20910-1-37",
+              "text": "Miguel Amaya Out: Línea al Tercera Base",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1796689826
+            },
+            {
+              "reference_id": "20910-1-38",
+              "text": "Victor Robles al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1796689831
+            }
+          ]
         }
       ],
       "plays_summary_by_inning": [
@@ -20659,6 +20680,13 @@
           "half": "bottom",
           "label": "Baja 4ta",
           "total_plays": 3,
+          "scoring_plays": 0
+        },
+        {
+          "num": 5,
+          "half": "top",
+          "label": "Alta 5ta",
+          "total_plays": 2,
           "scoring_plays": 0
         }
       ],
@@ -21354,10 +21382,10 @@
       "date": "2026-12-07 19:30:00",
       "roundText": "Baja 3ra",
       "currentInningNum": 3,
-      "lastPlayByPlay": "Fernando Tatis Jr Sencillo ",
+      "lastPlayByPlay": "Raimel Tapia Out: Elevado al Jardinero Izquierdo",
       "counts": {
-        "balls": 0,
-        "strikes": 0,
+        "balls": 1,
+        "strikes": 1,
         "outs": 1
       },
       "base_state": {
@@ -21997,10 +22025,17 @@
             },
             {
               "reference_id": "20926-2-26",
-              "text": "Raimel Tapia al bate",
+              "text": "Raimel Tapia Out: Elevado al Jardinero Izquierdo",
               "scored": false,
               "is_primary": true,
-              "ts": 1796689619
+              "ts": 1796689787
+            },
+            {
+              "reference_id": "20926-2-27",
+              "text": "Marco Luciano  al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1796689791
             }
           ]
         }
@@ -22045,7 +22080,7 @@
           "num": 3,
           "half": "bottom",
           "label": "Baja 3ra",
-          "total_plays": 2,
+          "total_plays": 3,
           "scoring_plays": 0
         }
       ],

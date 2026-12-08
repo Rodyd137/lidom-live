@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2296",
-    "scraped_at": "2026-12-08T00:29:49.014Z",
+    "scraped_at": "2026-12-08T00:30:52.968Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,11 +11,11 @@
     "date": "2026-12-07 19:00:00",
     "roundText": "Alta 5ta",
     "currentInningNum": 5,
-    "lastPlayByPlay": "",
+    "lastPlayByPlay": "Miguel Amaya Out: Línea al Tercera Base",
     "counts": {
       "balls": 0,
       "strikes": 0,
-      "outs": 0
+      "outs": 1
     },
     "base_state": {
       "battingTeam": "awayTeam",
@@ -723,6 +723,27 @@
             "ts": 1796689625
           }
         ]
+      },
+      {
+        "num": 5,
+        "half": "top",
+        "label": "Alta 5ta",
+        "plays": [
+          {
+            "reference_id": "20910-1-37",
+            "text": "Miguel Amaya Out: Línea al Tercera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1796689826
+          },
+          {
+            "reference_id": "20910-1-38",
+            "text": "Victor Robles al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1796689831
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -780,6 +801,13 @@
         "half": "bottom",
         "label": "Baja 4ta",
         "total_plays": 3,
+        "scoring_plays": 0
+      },
+      {
+        "num": 5,
+        "half": "top",
+        "label": "Alta 5ta",
+        "total_plays": 2,
         "scoring_plays": 0
       }
     ],
