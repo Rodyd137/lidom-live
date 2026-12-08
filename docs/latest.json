@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-08T02:52:45.959Z",
+    "scraped_at": "2026-12-08T02:53:49.824Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -578,12 +578,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 2,
+        "base": 5,
         "status": 2,
         "date": "2026-12-07 19:30:00",
         "part": 1,
-        "lastPlayByPlay": "Ronny Simon Sencillo Jardinero Izquierdo",
-        "atBat": "Thayron Liranzo",
+        "lastPlayByPlay": "Thayron Liranzo Golpeado por Pelota ",
+        "atBat": "Ernesto Martinez",
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -688,9 +688,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 2,
         "outs": 1,
-        "strikes": 1
+        "strikes": 2
       }
     ],
     "upcoming": [
@@ -17447,12 +17447,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 2,
+        "base": 5,
         "status": 2,
         "date": "2026-12-07 19:30:00",
         "part": 1,
-        "lastPlayByPlay": "Ronny Simon Sencillo Jardinero Izquierdo",
-        "atBat": "Thayron Liranzo",
+        "lastPlayByPlay": "Thayron Liranzo Golpeado por Pelota ",
+        "atBat": "Ernesto Martinez",
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -17463,7 +17463,10 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": "",
+        "gameAlert": {
+          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/7736146c2cbfd3ee22e555aada3db41e.png",
+          "text": "Reunión Lomita"
+        },
         "awayTeam": {
           "id": 6,
           "name": "Toros",
@@ -17557,9 +17560,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 2,
         "outs": 1,
-        "strikes": 1
+        "strikes": 2
       }
     ],
     "2026-12-08": [
@@ -21262,7 +21265,7 @@
       "date": "2026-12-07 19:30:00",
       "roundText": "Alta 7ma",
       "currentInningNum": 7,
-      "lastPlayByPlay": "Ronny Simon Sencillo Jardinero Izquierdo",
+      "lastPlayByPlay": "Thayron Liranzo Golpeado por Pelota ",
       "counts": {
         "balls": 0,
         "strikes": 0,
@@ -21270,14 +21273,14 @@
       },
       "base_state": {
         "battingTeam": "awayTeam",
-        "base": 2
+        "base": 5
       },
       "base_runners": {
         "on1B": true,
-        "on2B": false,
+        "on2B": true,
         "on3B": false,
-        "runners": 1,
-        "mask": 2
+        "runners": 2,
+        "mask": 5
       },
       "betting": {
         "moneyline": {
@@ -22157,10 +22160,17 @@
             },
             {
               "reference_id": "20921-1-56",
-              "text": "Thayron Liranzo al bate",
+              "text": "Thayron Liranzo Golpeado por Pelota ",
               "scored": false,
               "is_primary": true,
-              "ts": 1796698351
+              "ts": 1796698399
+            },
+            {
+              "reference_id": "20921-1-57",
+              "text": "Ernesto Martinez al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1796698400
             }
           ]
         }
@@ -22254,7 +22264,7 @@
           "num": 7,
           "half": "top",
           "label": "Alta 7ma",
-          "total_plays": 4,
+          "total_plays": 5,
           "scoring_plays": 0
         }
       ],
@@ -22446,8 +22456,8 @@
       "currentInningNum": 9,
       "lastPlayByPlay": "Raimel Tapia Ponche (K) ",
       "counts": {
-        "balls": 0,
-        "strikes": 1,
+        "balls": 2,
+        "strikes": 2,
         "outs": 1
       },
       "base_state": {
