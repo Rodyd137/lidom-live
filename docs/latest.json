@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-08T01:00:42.005Z",
+    "scraped_at": "2026-12-08T01:01:46.084Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -521,8 +521,8 @@
         "status": 2,
         "date": "2026-12-07 19:00:00",
         "part": 1,
-        "lastPlayByPlay": "",
-        "atBat": "Socrates Brito",
+        "lastPlayByPlay": "Socrates Brito Sencillo Campo Corto - Out Robando Base! - Campo Corto - Segunda Base",
+        "atBat": "Miguel Amaya",
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -568,7 +568,7 @@
         },
         "balls": 0,
         "outs": 1,
-        "strikes": 0
+        "strikes": 1
       },
       {
         "id": 2297,
@@ -583,7 +583,7 @@
         "date": "2026-12-07 19:30:00",
         "part": 2,
         "lastPlayByPlay": "",
-        "atBat": null,
+        "atBat": "A. Ortiz",
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -639,12 +639,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 4,
+        "base": 6,
         "status": 2,
         "date": "2026-12-07 19:30:00",
         "part": 2,
-        "lastPlayByPlay": "Leonardo Bernal   Out: Rodado al Segunda Base - Primera Base",
-        "atBat": "Jorge Mateo",
+        "lastPlayByPlay": "Jorge Mateo Base por Bolas ",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -688,9 +688,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 1,
+        "balls": 0,
         "outs": 2,
-        "strikes": 1
+        "strikes": 0
       }
     ],
     "upcoming": [
@@ -17390,8 +17390,8 @@
         "status": 2,
         "date": "2026-12-07 19:00:00",
         "part": 1,
-        "lastPlayByPlay": "",
-        "atBat": "Socrates Brito",
+        "lastPlayByPlay": "Socrates Brito Sencillo Campo Corto - Out Robando Base! - Campo Corto - Segunda Base",
+        "atBat": "Miguel Amaya",
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -17437,7 +17437,7 @@
         },
         "balls": 0,
         "outs": 1,
-        "strikes": 0
+        "strikes": 1
       },
       {
         "id": 2297,
@@ -17452,7 +17452,7 @@
         "date": "2026-12-07 19:30:00",
         "part": 2,
         "lastPlayByPlay": "",
-        "atBat": null,
+        "atBat": "A. Ortiz",
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -17508,12 +17508,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 4,
+        "base": 6,
         "status": 2,
         "date": "2026-12-07 19:30:00",
         "part": 2,
-        "lastPlayByPlay": "Leonardo Bernal   Out: Rodado al Segunda Base - Primera Base",
-        "atBat": "Jorge Mateo",
+        "lastPlayByPlay": "Jorge Mateo Base por Bolas ",
+        "atBat": "Fernando Tatis Jr",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -17557,9 +17557,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 1,
+        "balls": 0,
         "outs": 2,
-        "strikes": 1
+        "strikes": 0
       }
     ],
     "2026-12-08": [
@@ -19884,10 +19884,10 @@
       "date": "2026-12-07 19:00:00",
       "roundText": "Alta 6ta",
       "currentInningNum": 6,
-      "lastPlayByPlay": "",
+      "lastPlayByPlay": "Socrates Brito Sencillo Campo Corto - Out Robando Base! - Campo Corto - Segunda Base",
       "counts": {
         "balls": 0,
-        "strikes": 0,
+        "strikes": 1,
         "outs": 1
       },
       "base_state": {
@@ -20702,10 +20702,17 @@
           "plays": [
             {
               "reference_id": "20911-1-49",
-              "text": "Socrates Brito al bate",
+              "text": "Socrates Brito Sencillo Campo Corto - Out Robando Base! - Campo Corto - Segunda Base",
               "scored": false,
               "is_primary": true,
-              "ts": 1796691436
+              "ts": 1796691649
+            },
+            {
+              "reference_id": "20911-1-50",
+              "text": "Miguel Amaya al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1796691653
             }
           ]
         }
@@ -20785,7 +20792,7 @@
           "num": 6,
           "half": "top",
           "label": "Alta 6ta",
-          "total_plays": 1,
+          "total_plays": 2,
           "scoring_plays": 0
         }
       ],
@@ -21484,6 +21491,20 @@
               "ts": 1796691545
             }
           ]
+        },
+        {
+          "num": 2,
+          "half": "bottom",
+          "label": "Baja 2da",
+          "plays": [
+            {
+              "reference_id": "20916-2-11",
+              "text": "A. Ortiz al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1796691666
+            }
+          ]
         }
       ],
       "plays_summary_by_inning": [
@@ -21506,6 +21527,13 @@
           "half": "top",
           "label": "Alta 2da",
           "total_plays": 3,
+          "scoring_plays": 0
+        },
+        {
+          "num": 2,
+          "half": "bottom",
+          "label": "Baja 2da",
+          "total_plays": 1,
           "scoring_plays": 0
         }
       ],
@@ -21695,22 +21723,22 @@
       "date": "2026-12-07 19:30:00",
       "roundText": "Baja 4ta",
       "currentInningNum": 4,
-      "lastPlayByPlay": "Leonardo Bernal   Out: Rodado al Segunda Base - Primera Base",
+      "lastPlayByPlay": "Jorge Mateo Base por Bolas ",
       "counts": {
-        "balls": 1,
-        "strikes": 1,
+        "balls": 0,
+        "strikes": 0,
         "outs": 2
       },
       "base_state": {
         "battingTeam": "homeTeam",
-        "base": 4
+        "base": 6
       },
       "base_runners": {
-        "on1B": false,
+        "on1B": true,
         "on2B": false,
         "on3B": true,
-        "runners": 1,
-        "mask": 4
+        "runners": 2,
+        "mask": 6
       },
       "betting": {
         "moneyline": {
@@ -22429,10 +22457,17 @@
             },
             {
               "reference_id": "20927-2-37",
-              "text": "Jorge Mateo al bate",
+              "text": "Jorge Mateo Base por Bolas ",
               "scored": false,
               "is_primary": true,
-              "ts": 1796691517
+              "ts": 1796691667
+            },
+            {
+              "reference_id": "20927-2-38",
+              "text": "Fernando Tatis Jr al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1796691705
             }
           ]
         }
@@ -22491,7 +22526,7 @@
           "num": 4,
           "half": "bottom",
           "label": "Baja 4ta",
-          "total_plays": 4,
+          "total_plays": 5,
           "scoring_plays": 0
         }
       ],
