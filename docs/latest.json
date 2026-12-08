@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-08T02:27:12.754Z",
+    "scraped_at": "2026-12-08T02:28:16.682Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -628,7 +628,7 @@
           "record": ""
         },
         "balls": 1,
-        "outs": 1,
+        "outs": 2,
         "strikes": 1
       },
       {
@@ -644,7 +644,7 @@
         "date": "2026-12-07 19:30:00",
         "part": 1,
         "lastPlayByPlay": "",
-        "atBat": null,
+        "atBat": "Webster Rivas",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -688,9 +688,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 1,
         "outs": 0,
-        "strikes": 0
+        "strikes": 1
       }
     ],
     "upcoming": [
@@ -17451,8 +17451,8 @@
         "status": 2,
         "date": "2026-12-07 19:30:00",
         "part": 2,
-        "lastPlayByPlay": "A. Ortiz Out: Línea al Jardinero Izquierdo",
-        "atBat": "Miguel Andujar",
+        "lastPlayByPlay": "Miguel Andujar Out: Elevado al Receptor",
+        "atBat": null,
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -17497,7 +17497,7 @@
           "record": ""
         },
         "balls": 1,
-        "outs": 1,
+        "outs": 2,
         "strikes": 1
       },
       {
@@ -17513,7 +17513,7 @@
         "date": "2026-12-07 19:30:00",
         "part": 1,
         "lastPlayByPlay": "",
-        "atBat": null,
+        "atBat": "Webster Rivas",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -17557,9 +17557,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 1,
         "outs": 0,
-        "strikes": 0
+        "strikes": 1
       }
     ],
     "2026-12-08": [
@@ -21262,11 +21262,11 @@
       "date": "2026-12-07 19:30:00",
       "roundText": "Baja 5ta",
       "currentInningNum": 5,
-      "lastPlayByPlay": "A. Ortiz Out: Línea al Jardinero Izquierdo",
+      "lastPlayByPlay": "Miguel Andujar Out: Elevado al Receptor",
       "counts": {
         "balls": 1,
         "strikes": 1,
-        "outs": 1
+        "outs": 2
       },
       "base_state": {
         "battingTeam": "homeTeam",
@@ -22059,10 +22059,10 @@
             },
             {
               "reference_id": "20919-2-45",
-              "text": "Miguel Andujar al bate",
+              "text": "Miguel Andujar Out: Elevado al Receptor",
               "scored": false,
               "is_primary": true,
-              "ts": 1796696738
+              "ts": 1796696894
             }
           ]
         }
@@ -22327,8 +22327,8 @@
       "currentInningNum": 9,
       "lastPlayByPlay": "",
       "counts": {
-        "balls": 0,
-        "strikes": 0,
+        "balls": 1,
+        "strikes": 1,
         "outs": 0
       },
       "base_state": {
@@ -23352,6 +23352,20 @@
               "ts": 1796696685
             }
           ]
+        },
+        {
+          "num": 9,
+          "half": "top",
+          "label": "Alta 9na",
+          "plays": [
+            {
+              "reference_id": "20932-1-71",
+              "text": "Webster Rivas al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1796696880
+            }
+          ]
         }
       ],
       "plays_summary_by_inning": [
@@ -23465,6 +23479,13 @@
           "half": "bottom",
           "label": "Baja 8va",
           "total_plays": 3,
+          "scoring_plays": 0
+        },
+        {
+          "num": 9,
+          "half": "top",
+          "label": "Alta 9na",
+          "total_plays": 1,
           "scoring_plays": 0
         }
       ],
