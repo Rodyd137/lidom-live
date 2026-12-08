@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-08T03:00:16.676Z",
+    "scraped_at": "2026-12-08T03:01:20.855Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -578,12 +578,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 2,
         "status": 2,
         "date": "2026-12-07 19:30:00",
         "part": 2,
-        "lastPlayByPlay": "",
-        "atBat": "Gustavo Nuñez",
+        "lastPlayByPlay": "Gustavo Nuñez Sencillo Jardinero Izquierdo",
+        "atBat": "C. Adames",
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -621,13 +621,13 @@
           "runs": 4,
           "runs_half": 4,
           "errors": 1,
-          "hits": 6,
+          "hits": 7,
           "pitcher": "Carlos Vargas",
           "era": "",
           "debut": 0,
           "record": ""
         },
-        "balls": 1,
+        "balls": 0,
         "outs": 0,
         "strikes": 0
       },
@@ -17447,12 +17447,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 2,
         "status": 2,
         "date": "2026-12-07 19:30:00",
         "part": 2,
-        "lastPlayByPlay": "",
-        "atBat": "Gustavo Nuñez",
+        "lastPlayByPlay": "Gustavo Nuñez Sencillo Jardinero Izquierdo",
+        "atBat": "C. Adames",
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -17490,13 +17490,13 @@
           "runs": 4,
           "runs_half": 4,
           "errors": 1,
-          "hits": 6,
+          "hits": 7,
           "pitcher": "Carlos Vargas",
           "era": "",
           "debut": 0,
           "record": ""
         },
-        "balls": 1,
+        "balls": 0,
         "outs": 0,
         "strikes": 0
       },
@@ -21163,7 +21163,7 @@
             "abbr": "TL",
             "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/9888ecc384811ab5781b0310ae9401a9.png",
             "runs": 4,
-            "hits": 6,
+            "hits": 7,
             "errors": 1,
             "permalink": "/equipo/tigres-del-licey"
           }
@@ -21262,22 +21262,22 @@
       "date": "2026-12-07 19:30:00",
       "roundText": "Baja 7ma",
       "currentInningNum": 7,
-      "lastPlayByPlay": "",
+      "lastPlayByPlay": "Gustavo Nuñez Sencillo Jardinero Izquierdo",
       "counts": {
-        "balls": 1,
+        "balls": 0,
         "strikes": 0,
         "outs": 0
       },
       "base_state": {
         "battingTeam": "homeTeam",
-        "base": 1
+        "base": 2
       },
       "base_runners": {
-        "on1B": false,
+        "on1B": true,
         "on2B": false,
         "on3B": false,
-        "runners": 0,
-        "mask": 1
+        "runners": 1,
+        "mask": 2
       },
       "betting": {
         "moneyline": {
@@ -21426,7 +21426,7 @@
           "permalink": "/equipo/tigres-del-licey",
           "totals": {
             "R": 4,
-            "H": 6,
+            "H": 7,
             "E": 1,
             "H2": 4
           },
@@ -21597,7 +21597,7 @@
           },
           "home": {
             "R": 4,
-            "H": 6,
+            "H": 7,
             "E": 1
           }
         },
@@ -22178,10 +22178,17 @@
           "plays": [
             {
               "reference_id": "20921-2-58",
-              "text": "Gustavo Nuñez al bate",
+              "text": "Gustavo Nuñez Sencillo Jardinero Izquierdo",
               "scored": false,
               "is_primary": true,
-              "ts": 1796698712
+              "ts": 1796698856
+            },
+            {
+              "reference_id": "20921-2-59",
+              "text": "C. Adames al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1796698858
             }
           ]
         }
@@ -22282,7 +22289,7 @@
           "num": 7,
           "half": "bottom",
           "label": "Baja 7ma",
-          "total_plays": 1,
+          "total_plays": 2,
           "scoring_plays": 0
         }
       ],
@@ -23847,7 +23854,7 @@
             "abbr": "TL",
             "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/9888ecc384811ab5781b0310ae9401a9.png",
             "runs": 4,
-            "hits": 6,
+            "hits": 7,
             "errors": 1,
             "permalink": "/equipo/tigres-del-licey"
           }
@@ -23856,7 +23863,7 @@
       "stats_tables": [
         {
           "title": "Aguilas vs Estrellas",
-          "round": "Temporada Regular (7 Juegos)",
+          "round": "Temporada Regular (8 Juegos)",
           "columns": [
             "G",
             "P",
@@ -23866,24 +23873,24 @@
           ],
           "teams": {
             "Aguilas AC": {
-              "G": 3,
+              "G": 4,
               "P": 4,
-              "C": 4.6,
-              "H": 7.7,
-              "E": 1.9
+              "C": 4.9,
+              "H": 8.1,
+              "E": 1.8
             },
             "Estrellas EO": {
               "G": 4,
-              "P": 3,
-              "C": 4.9,
-              "H": 8.9,
+              "P": 4,
+              "C": 4.5,
+              "H": 8.8,
               "E": 1.3
             }
           }
         },
         {
           "title": "Estadísticas Generales",
-          "round": "Temporada Regular (37 Juegos)",
+          "round": "Temporada Regular (38 Juegos)",
           "columns": [
             "G",
             "P",
@@ -23894,18 +23901,18 @@
           ],
           "teams": {
             "Aguilas AC": {
-              "G": 16,
+              "G": 17,
               "P": 21,
-              "CA": 4.8,
-              "CP": 4.8,
-              "H": 8.2,
+              "CA": 4.9,
+              "CP": 4.7,
+              "H": 8.3,
               "E": 0.9
             },
             "Estrellas EO": {
               "G": 22,
-              "P": 15,
-              "CA": 5.6,
-              "CP": 4.6,
+              "P": 16,
+              "CA": 5.5,
+              "CP": 4.7,
               "H": 9.2,
               "E": 1.1
             }
