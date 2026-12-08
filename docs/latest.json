@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-08T01:46:34.698Z",
+    "scraped_at": "2026-12-08T01:47:38.953Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -578,12 +578,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 2,
+        "base": 1,
         "status": 2,
         "date": "2026-12-07 19:30:00",
         "part": 1,
-        "lastPlayByPlay": "Enmanuel Valdez  Sencillo y 1 Carrera Impulsada ",
-        "atBat": "Mike Rosario",
+        "lastPlayByPlay": "Mike Rosario  Out: Rodado al Campo Corto - Primera Base",
+        "atBat": null,
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -627,9 +627,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 2,
-        "outs": 2,
-        "strikes": 2
+        "balls": 0,
+        "outs": 3,
+        "strikes": 0
       },
       {
         "id": 2298,
@@ -644,7 +644,7 @@
         "date": "2026-12-07 19:30:00",
         "part": 1,
         "lastPlayByPlay": "",
-        "atBat": null,
+        "atBat": "Luis Liberato",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -688,9 +688,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 2,
         "outs": 0,
-        "strikes": 0
+        "strikes": 1
       }
     ],
     "upcoming": [
@@ -17451,8 +17451,8 @@
         "status": 2,
         "date": "2026-12-07 19:30:00",
         "part": 1,
-        "lastPlayByPlay": "Enmanuel Valdez  Sencillo y 1 Carrera Impulsada ",
-        "atBat": "Mike Rosario",
+        "lastPlayByPlay": "Mike Rosario  Out: Rodado al Campo Corto - Primera Base",
+        "atBat": null,
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -17513,7 +17513,7 @@
         "date": "2026-12-07 19:30:00",
         "part": 1,
         "lastPlayByPlay": "",
-        "atBat": null,
+        "atBat": "Luis Liberato",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -17557,9 +17557,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 2,
         "outs": 0,
-        "strikes": 0
+        "strikes": 1
       }
     ],
     "2026-12-08": [
@@ -21185,22 +21185,22 @@
       "date": "2026-12-07 19:30:00",
       "roundText": "Alta 4ta",
       "currentInningNum": 4,
-      "lastPlayByPlay": "Enmanuel Valdez  Sencillo y 1 Carrera Impulsada ",
+      "lastPlayByPlay": "Mike Rosario  Out: Rodado al Campo Corto - Primera Base",
       "counts": {
-        "balls": 2,
-        "strikes": 2,
-        "outs": 2
+        "balls": 0,
+        "strikes": 0,
+        "outs": 3
       },
       "base_state": {
         "battingTeam": "awayTeam",
-        "base": 2
+        "base": 1
       },
       "base_runners": {
-        "on1B": true,
+        "on1B": false,
         "on2B": false,
         "on3B": false,
-        "runners": 1,
-        "mask": 2
+        "runners": 0,
+        "mask": 1
       },
       "betting": {
         "moneyline": {
@@ -21856,10 +21856,10 @@
             },
             {
               "reference_id": "20918-1-30",
-              "text": "Mike Rosario al bate",
+              "text": "Mike Rosario  Out: Rodado al Campo Corto - Primera Base",
               "scored": false,
               "is_primary": true,
-              "ts": 1796694274
+              "ts": 1796694397
             }
           ]
         }
@@ -22103,8 +22103,8 @@
       "currentInningNum": 7,
       "lastPlayByPlay": "",
       "counts": {
-        "balls": 0,
-        "strikes": 0,
+        "balls": 2,
+        "strikes": 1,
         "outs": 0
       },
       "base_state": {
@@ -22988,6 +22988,20 @@
               "ts": 1796694261
             }
           ]
+        },
+        {
+          "num": 7,
+          "half": "top",
+          "label": "Alta 7ma",
+          "plays": [
+            {
+              "reference_id": "20930-1-55",
+              "text": "Luis Liberato al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1796694449
+            }
+          ]
         }
       ],
       "plays_summary_by_inning": [
@@ -23073,6 +23087,13 @@
           "half": "bottom",
           "label": "Baja 6ta",
           "total_plays": 3,
+          "scoring_plays": 0
+        },
+        {
+          "num": 7,
+          "half": "top",
+          "label": "Alta 7ma",
+          "total_plays": 1,
           "scoring_plays": 0
         }
       ],
