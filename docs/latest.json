@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-08T02:32:32.916Z",
+    "scraped_at": "2026-12-08T02:33:36.729Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -639,7 +639,7 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 6,
+        "base": 8,
         "status": 2,
         "date": "2026-12-07 19:30:00",
         "part": 1,
@@ -688,9 +688,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 1,
+        "balls": 0,
         "outs": 0,
-        "strikes": 2
+        "strikes": 0
       }
     ],
     "upcoming": [
@@ -17452,7 +17452,7 @@
         "date": "2026-12-07 19:30:00",
         "part": 2,
         "lastPlayByPlay": "Bryan Lavastida Out: Elevado al Jardinero Izquierdo",
-        "atBat": null,
+        "atBat": "Manuel Peña",
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -17508,7 +17508,7 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 6,
+        "base": 8,
         "status": 2,
         "date": "2026-12-07 19:30:00",
         "part": 1,
@@ -17557,9 +17557,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 1,
+        "balls": 0,
         "outs": 0,
-        "strikes": 2
+        "strikes": 0
       }
     ],
     "2026-12-08": [
@@ -22072,6 +22072,20 @@
               "ts": 1796697061
             }
           ]
+        },
+        {
+          "num": 6,
+          "half": "top",
+          "label": "Alta 6ta",
+          "plays": [
+            {
+              "reference_id": "20920-1-47",
+              "text": "Manuel Peña al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1796697214
+            }
+          ]
         }
       ],
       "plays_summary_by_inning": [
@@ -22143,6 +22157,13 @@
           "half": "bottom",
           "label": "Baja 5ta",
           "total_plays": 3,
+          "scoring_plays": 0
+        },
+        {
+          "num": 6,
+          "half": "top",
+          "label": "Alta 6ta",
+          "total_plays": 1,
           "scoring_plays": 0
         }
       ],
@@ -22334,20 +22355,20 @@
       "currentInningNum": 9,
       "lastPlayByPlay": "Steward Berroa Sencillo ",
       "counts": {
-        "balls": 1,
-        "strikes": 2,
+        "balls": 0,
+        "strikes": 0,
         "outs": 0
       },
       "base_state": {
         "battingTeam": "awayTeam",
-        "base": 6
+        "base": 8
       },
       "base_runners": {
         "on1B": true,
-        "on2B": false,
+        "on2B": true,
         "on3B": true,
-        "runners": 2,
-        "mask": 6
+        "runners": 3,
+        "mask": 8
       },
       "betting": {
         "moneyline": {
