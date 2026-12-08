@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-08T01:25:16.364Z",
+    "scraped_at": "2026-12-08T01:26:20.541Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -521,8 +521,8 @@
         "status": 2,
         "date": "2026-12-07 19:00:00",
         "part": 2,
-        "lastPlayByPlay": "Noah Mendlinger  Out: Rodado al Segunda Base - Primera Base",
-        "atBat": "Jain Camargo",
+        "lastPlayByPlay": "Jain Camargo Out: Elevado al Primera Base",
+        "atBat": null,
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -567,7 +567,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 2,
+        "outs": 3,
         "strikes": 0
       },
       {
@@ -578,12 +578,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 3,
         "status": 2,
         "date": "2026-12-07 19:30:00",
         "part": 2,
-        "lastPlayByPlay": "",
-        "atBat": "Gustavo Nuñez",
+        "lastPlayByPlay": "Gustavo Nuñez Doble! Jardinero Derecho ",
+        "atBat": "C. Adames",
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -621,7 +621,7 @@
           "runs": 2,
           "runs_half": 2,
           "errors": 0,
-          "hits": 2,
+          "hits": 3,
           "pitcher": "Albert Abreu",
           "era": "",
           "debut": 0,
@@ -17390,8 +17390,8 @@
         "status": 2,
         "date": "2026-12-07 19:00:00",
         "part": 2,
-        "lastPlayByPlay": "Noah Mendlinger  Out: Rodado al Segunda Base - Primera Base",
-        "atBat": "Jain Camargo",
+        "lastPlayByPlay": "Jain Camargo Out: Elevado al Primera Base",
+        "atBat": null,
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -17447,12 +17447,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 3,
         "status": 2,
         "date": "2026-12-07 19:30:00",
         "part": 2,
-        "lastPlayByPlay": "",
-        "atBat": "Gustavo Nuñez",
+        "lastPlayByPlay": "Gustavo Nuñez Doble! Jardinero Derecho ",
+        "atBat": "C. Adames",
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -17490,7 +17490,7 @@
           "runs": 2,
           "runs_half": 2,
           "errors": 0,
-          "hits": 2,
+          "hits": 3,
           "pitcher": "Albert Abreu",
           "era": "",
           "debut": 0,
@@ -19884,7 +19884,7 @@
       "date": "2026-12-07 19:00:00",
       "roundText": "Baja 7ma",
       "currentInningNum": 7,
-      "lastPlayByPlay": "Noah Mendlinger  Out: Rodado al Segunda Base - Primera Base",
+      "lastPlayByPlay": "Jain Camargo Out: Elevado al Primera Base",
       "counts": {
         "balls": 0,
         "strikes": 0,
@@ -20800,10 +20800,10 @@
             },
             {
               "reference_id": "20912-2-60",
-              "text": "Jain Camargo al bate",
+              "text": "Jain Camargo Out: Elevado al Primera Base",
               "scored": false,
               "is_primary": true,
-              "ts": 1796693067
+              "ts": 1796693119
             }
           ]
         }
@@ -20995,7 +20995,7 @@
             "abbr": "TL",
             "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/9888ecc384811ab5781b0310ae9401a9.png",
             "runs": 2,
-            "hits": 2,
+            "hits": 3,
             "errors": 0,
             "permalink": "/equipo/tigres-del-licey"
           }
@@ -21094,7 +21094,7 @@
       "date": "2026-12-07 19:30:00",
       "roundText": "Baja 3ra",
       "currentInningNum": 3,
-      "lastPlayByPlay": "",
+      "lastPlayByPlay": "Gustavo Nuñez Doble! Jardinero Derecho ",
       "counts": {
         "balls": 0,
         "strikes": 0,
@@ -21102,14 +21102,14 @@
       },
       "base_state": {
         "battingTeam": "homeTeam",
-        "base": 1
+        "base": 3
       },
       "base_runners": {
         "on1B": false,
-        "on2B": false,
+        "on2B": true,
         "on3B": false,
-        "runners": 0,
-        "mask": 1
+        "runners": 1,
+        "mask": 3
       },
       "betting": {
         "moneyline": {
@@ -21258,7 +21258,7 @@
           "permalink": "/equipo/tigres-del-licey",
           "totals": {
             "R": 2,
-            "H": 2,
+            "H": 3,
             "E": 0,
             "H2": 2
           },
@@ -21429,7 +21429,7 @@
           },
           "home": {
             "R": 2,
-            "H": 2,
+            "H": 3,
             "E": 0
           }
         },
@@ -21688,10 +21688,17 @@
           "plays": [
             {
               "reference_id": "20917-2-20",
-              "text": "Gustavo Nuñez al bate",
+              "text": "Gustavo Nuñez Doble! Jardinero Derecho ",
               "scored": false,
               "is_primary": true,
-              "ts": 1796693081
+              "ts": 1796693136
+            },
+            {
+              "reference_id": "20917-2-21",
+              "text": "C. Adames al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1796693140
             }
           ]
         }
@@ -21736,7 +21743,7 @@
           "num": 3,
           "half": "bottom",
           "label": "Baja 3ra",
-          "total_plays": 1,
+          "total_plays": 2,
           "scoring_plays": 0
         }
       ],
@@ -22937,7 +22944,7 @@
             "abbr": "TL",
             "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/9888ecc384811ab5781b0310ae9401a9.png",
             "runs": 2,
-            "hits": 2,
+            "hits": 3,
             "errors": 0,
             "permalink": "/equipo/tigres-del-licey"
           }
