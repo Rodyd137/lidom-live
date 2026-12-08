@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2298",
-    "scraped_at": "2026-12-08T02:47:27.933Z",
+    "scraped_at": "2026-12-08T02:48:31.788Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,22 +11,22 @@
     "date": "2026-12-07 19:30:00",
     "roundText": "Baja 9na",
     "currentInningNum": 9,
-    "lastPlayByPlay": "",
+    "lastPlayByPlay": "Jorge Mateo Base por Bolas ",
     "counts": {
       "balls": 2,
-      "strikes": 2,
+      "strikes": 0,
       "outs": 0
     },
     "base_state": {
       "battingTeam": "homeTeam",
-      "base": 1
+      "base": 2
     },
     "base_runners": {
-      "on1B": false,
+      "on1B": true,
       "on2B": false,
       "on3B": false,
-      "runners": 0,
-      "mask": 1
+      "runners": 1,
+      "mask": 2
     },
     "betting": {
       "moneyline": {
@@ -1102,10 +1102,17 @@
         "plays": [
           {
             "reference_id": "20932-2-79",
-            "text": "Jorge Mateo al bate",
+            "text": "Jorge Mateo Base por Bolas ",
             "scored": false,
             "is_primary": true,
-            "ts": 1796697932
+            "ts": 1796698062
+          },
+          {
+            "reference_id": "20932-2-80",
+            "text": "Fernando Tatis Jr al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1796698075
           }
         ]
       }
@@ -1234,7 +1241,7 @@
         "num": 9,
         "half": "bottom",
         "label": "Baja 9na",
-        "total_plays": 1,
+        "total_plays": 2,
         "scoring_plays": 0
       }
     ],
@@ -1334,7 +1341,7 @@
         "id": 2297,
         "date": "2026-12-07 19:30:00",
         "status": 2,
-        "roundText": "Baja 6ta",
+        "roundText": "Alta 7ma",
         "awayTeam": {
           "id": 6,
           "name": "Toros",

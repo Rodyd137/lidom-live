@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2297",
-    "scraped_at": "2026-12-08T02:47:27.927Z",
+    "scraped_at": "2026-12-08T02:48:31.826Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -9,16 +9,16 @@
     "season_id": 23,
     "status": 2,
     "date": "2026-12-07 19:30:00",
-    "roundText": "Baja 6ta",
-    "currentInningNum": 6,
-    "lastPlayByPlay": "E. Florial Ponche (K) ",
+    "roundText": "Alta 7ma",
+    "currentInningNum": 7,
+    "lastPlayByPlay": "",
     "counts": {
       "balls": 0,
       "strikes": 0,
-      "outs": 3
+      "outs": 0
     },
     "base_state": {
-      "battingTeam": "homeTeam",
+      "battingTeam": "awayTeam",
       "base": 1
     },
     "base_runners": {
@@ -180,7 +180,7 @@
           "H2": 4
         },
         "probables": {
-          "pitcher": "Luis Frias",
+          "pitcher": "Carlos Vargas",
           "era": "",
           "record": "",
           "debut": false
@@ -877,6 +877,20 @@
             "ts": 1796697965
           }
         ]
+      },
+      {
+        "num": 7,
+        "half": "top",
+        "label": "Alta 7ma",
+        "plays": [
+          {
+            "reference_id": "20921-1-53",
+            "text": "George Valera  al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1796698089
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -963,6 +977,13 @@
         "label": "Baja 6ta",
         "total_plays": 3,
         "scoring_plays": 0
+      },
+      {
+        "num": 7,
+        "half": "top",
+        "label": "Alta 7ma",
+        "total_plays": 1,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
@@ -1004,14 +1025,14 @@
       {
         "num": 6,
         "part": 2,
-        "is_last": 1,
+        "is_last": 0,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
       },
       {
         "num": 7,
         "part": 1,
-        "is_last": 0,
+        "is_last": 1,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
       },
