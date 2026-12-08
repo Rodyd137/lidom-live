@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2296",
-    "scraped_at": "2026-12-08T01:57:15.279Z",
+    "scraped_at": "2026-12-08T01:58:20.615Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -9,16 +9,16 @@
     "season_id": 23,
     "status": 2,
     "date": "2026-12-07 19:00:00",
-    "roundText": "Alta 9na",
+    "roundText": "Baja 9na",
     "currentInningNum": 9,
-    "lastPlayByPlay": "Carlos Santana  Out: Rodado al Primera Base",
+    "lastPlayByPlay": "",
     "counts": {
       "balls": 0,
       "strikes": 0,
-      "outs": 3
+      "outs": 0
     },
     "base_state": {
-      "battingTeam": "awayTeam",
+      "battingTeam": "homeTeam",
       "base": 1
     },
     "base_runners": {
@@ -59,7 +59,7 @@
           "H2": 4
         },
         "probables": {
-          "pitcher": "Hansel Marcelino",
+          "pitcher": "Elvis Peguero",
           "era": "",
           "record": "",
           "debut": false
@@ -1045,6 +1045,20 @@
             "ts": 1796694911
           }
         ]
+      },
+      {
+        "num": 9,
+        "half": "bottom",
+        "label": "Baja 9na",
+        "plays": [
+          {
+            "reference_id": "20914-2-74",
+            "text": "Marcell Ozuna  al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1796695086
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -1166,6 +1180,13 @@
         "label": "Alta 9na",
         "total_plays": 4,
         "scoring_plays": 0
+      },
+      {
+        "num": 9,
+        "half": "bottom",
+        "label": "Baja 9na",
+        "total_plays": 1,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
@@ -1227,7 +1248,7 @@
       },
       {
         "num": 9,
-        "part": 1,
+        "part": 2,
         "is_last": 1,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
@@ -1281,7 +1302,7 @@
           "abbr": "EO",
           "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/bc83c5669a23ea41ef5f755bfbd50ebd.png",
           "runs": 0,
-          "hits": 5,
+          "hits": 6,
           "errors": 1,
           "permalink": "/equipo/estrellas-orientales"
         }
