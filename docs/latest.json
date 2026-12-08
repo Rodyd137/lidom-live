@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-08T01:12:28.595Z",
+    "scraped_at": "2026-12-08T01:13:32.741Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -520,16 +520,16 @@
         "base": 1,
         "status": 2,
         "date": "2026-12-07 19:00:00",
-        "part": 2,
-        "lastPlayByPlay": "Nomar Mazara Out: Línea al Jardinero Central",
-        "atBat": null,
+        "part": 1,
+        "lastPlayByPlay": "",
+        "atBat": "Erik Gonzales",
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
         "savingPitcher": "",
-        "roundText": "Baja 6ta",
-        "currentInningNum": 6,
-        "battingTeam": "homeTeam",
+        "roundText": "Alta 7ma",
+        "currentInningNum": 7,
+        "battingTeam": "awayTeam",
         "adImage": null,
         "adLink": "",
         "banner": "",
@@ -567,7 +567,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 3,
+        "outs": 0,
         "strikes": 0
       },
       {
@@ -582,8 +582,8 @@
         "status": 2,
         "date": "2026-12-07 19:30:00",
         "part": 2,
-        "lastPlayByPlay": "Ronny Mauricio Ponche (K) Wild Pitch - Segunda Base - Tercera Base",
-        "atBat": "Elier Hernandez",
+        "lastPlayByPlay": "Elier Hernandez se embasa por Error del Jardinero Izquierdo - Carrera Empujada (2)",
+        "atBat": "E. Florial",
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -17389,16 +17389,16 @@
         "base": 1,
         "status": 2,
         "date": "2026-12-07 19:00:00",
-        "part": 2,
-        "lastPlayByPlay": "Nomar Mazara Out: Línea al Jardinero Central",
-        "atBat": null,
+        "part": 1,
+        "lastPlayByPlay": "",
+        "atBat": "Erik Gonzales",
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
         "savingPitcher": "",
-        "roundText": "Baja 6ta",
-        "currentInningNum": 6,
-        "battingTeam": "homeTeam",
+        "roundText": "Alta 7ma",
+        "currentInningNum": 7,
+        "battingTeam": "awayTeam",
         "adImage": null,
         "adLink": "",
         "banner": "",
@@ -17436,7 +17436,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 3,
+        "outs": 0,
         "strikes": 0
       },
       {
@@ -17451,8 +17451,8 @@
         "status": 2,
         "date": "2026-12-07 19:30:00",
         "part": 2,
-        "lastPlayByPlay": "Ronny Mauricio Ponche (K) Wild Pitch - Segunda Base - Tercera Base",
-        "atBat": "Elier Hernandez",
+        "lastPlayByPlay": "Elier Hernandez se embasa por Error del Jardinero Izquierdo - Carrera Empujada (2)",
+        "atBat": "E. Florial",
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -19882,16 +19882,16 @@
       "season_id": 23,
       "status": 2,
       "date": "2026-12-07 19:00:00",
-      "roundText": "Baja 6ta",
-      "currentInningNum": 6,
-      "lastPlayByPlay": "Nomar Mazara Out: Línea al Jardinero Central",
+      "roundText": "Alta 7ma",
+      "currentInningNum": 7,
+      "lastPlayByPlay": "",
       "counts": {
         "balls": 0,
         "strikes": 0,
-        "outs": 3
+        "outs": 0
       },
       "base_state": {
-        "battingTeam": "homeTeam",
+        "battingTeam": "awayTeam",
         "base": 1
       },
       "base_runners": {
@@ -20750,6 +20750,20 @@
               "ts": 1796692342
             }
           ]
+        },
+        {
+          "num": 7,
+          "half": "top",
+          "label": "Alta 7ma",
+          "plays": [
+            {
+              "reference_id": "20912-1-55",
+              "text": "Erik Gonzales al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1796692399
+            }
+          ]
         }
       ],
       "plays_summary_by_inning": [
@@ -20836,6 +20850,13 @@
           "label": "Baja 6ta",
           "total_plays": 3,
           "scoring_plays": 0
+        },
+        {
+          "num": 7,
+          "half": "top",
+          "label": "Alta 7ma",
+          "total_plays": 1,
+          "scoring_plays": 0
         }
       ],
       "innings_raw": [
@@ -20877,14 +20898,14 @@
         {
           "num": 6,
           "part": 2,
-          "is_last": 1,
+          "is_last": 0,
           "awayTeamRuns": 0,
           "homeTeamRuns": 0
         },
         {
           "num": 7,
           "part": 1,
-          "is_last": 0,
+          "is_last": 1,
           "awayTeamRuns": 0,
           "homeTeamRuns": 0
         },
@@ -21024,7 +21045,7 @@
       "date": "2026-12-07 19:30:00",
       "roundText": "Baja 2da",
       "currentInningNum": 2,
-      "lastPlayByPlay": "Ronny Mauricio Ponche (K) Wild Pitch - Segunda Base - Tercera Base",
+      "lastPlayByPlay": "Elier Hernandez se embasa por Error del Jardinero Izquierdo - Carrera Empujada (2)",
       "counts": {
         "balls": 0,
         "strikes": 0,
@@ -21569,10 +21590,17 @@
             },
             {
               "reference_id": "20916-2-15",
-              "text": "Elier Hernandez al bate",
+              "text": "Elier Hernandez se embasa por Error del Jardinero Izquierdo - Carrera Empujada (2)",
+              "scored": true,
+              "is_primary": true,
+              "ts": 1796692365
+            },
+            {
+              "reference_id": "20916-2-16",
+              "text": "E. Florial al bate",
               "scored": false,
               "is_primary": true,
-              "ts": 1796692226
+              "ts": 1796692371
             }
           ]
         }
@@ -21603,8 +21631,8 @@
           "num": 2,
           "half": "bottom",
           "label": "Baja 2da",
-          "total_plays": 5,
-          "scoring_plays": 0
+          "total_plays": 6,
+          "scoring_plays": 1
         }
       ],
       "innings_raw": [
@@ -21677,7 +21705,7 @@
           "id": 2296,
           "date": "2026-12-07 19:00:00",
           "status": 2,
-          "roundText": "Baja 6ta",
+          "roundText": "Alta 7ma",
           "awayTeam": {
             "id": 4,
             "name": "Leones",
@@ -22719,7 +22747,7 @@
           "id": 2296,
           "date": "2026-12-07 19:00:00",
           "status": 2,
-          "roundText": "Baja 6ta",
+          "roundText": "Alta 7ma",
           "awayTeam": {
             "id": 4,
             "name": "Leones",
