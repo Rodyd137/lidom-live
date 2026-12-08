@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-08T02:18:38.485Z",
+    "scraped_at": "2026-12-08T02:19:42.471Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -582,8 +582,8 @@
         "status": 2,
         "date": "2026-12-07 19:30:00",
         "part": 1,
-        "lastPlayByPlay": "Ronny Simon Base por Bolas ",
-        "atBat": "Thayron Liranzo",
+        "lastPlayByPlay": "Thayron Liranzo Ponche (K) ",
+        "atBat": "Ernesto Martinez",
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -629,7 +629,7 @@
         },
         "balls": 0,
         "outs": 2,
-        "strikes": 0
+        "strikes": 1
       },
       {
         "id": 2298,
@@ -644,7 +644,7 @@
         "date": "2026-12-07 19:30:00",
         "part": 2,
         "lastPlayByPlay": "",
-        "atBat": null,
+        "atBat": "Robinson Cano",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -667,7 +667,7 @@
           "runs_half": 4,
           "errors": 1,
           "hits": 8,
-          "pitcher": "Erick Mejia",
+          "pitcher": "Leandro Lopez",
           "era": "",
           "debut": 0,
           "record": ""
@@ -690,7 +690,7 @@
         },
         "balls": 0,
         "outs": 0,
-        "strikes": 0
+        "strikes": 2
       }
     ],
     "upcoming": [
@@ -17451,8 +17451,8 @@
         "status": 2,
         "date": "2026-12-07 19:30:00",
         "part": 1,
-        "lastPlayByPlay": "Ronny Simon Base por Bolas ",
-        "atBat": "Thayron Liranzo",
+        "lastPlayByPlay": "Thayron Liranzo Ponche (K) ",
+        "atBat": "Ernesto Martinez",
         "comment": "",
         "winningPitcher": "",
         "losingPitcher": "",
@@ -17498,7 +17498,7 @@
         },
         "balls": 0,
         "outs": 2,
-        "strikes": 0
+        "strikes": 1
       },
       {
         "id": 2298,
@@ -17513,7 +17513,7 @@
         "date": "2026-12-07 19:30:00",
         "part": 2,
         "lastPlayByPlay": "",
-        "atBat": null,
+        "atBat": "Robinson Cano",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -17536,7 +17536,7 @@
           "runs_half": 4,
           "errors": 1,
           "hits": 8,
-          "pitcher": "Erick Mejia",
+          "pitcher": "Leandro Lopez",
           "era": "",
           "debut": 0,
           "record": ""
@@ -17559,7 +17559,7 @@
         },
         "balls": 0,
         "outs": 0,
-        "strikes": 0
+        "strikes": 2
       }
     ],
     "2026-12-08": [
@@ -21262,10 +21262,10 @@
       "date": "2026-12-07 19:30:00",
       "roundText": "Alta 5ta",
       "currentInningNum": 5,
-      "lastPlayByPlay": "Ronny Simon Base por Bolas ",
+      "lastPlayByPlay": "Thayron Liranzo Ponche (K) ",
       "counts": {
         "balls": 0,
-        "strikes": 0,
+        "strikes": 1,
         "outs": 2
       },
       "base_state": {
@@ -22024,10 +22024,17 @@
             },
             {
               "reference_id": "20919-1-41",
-              "text": "Thayron Liranzo al bate",
+              "text": "Thayron Liranzo Ponche (K) ",
               "scored": false,
               "is_primary": true,
-              "ts": 1796696089
+              "ts": 1796696319
+            },
+            {
+              "reference_id": "20919-1-42",
+              "text": "Ernesto Martinez al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1796696321
             }
           ]
         }
@@ -22093,7 +22100,7 @@
           "num": 5,
           "half": "top",
           "label": "Alta 5ta",
-          "total_plays": 4,
+          "total_plays": 5,
           "scoring_plays": 0
         }
       ],
@@ -22286,7 +22293,7 @@
       "lastPlayByPlay": "",
       "counts": {
         "balls": 0,
-        "strikes": 0,
+        "strikes": 2,
         "outs": 0
       },
       "base_state": {
@@ -22331,7 +22338,7 @@
             "H2": 4
           },
           "probables": {
-            "pitcher": "Erick Mejia",
+            "pitcher": "Leandro Lopez",
             "era": "",
             "record": "",
             "debut": false
@@ -23282,6 +23289,20 @@
               "ts": 1796696179
             }
           ]
+        },
+        {
+          "num": 8,
+          "half": "bottom",
+          "label": "Baja 8va",
+          "plays": [
+            {
+              "reference_id": "20931-2-68",
+              "text": "Robinson Cano al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1796696350
+            }
+          ]
         }
       ],
       "plays_summary_by_inning": [
@@ -23388,6 +23409,13 @@
           "half": "top",
           "label": "Alta 8va",
           "total_plays": 3,
+          "scoring_plays": 0
+        },
+        {
+          "num": 8,
+          "half": "bottom",
+          "label": "Baja 8va",
+          "total_plays": 1,
           "scoring_plays": 0
         }
       ],
