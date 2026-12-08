@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2298",
-    "scraped_at": "2026-12-08T02:37:55.075Z",
+    "scraped_at": "2026-12-08T02:38:59.294Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,22 +11,22 @@
     "date": "2026-12-07 19:30:00",
     "roundText": "Alta 9na",
     "currentInningNum": 9,
-    "lastPlayByPlay": "Santiago Espinal Sencillo y 2 Carreras Impulsadas ",
+    "lastPlayByPlay": "Leody Taveras  Out: Rodado al Segunda Base - Primera Base",
     "counts": {
       "balls": 0,
       "strikes": 0,
-      "outs": 0
+      "outs": 1
     },
     "base_state": {
       "battingTeam": "awayTeam",
-      "base": 6
+      "base": 3
     },
     "base_runners": {
-      "on1B": true,
-      "on2B": false,
-      "on3B": true,
-      "runners": 2,
-      "mask": 6
+      "on1B": false,
+      "on2B": true,
+      "on3B": false,
+      "runners": 1,
+      "mask": 3
     },
     "betting": {
       "moneyline": {
@@ -53,7 +53,7 @@
         "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/f0fb0b8bc2a38afca24fa01fd5f74635.png",
         "permalink": "/equipo/aguilas-cibaenas",
         "totals": {
-          "R": 6,
+          "R": 7,
           "H": 10,
           "E": 1,
           "H2": 4
@@ -333,14 +333,14 @@
         },
         {
           "num": 9,
-          "away": 2,
+          "away": 3,
           "home": 0
         }
       ],
       "extras": false,
       "totals": {
         "away": {
-          "R": 6,
+          "R": 7,
           "H": 10,
           "E": 1
         },
@@ -386,7 +386,7 @@
           },
           {
             "num": 9,
-            "R": 6
+            "R": 7
           }
         ],
         "home": [
@@ -1071,6 +1071,20 @@
             "scored": true,
             "is_primary": true,
             "ts": 1796697298
+          },
+          {
+            "reference_id": "20932-1-75",
+            "text": "Leody Taveras  Out: Rodado al Segunda Base - Primera Base",
+            "scored": true,
+            "is_primary": true,
+            "ts": 1796697533
+          },
+          {
+            "reference_id": "20932-1-76",
+            "text": "Aderlin Rodríguez al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1796697538
           }
         ]
       }
@@ -1192,8 +1206,8 @@
         "num": 9,
         "half": "top",
         "label": "Alta 9na",
-        "total_plays": 4,
-        "scoring_plays": 1
+        "total_plays": 6,
+        "scoring_plays": 2
       }
     ],
     "innings_raw": [
@@ -1257,7 +1271,7 @@
         "num": 9,
         "part": 1,
         "is_last": 1,
-        "awayTeamRuns": 2,
+        "awayTeamRuns": 3,
         "homeTeamRuns": 0
       }
     ],
@@ -1300,7 +1314,7 @@
           "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/0d180431331e93a791f23a77d4b94122.png",
           "runs": 3,
           "hits": 3,
-          "errors": 1,
+          "errors": 2,
           "permalink": "/equipo/toros-del-este"
         },
         "homeTeam": {
@@ -1310,7 +1324,7 @@
           "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/9888ecc384811ab5781b0310ae9401a9.png",
           "runs": 4,
           "hits": 5,
-          "errors": 0,
+          "errors": 1,
           "permalink": "/equipo/tigres-del-licey"
         }
       }
