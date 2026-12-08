@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2298",
-    "scraped_at": "2026-12-08T01:05:00.404Z",
+    "scraped_at": "2026-12-08T01:06:06.053Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -13,8 +13,8 @@
     "currentInningNum": 5,
     "lastPlayByPlay": "",
     "counts": {
-      "balls": 0,
-      "strikes": 0,
+      "balls": 1,
+      "strikes": 2,
       "outs": 0
     },
     "base_state": {
@@ -758,6 +758,20 @@
             "ts": 1796691722
           }
         ]
+      },
+      {
+        "num": 5,
+        "half": "top",
+        "label": "Alta 5ta",
+        "plays": [
+          {
+            "reference_id": "20928-1-39",
+            "text": "Luis Liberato al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1796691928
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -815,6 +829,13 @@
         "half": "bottom",
         "label": "Baja 4ta",
         "total_plays": 5,
+        "scoring_plays": 0
+      },
+      {
+        "num": 5,
+        "half": "top",
+        "label": "Alta 5ta",
+        "total_plays": 1,
         "scoring_plays": 0
       }
     ],
