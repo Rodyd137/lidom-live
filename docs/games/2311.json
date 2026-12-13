@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2311",
-    "scraped_at": "2026-12-13T02:44:28.564Z",
+    "scraped_at": "2026-12-13T02:45:33.029Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -9,16 +9,16 @@
     "season_id": 23,
     "status": 2,
     "date": "2026-12-12 19:30:00",
-    "roundText": "Alta 8va",
+    "roundText": "Baja 8va",
     "currentInningNum": 8,
-    "lastPlayByPlay": "David Villar  Out: Rodado al Primera Base",
+    "lastPlayByPlay": "Eloy Jimenez Out: Elevado al Primera Base",
     "counts": {
       "balls": 0,
       "strikes": 0,
-      "outs": 3
+      "outs": 1
     },
     "base_state": {
-      "battingTeam": "awayTeam",
+      "battingTeam": "homeTeam",
       "base": 1
     },
     "base_runners": {
@@ -1052,6 +1052,27 @@
             "ts": 1797129696
           }
         ]
+      },
+      {
+        "num": 8,
+        "half": "bottom",
+        "label": "Baja 8va",
+        "plays": [
+          {
+            "reference_id": "21048-2-73",
+            "text": "Eloy Jimenez Out: Elevado al Primera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797129924
+          },
+          {
+            "reference_id": "21048-2-74",
+            "text": "Wilmer Difo al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797129929
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -1159,6 +1180,13 @@
         "label": "Alta 8va",
         "total_plays": 4,
         "scoring_plays": 0
+      },
+      {
+        "num": 8,
+        "half": "bottom",
+        "label": "Baja 8va",
+        "total_plays": 2,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
@@ -1213,7 +1241,7 @@
       },
       {
         "num": 8,
-        "part": 1,
+        "part": 2,
         "is_last": 1,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
