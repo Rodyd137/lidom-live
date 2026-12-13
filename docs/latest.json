@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-13T01:47:53.617Z",
+    "scraped_at": "2026-12-13T01:48:57.763Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -578,12 +578,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 2,
+        "base": 4,
         "status": 2,
         "date": "2026-12-12 18:00:00",
         "part": 2,
-        "lastPlayByPlay": "Rober Moore Base por Bolas ",
-        "atBat": "Webster Rivas",
+        "lastPlayByPlay": "Rober Moore Robo de Base ",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -627,7 +627,7 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 2,
         "outs": 0,
         "strikes": 0
       },
@@ -639,12 +639,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 2,
         "status": 2,
         "date": "2026-12-12 19:30:00",
         "part": 1,
-        "lastPlayByPlay": "Leonardo Bernal  Cuadrangular! 4 Carreras Impulsadas ",
-        "atBat": "Cesar Prieto ",
+        "lastPlayByPlay": "Cesar Prieto  Base por Bolas ",
+        "atBat": "Jorge Mateo",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -18187,12 +18187,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 2,
+        "base": 4,
         "status": 2,
         "date": "2026-12-12 18:00:00",
         "part": 2,
-        "lastPlayByPlay": "Rober Moore Base por Bolas ",
-        "atBat": "Webster Rivas",
+        "lastPlayByPlay": "Rober Moore Robo de Base ",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -18236,7 +18236,7 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 2,
         "outs": 0,
         "strikes": 0
       },
@@ -18252,8 +18252,8 @@
         "status": 2,
         "date": "2026-12-12 19:30:00",
         "part": 1,
-        "lastPlayByPlay": "Leonardo Bernal  Cuadrangular! 4 Carreras Impulsadas ",
-        "atBat": "Cesar Prieto ",
+        "lastPlayByPlay": "Cesar Prieto  Base por Bolas ",
+        "atBat": "Jorge Mateo",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -21433,22 +21433,22 @@
       "date": "2026-12-12 18:00:00",
       "roundText": "Baja 9na",
       "currentInningNum": 9,
-      "lastPlayByPlay": "Rober Moore Base por Bolas ",
+      "lastPlayByPlay": "Rober Moore Robo de Base ",
       "counts": {
-        "balls": 0,
+        "balls": 2,
         "strikes": 0,
         "outs": 0
       },
       "base_state": {
         "battingTeam": "homeTeam",
-        "base": 2
+        "base": 4
       },
       "base_runners": {
-        "on1B": true,
+        "on1B": false,
         "on2B": false,
-        "on3B": false,
+        "on3B": true,
         "runners": 1,
-        "mask": 2
+        "mask": 4
       },
       "betting": {
         "moneyline": {
@@ -22563,6 +22563,13 @@
               "scored": false,
               "is_primary": true,
               "ts": 1797126418
+            },
+            {
+              "reference_id": "21040-2-81-307374",
+              "text": "Rober Moore Robo de Base ",
+              "scored": false,
+              "is_primary": false,
+              "ts": 1797126489
             }
           ]
         }
@@ -22691,7 +22698,7 @@
           "num": 9,
           "half": "bottom",
           "label": "Baja 9na",
-          "total_plays": 2,
+          "total_plays": 3,
           "scoring_plays": 0
         }
       ],
@@ -22881,7 +22888,7 @@
       "date": "2026-12-12 19:30:00",
       "roundText": "Alta 5ta",
       "currentInningNum": 5,
-      "lastPlayByPlay": "Leonardo Bernal  Cuadrangular! 4 Carreras Impulsadas ",
+      "lastPlayByPlay": "Cesar Prieto  Base por Bolas ",
       "counts": {
         "balls": 0,
         "strikes": 0,
@@ -23720,10 +23727,17 @@
             },
             {
               "reference_id": "21045-1-50",
-              "text": "Cesar Prieto  al bate",
+              "text": "Cesar Prieto  Base por Bolas ",
               "scored": false,
               "is_primary": true,
-              "ts": 1797126355
+              "ts": 1797126475
+            },
+            {
+              "reference_id": "21045-1-51",
+              "text": "Jorge Mateo al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797126477
             }
           ]
         }
@@ -23789,7 +23803,7 @@
           "num": 5,
           "half": "top",
           "label": "Alta 5ta",
-          "total_plays": 11,
+          "total_plays": 12,
           "scoring_plays": 4
         }
       ],
