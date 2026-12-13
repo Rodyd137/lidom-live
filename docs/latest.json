@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-13T02:16:41.231Z",
+    "scraped_at": "2026-12-13T02:17:44.922Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -642,16 +642,16 @@
         "base": 1,
         "status": 2,
         "date": "2026-12-12 19:30:00",
-        "part": 2,
-        "lastPlayByPlay": "Felix Reyes  Out: Rodado al Campo Corto - Primera Base",
-        "atBat": null,
+        "part": 1,
+        "lastPlayByPlay": "Rodolfo Castro Out: Elevado al Jardinero Derecho ",
+        "atBat": "Josh Lester ",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
         "savingPitcher": null,
-        "roundText": "Baja 6ta",
-        "currentInningNum": 6,
-        "battingTeam": "homeTeam",
+        "roundText": "Alta 7ma",
+        "currentInningNum": 7,
+        "battingTeam": "awayTeam",
         "adImage": null,
         "adLink": "",
         "banner": "",
@@ -689,7 +689,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 3,
+        "outs": 1,
         "strikes": 0
       }
     ],
@@ -18251,16 +18251,16 @@
         "base": 1,
         "status": 2,
         "date": "2026-12-12 19:30:00",
-        "part": 2,
-        "lastPlayByPlay": "Felix Reyes  Out: Rodado al Campo Corto - Primera Base",
-        "atBat": null,
+        "part": 1,
+        "lastPlayByPlay": "Rodolfo Castro Out: Elevado al Jardinero Derecho ",
+        "atBat": "Josh Lester ",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
         "savingPitcher": null,
-        "roundText": "Baja 6ta",
-        "currentInningNum": 6,
-        "battingTeam": "homeTeam",
+        "roundText": "Alta 7ma",
+        "currentInningNum": 7,
+        "battingTeam": "awayTeam",
         "adImage": null,
         "adLink": "",
         "banner": "",
@@ -18298,7 +18298,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 3,
+        "outs": 1,
         "strikes": 0
       }
     ],
@@ -21343,7 +21343,7 @@
           "id": 2311,
           "date": "2026-12-12 19:30:00",
           "status": 2,
-          "roundText": "Baja 6ta",
+          "roundText": "Alta 7ma",
           "awayTeam": {
             "id": 7,
             "name": "Estrellas",
@@ -22812,7 +22812,7 @@
           "id": 2311,
           "date": "2026-12-12 19:30:00",
           "status": 2,
-          "roundText": "Baja 6ta",
+          "roundText": "Alta 7ma",
           "awayTeam": {
             "id": 7,
             "name": "Estrellas",
@@ -22900,16 +22900,16 @@
       "season_id": 23,
       "status": 2,
       "date": "2026-12-12 19:30:00",
-      "roundText": "Baja 6ta",
-      "currentInningNum": 6,
-      "lastPlayByPlay": "Felix Reyes  Out: Rodado al Campo Corto - Primera Base",
+      "roundText": "Alta 7ma",
+      "currentInningNum": 7,
+      "lastPlayByPlay": "Rodolfo Castro Out: Elevado al Jardinero Derecho ",
       "counts": {
         "balls": 0,
         "strikes": 0,
-        "outs": 3
+        "outs": 1
       },
       "base_state": {
-        "battingTeam": "homeTeam",
+        "battingTeam": "awayTeam",
         "base": 1
       },
       "base_runners": {
@@ -23852,6 +23852,27 @@
               "ts": 1797128012
             }
           ]
+        },
+        {
+          "num": 7,
+          "half": "top",
+          "label": "Alta 7ma",
+          "plays": [
+            {
+              "reference_id": "21047-1-63",
+              "text": "Rodolfo Castro Out: Elevado al Jardinero Derecho ",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797128218
+            },
+            {
+              "reference_id": "21047-1-64",
+              "text": "Josh Lester  al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797128220
+            }
+          ]
         }
       ],
       "plays_summary_by_inning": [
@@ -23938,6 +23959,13 @@
           "label": "Baja 6ta",
           "total_plays": 3,
           "scoring_plays": 0
+        },
+        {
+          "num": 7,
+          "half": "top",
+          "label": "Alta 7ma",
+          "total_plays": 2,
+          "scoring_plays": 0
         }
       ],
       "innings_raw": [
@@ -23979,14 +24007,14 @@
         {
           "num": 6,
           "part": 2,
-          "is_last": 1,
+          "is_last": 0,
           "awayTeamRuns": 0,
           "homeTeamRuns": 0
         },
         {
           "num": 7,
           "part": 1,
-          "is_last": 0,
+          "is_last": 1,
           "awayTeamRuns": 0,
           "homeTeamRuns": 0
         },
