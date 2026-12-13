@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-13T02:39:06.074Z",
+    "scraped_at": "2026-12-13T02:40:10.661Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -639,12 +639,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 2,
         "status": 2,
         "date": "2026-12-12 19:30:00",
         "part": 1,
-        "lastPlayByPlay": "Cesar Prieto  Out: Elevado al Jardinero Izquierdo",
-        "atBat": "Jorge Mateo",
+        "lastPlayByPlay": "Jorge Mateo Base por Bolas ",
+        "atBat": "Raimel Tapia",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -688,9 +688,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 3,
+        "balls": 0,
         "outs": 1,
-        "strikes": 2
+        "strikes": 0
       }
     ],
     "upcoming": [
@@ -18248,12 +18248,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 2,
         "status": 2,
         "date": "2026-12-12 19:30:00",
         "part": 1,
-        "lastPlayByPlay": "Cesar Prieto  Out: Elevado al Jardinero Izquierdo",
-        "atBat": "Jorge Mateo",
+        "lastPlayByPlay": "Jorge Mateo Base por Bolas ",
+        "atBat": "Raimel Tapia",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -18297,9 +18297,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 3,
+        "balls": 0,
         "outs": 1,
-        "strikes": 2
+        "strikes": 0
       }
     ],
     "2026-12-13": [
@@ -22902,22 +22902,22 @@
       "date": "2026-12-12 19:30:00",
       "roundText": "Alta 8va",
       "currentInningNum": 8,
-      "lastPlayByPlay": "Cesar Prieto  Out: Elevado al Jardinero Izquierdo",
+      "lastPlayByPlay": "Jorge Mateo Base por Bolas ",
       "counts": {
-        "balls": 3,
-        "strikes": 2,
+        "balls": 0,
+        "strikes": 0,
         "outs": 1
       },
       "base_state": {
         "battingTeam": "awayTeam",
-        "base": 1
+        "base": 2
       },
       "base_runners": {
-        "on1B": false,
+        "on1B": true,
         "on2B": false,
         "on3B": false,
-        "runners": 0,
-        "mask": 1
+        "runners": 1,
+        "mask": 2
       },
       "betting": {
         "moneyline": {
@@ -23923,10 +23923,17 @@
             },
             {
               "reference_id": "21048-1-70",
-              "text": "Jorge Mateo al bate",
+              "text": "Jorge Mateo Base por Bolas ",
               "scored": false,
               "is_primary": true,
-              "ts": 1797129425
+              "ts": 1797129562
+            },
+            {
+              "reference_id": "21048-1-71",
+              "text": "Raimel Tapia al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797129566
             }
           ]
         }
@@ -24034,7 +24041,7 @@
           "num": 8,
           "half": "top",
           "label": "Alta 8va",
-          "total_plays": 2,
+          "total_plays": 3,
           "scoring_plays": 0
         }
       ],
