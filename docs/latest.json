@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-13T01:46:49.593Z",
+    "scraped_at": "2026-12-13T01:47:53.617Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -578,12 +578,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 2,
         "status": 2,
         "date": "2026-12-12 18:00:00",
         "part": 2,
-        "lastPlayByPlay": "",
-        "atBat": "Rober Moore",
+        "lastPlayByPlay": "Rober Moore Base por Bolas ",
+        "atBat": "Webster Rivas",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -627,9 +627,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 3,
+        "balls": 0,
         "outs": 0,
-        "strikes": 2
+        "strikes": 0
       },
       {
         "id": 2311,
@@ -18191,8 +18191,8 @@
         "status": 2,
         "date": "2026-12-12 18:00:00",
         "part": 2,
-        "lastPlayByPlay": "",
-        "atBat": "Rober Moore",
+        "lastPlayByPlay": "Rober Moore Base por Bolas ",
+        "atBat": "Webster Rivas",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -18248,7 +18248,7 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 2,
         "status": 2,
         "date": "2026-12-12 19:30:00",
         "part": 1,
@@ -21433,7 +21433,7 @@
       "date": "2026-12-12 18:00:00",
       "roundText": "Baja 9na",
       "currentInningNum": 9,
-      "lastPlayByPlay": "",
+      "lastPlayByPlay": "Rober Moore Base por Bolas ",
       "counts": {
         "balls": 0,
         "strikes": 0,
@@ -22552,10 +22552,17 @@
           "plays": [
             {
               "reference_id": "21040-2-81",
-              "text": "Rober Moore al bate",
+              "text": "Rober Moore Base por Bolas ",
               "scored": false,
               "is_primary": true,
-              "ts": 1797126286
+              "ts": 1797126413
+            },
+            {
+              "reference_id": "21040-2-82",
+              "text": "Webster Rivas al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797126418
             }
           ]
         }
@@ -22684,7 +22691,7 @@
           "num": 9,
           "half": "bottom",
           "label": "Baja 9na",
-          "total_plays": 1,
+          "total_plays": 2,
           "scoring_plays": 0
         }
       ],
@@ -22882,14 +22889,14 @@
       },
       "base_state": {
         "battingTeam": "awayTeam",
-        "base": 1
+        "base": 2
       },
       "base_runners": {
-        "on1B": false,
+        "on1B": true,
         "on2B": false,
         "on3B": false,
-        "runners": 0,
-        "mask": 1
+        "runners": 1,
+        "mask": 2
       },
       "betting": {
         "moneyline": {
