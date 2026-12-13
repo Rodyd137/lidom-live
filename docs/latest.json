@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-13T03:00:27.984Z",
+    "scraped_at": "2026-12-13T03:01:31.210Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -639,19 +639,19 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 2,
         "status": 2,
         "date": "2026-12-12 19:30:00",
-        "part": 1,
-        "lastPlayByPlay": "Rodolfo Castro Ponche (K) ",
-        "atBat": null,
+        "part": 2,
+        "lastPlayByPlay": "",
+        "atBat": "Felix Reyes",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
         "savingPitcher": null,
-        "roundText": "Alta 9na",
+        "roundText": "Baja 9na",
         "currentInningNum": 9,
-        "battingTeam": "awayTeam",
+        "battingTeam": "homeTeam",
         "adImage": null,
         "adLink": "",
         "banner": "",
@@ -689,7 +689,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 2,
+        "outs": 0,
         "strikes": 0
       }
     ],
@@ -18248,19 +18248,19 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 2,
         "status": 2,
         "date": "2026-12-12 19:30:00",
-        "part": 1,
-        "lastPlayByPlay": "Rodolfo Castro Ponche (K) ",
-        "atBat": null,
+        "part": 2,
+        "lastPlayByPlay": "",
+        "atBat": "Felix Reyes",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
         "savingPitcher": null,
-        "roundText": "Alta 9na",
+        "roundText": "Baja 9na",
         "currentInningNum": 9,
-        "battingTeam": "awayTeam",
+        "battingTeam": "homeTeam",
         "adImage": null,
         "adLink": "",
         "banner": "",
@@ -18298,7 +18298,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 2,
+        "outs": 0,
         "strikes": 0
       }
     ],
@@ -21343,7 +21343,7 @@
           "id": 2311,
           "date": "2026-12-12 19:30:00",
           "status": 2,
-          "roundText": "Alta 9na",
+          "roundText": "Baja 9na",
           "awayTeam": {
             "id": 7,
             "name": "Estrellas",
@@ -22812,7 +22812,7 @@
           "id": 2311,
           "date": "2026-12-12 19:30:00",
           "status": 2,
-          "roundText": "Alta 9na",
+          "roundText": "Baja 9na",
           "awayTeam": {
             "id": 7,
             "name": "Estrellas",
@@ -22900,24 +22900,24 @@
       "season_id": 23,
       "status": 2,
       "date": "2026-12-12 19:30:00",
-      "roundText": "Alta 9na",
+      "roundText": "Baja 9na",
       "currentInningNum": 9,
-      "lastPlayByPlay": "Rodolfo Castro Ponche (K) ",
+      "lastPlayByPlay": "",
       "counts": {
         "balls": 0,
         "strikes": 0,
-        "outs": 2
+        "outs": 0
       },
       "base_state": {
-        "battingTeam": "awayTeam",
-        "base": 1
+        "battingTeam": "homeTeam",
+        "base": 2
       },
       "base_runners": {
-        "on1B": false,
+        "on1B": true,
         "on2B": false,
         "on3B": false,
-        "runners": 0,
-        "mask": 1
+        "runners": 1,
+        "mask": 2
       },
       "betting": {
         "moneyline": {
@@ -24006,6 +24006,20 @@
               "ts": 1797130612
             }
           ]
+        },
+        {
+          "num": 9,
+          "half": "bottom",
+          "label": "Baja 9na",
+          "plays": [
+            {
+              "reference_id": "21049-2-80",
+              "text": "Felix Reyes al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797130854
+            }
+          ]
         }
       ],
       "plays_summary_by_inning": [
@@ -24127,6 +24141,13 @@
           "label": "Alta 9na",
           "total_plays": 3,
           "scoring_plays": 0
+        },
+        {
+          "num": 9,
+          "half": "bottom",
+          "label": "Baja 9na",
+          "total_plays": 1,
+          "scoring_plays": 0
         }
       ],
       "innings_raw": [
@@ -24188,7 +24209,7 @@
         },
         {
           "num": 9,
-          "part": 1,
+          "part": 2,
           "is_last": 1,
           "awayTeamRuns": 0,
           "homeTeamRuns": 0
