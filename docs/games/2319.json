@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2319",
-    "scraped_at": "2026-12-17T03:00:56.070Z",
+    "scraped_at": "2026-12-17T03:02:01.341Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -9,24 +9,24 @@
     "season_id": 23,
     "status": 2,
     "date": "2026-12-16 19:30:00",
-    "roundText": "Baja 8va",
-    "currentInningNum": 8,
-    "lastPlayByPlay": "A. Ortiz Out: Elevado al Jardinero Derecho ",
+    "roundText": "Alta 9na",
+    "currentInningNum": 9,
+    "lastPlayByPlay": "Rafael Lantigua  Out: Elevado al Jardinero Central",
     "counts": {
-      "balls": 2,
-      "strikes": 2,
-      "outs": 3
+      "balls": 0,
+      "strikes": 0,
+      "outs": 1
     },
     "base_state": {
-      "battingTeam": "homeTeam",
-      "base": 4
+      "battingTeam": "awayTeam",
+      "base": 1
     },
     "base_runners": {
       "on1B": false,
       "on2B": false,
-      "on3B": true,
-      "runners": 1,
-      "mask": 4
+      "on3B": false,
+      "runners": 0,
+      "mask": 1
     },
     "betting": {
       "moneyline": {
@@ -143,10 +143,10 @@
             "position": ""
           },
           {
-            "id": 6134,
+            "id": 6014,
             "team_id": 6,
-            "name": "Zoilo Almonte",
-            "abbreviation": "Zoilo Almonte",
+            "name": "Rafael Lantigua ",
+            "abbreviation": "R. Lantigua",
             "number": null,
             "dob": null,
             "height": "",
@@ -180,7 +180,7 @@
           "H2": 5
         },
         "probables": {
-          "pitcher": "Luis Frias",
+          "pitcher": "Jean Carlos Mejia",
           "era": "",
           "record": "",
           "debut": false
@@ -1111,6 +1111,27 @@
             "ts": 1797476303
           }
         ]
+      },
+      {
+        "num": 9,
+        "half": "top",
+        "label": "Alta 9na",
+        "plays": [
+          {
+            "reference_id": "21121-1-83",
+            "text": "Rafael Lantigua  Out: Elevado al Jardinero Central",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797476514
+          },
+          {
+            "reference_id": "21121-1-84",
+            "text": "Maick Collado al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797476517
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -1225,6 +1246,13 @@
         "label": "Baja 8va",
         "total_plays": 5,
         "scoring_plays": 1
+      },
+      {
+        "num": 9,
+        "half": "top",
+        "label": "Alta 9na",
+        "total_plays": 2,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
@@ -1280,14 +1308,14 @@
       {
         "num": 8,
         "part": 2,
-        "is_last": 1,
+        "is_last": 0,
         "awayTeamRuns": 0,
         "homeTeamRuns": 1
       },
       {
         "num": 9,
         "part": 1,
-        "is_last": 0,
+        "is_last": 1,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
       }
