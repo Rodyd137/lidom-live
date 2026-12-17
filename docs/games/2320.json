@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2320",
-    "scraped_at": "2026-12-17T01:37:22.590Z",
+    "scraped_at": "2026-12-17T01:38:27.423Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,11 +11,11 @@
     "date": "2026-12-16 19:30:00",
     "roundText": "Alta 7ma",
     "currentInningNum": 7,
-    "lastPlayByPlay": "",
+    "lastPlayByPlay": "Leody Taveras Out: Elevado al Tercera Base",
     "counts": {
       "balls": 0,
       "strikes": 0,
-      "outs": 0
+      "outs": 1
     },
     "base_state": {
       "battingTeam": "awayTeam",
@@ -870,6 +870,27 @@
             "ts": 1797471275
           }
         ]
+      },
+      {
+        "num": 7,
+        "half": "top",
+        "label": "Alta 7ma",
+        "plays": [
+          {
+            "reference_id": "21128-1-52",
+            "text": "Leody Taveras Out: Elevado al Tercera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797471483
+          },
+          {
+            "reference_id": "21128-1-53",
+            "text": "Jorge Bonifacio al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797471486
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -955,6 +976,13 @@
         "half": "bottom",
         "label": "Baja 6ta",
         "total_plays": 4,
+        "scoring_plays": 0
+      },
+      {
+        "num": 7,
+        "half": "top",
+        "label": "Alta 7ma",
+        "total_plays": 2,
         "scoring_plays": 0
       }
     ],
