@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2319",
-    "scraped_at": "2026-12-17T01:23:16.012Z",
+    "scraped_at": "2026-12-17T01:24:21.177Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -9,16 +9,16 @@
     "season_id": 23,
     "status": 2,
     "date": "2026-12-16 19:30:00",
-    "roundText": "Alta 5ta",
+    "roundText": "Baja 5ta",
     "currentInningNum": 5,
-    "lastPlayByPlay": "Felix Reyes Out: Elevado al Jardinero Izquierdo - Doble Play! - Jardinero Izquierdo - Segunda Base",
+    "lastPlayByPlay": "",
     "counts": {
       "balls": 0,
       "strikes": 0,
-      "outs": 3
+      "outs": 0
     },
     "base_state": {
-      "battingTeam": "awayTeam",
+      "battingTeam": "homeTeam",
       "base": 1
     },
     "base_runners": {
@@ -59,7 +59,7 @@
           "H2": 3
         },
         "probables": {
-          "pitcher": "Deyni Olivero",
+          "pitcher": "Ricardo Smith",
           "era": "",
           "record": "",
           "debut": false
@@ -807,6 +807,20 @@
             "ts": 1797470481
           }
         ]
+      },
+      {
+        "num": 5,
+        "half": "bottom",
+        "label": "Baja 5ta",
+        "plays": [
+          {
+            "reference_id": "21117-2-43",
+            "text": "T. Casas al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797470642
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -872,6 +886,13 @@
         "label": "Alta 5ta",
         "total_plays": 5,
         "scoring_plays": 0
+      },
+      {
+        "num": 5,
+        "half": "bottom",
+        "label": "Baja 5ta",
+        "total_plays": 1,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
@@ -905,7 +926,7 @@
       },
       {
         "num": 5,
-        "part": 1,
+        "part": 2,
         "is_last": 1,
         "awayTeamRuns": 1,
         "homeTeamRuns": 0
@@ -970,7 +991,7 @@
         "id": 2320,
         "date": "2026-12-16 19:30:00",
         "status": 2,
-        "roundText": "Alta 6ta",
+        "roundText": "Baja 6ta",
         "awayTeam": {
           "id": 3,
           "name": "Aguilas",
