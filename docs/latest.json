@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-17T01:16:42.331Z",
+    "scraped_at": "2026-12-17T01:17:47.171Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -517,12 +517,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 2,
+        "base": 1,
         "status": 2,
         "date": "2026-12-16 19:00:00",
         "part": 1,
-        "lastPlayByPlay": "Jonathan Guzman Out! Rodado de Selección.  Campo Corto - Segunda Base",
-        "atBat": "Miguel Amaya",
+        "lastPlayByPlay": "Miguel Amaya  Out: Rodado al Tercera Base - Segunda Base - Primera Base - Doble Play!",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -567,7 +567,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 1,
+        "outs": 3,
         "strikes": 0
       },
       {
@@ -594,7 +594,10 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": "",
+        "gameAlert": {
+          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/62805e34fcdf70fbf980df29eb65c92a.png",
+          "text": "Revisión Jugada"
+        },
         "awayTeam": {
           "id": 6,
           "name": "Toros",
@@ -644,7 +647,7 @@
         "date": "2026-12-16 19:30:00",
         "part": 1,
         "lastPlayByPlay": "",
-        "atBat": null,
+        "atBat": "Santiago Espinal",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -688,7 +691,7 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 1,
         "outs": 0,
         "strikes": 0
       }
@@ -18681,12 +18684,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 2,
+        "base": 1,
         "status": 2,
         "date": "2026-12-16 19:00:00",
         "part": 1,
-        "lastPlayByPlay": "Jonathan Guzman Out! Rodado de Selección.  Campo Corto - Segunda Base",
-        "atBat": "Miguel Amaya",
+        "lastPlayByPlay": "Miguel Amaya  Out: Rodado al Tercera Base - Segunda Base - Primera Base - Doble Play!",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -18731,7 +18734,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 1,
+        "outs": 3,
         "strikes": 0
       },
       {
@@ -18758,7 +18761,10 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": "",
+        "gameAlert": {
+          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/62805e34fcdf70fbf980df29eb65c92a.png",
+          "text": "Revisión Jugada"
+        },
         "awayTeam": {
           "id": 6,
           "name": "Toros",
@@ -18808,7 +18814,7 @@
         "date": "2026-12-16 19:30:00",
         "part": 1,
         "lastPlayByPlay": "",
-        "atBat": null,
+        "atBat": "Santiago Espinal",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -18852,7 +18858,7 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 1,
         "outs": 0,
         "strikes": 0
       }
@@ -19887,22 +19893,22 @@
       "date": "2026-12-16 19:00:00",
       "roundText": "Alta 6ta",
       "currentInningNum": 6,
-      "lastPlayByPlay": "Jonathan Guzman Out! Rodado de Selección.  Campo Corto - Segunda Base",
+      "lastPlayByPlay": "Miguel Amaya  Out: Rodado al Tercera Base - Segunda Base - Primera Base - Doble Play!",
       "counts": {
         "balls": 0,
         "strikes": 0,
-        "outs": 1
+        "outs": 3
       },
       "base_state": {
         "battingTeam": "awayTeam",
-        "base": 2
+        "base": 1
       },
       "base_runners": {
-        "on1B": true,
+        "on1B": false,
         "on2B": false,
         "on3B": false,
-        "runners": 1,
-        "mask": 2
+        "runners": 0,
+        "mask": 1
       },
       "betting": {
         "moneyline": {
@@ -20789,10 +20795,10 @@
             },
             {
               "reference_id": "21109-1-58",
-              "text": "Miguel Amaya al bate",
+              "text": "Miguel Amaya  Out: Rodado al Tercera Base - Segunda Base - Primera Base - Doble Play!",
               "scored": false,
               "is_primary": true,
-              "ts": 1797470195
+              "ts": 1797470218
             }
           ]
         }
@@ -22106,7 +22112,7 @@
       "currentInningNum": 6,
       "lastPlayByPlay": "",
       "counts": {
-        "balls": 0,
+        "balls": 1,
         "strikes": 0,
         "outs": 0
       },
@@ -22900,6 +22906,20 @@
               "ts": 1797470077
             }
           ]
+        },
+        {
+          "num": 6,
+          "half": "top",
+          "label": "Alta 6ta",
+          "plays": [
+            {
+              "reference_id": "21127-1-45",
+              "text": "Santiago Espinal al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797470232
+            }
+          ]
         }
       ],
       "plays_summary_by_inning": [
@@ -22971,6 +22991,13 @@
           "half": "bottom",
           "label": "Baja 5ta",
           "total_plays": 4,
+          "scoring_plays": 0
+        },
+        {
+          "num": 6,
+          "half": "top",
+          "label": "Alta 6ta",
+          "total_plays": 1,
           "scoring_plays": 0
         }
       ],
