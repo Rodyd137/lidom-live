@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2320",
-    "scraped_at": "2026-12-17T02:37:05.125Z",
+    "scraped_at": "2026-12-17T02:38:10.629Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,10 +11,10 @@
     "date": "2026-12-16 19:30:00",
     "roundText": "Alta 9na",
     "currentInningNum": 9,
-    "lastPlayByPlay": "",
+    "lastPlayByPlay": "Leody Taveras Cuadrangular! ",
     "counts": {
-      "balls": 2,
-      "strikes": 2,
+      "balls": 0,
+      "strikes": 0,
       "outs": 0
     },
     "base_state": {
@@ -53,8 +53,8 @@
         "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/f0fb0b8bc2a38afca24fa01fd5f74635.png",
         "permalink": "/equipo/aguilas-cibaenas",
         "totals": {
-          "R": 1,
-          "H": 5,
+          "R": 2,
+          "H": 6,
           "E": 1,
           "H2": 1
         },
@@ -333,15 +333,15 @@
         },
         {
           "num": 9,
-          "away": 0,
+          "away": 1,
           "home": 0
         }
       ],
       "extras": false,
       "totals": {
         "away": {
-          "R": 1,
-          "H": 5,
+          "R": 2,
+          "H": 6,
           "E": 1
         },
         "home": {
@@ -386,7 +386,7 @@
           },
           {
             "num": 9,
-            "R": 1
+            "R": 2
           }
         ],
         "home": [
@@ -1032,10 +1032,17 @@
         "plays": [
           {
             "reference_id": "21130-1-70",
-            "text": "Leody Taveras al bate",
+            "text": "Leody Taveras Cuadrangular! ",
+            "scored": true,
+            "is_primary": true,
+            "ts": 1797475067
+          },
+          {
+            "reference_id": "21130-1-71",
+            "text": "Cavan Biggio al bate",
             "scored": false,
             "is_primary": true,
-            "ts": 1797474818
+            "ts": 1797475088
           }
         ]
       }
@@ -1157,8 +1164,8 @@
         "num": 9,
         "half": "top",
         "label": "Alta 9na",
-        "total_plays": 1,
-        "scoring_plays": 0
+        "total_plays": 2,
+        "scoring_plays": 1
       }
     ],
     "innings_raw": [
@@ -1222,7 +1229,7 @@
         "num": 9,
         "part": 1,
         "is_last": 1,
-        "awayTeamRuns": 0,
+        "awayTeamRuns": 1,
         "homeTeamRuns": 0
       }
     ],
