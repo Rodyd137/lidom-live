@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-17T01:53:36.176Z",
+    "scraped_at": "2026-12-17T01:54:41.246Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -521,8 +521,8 @@
         "status": 2,
         "date": "2026-12-16 19:00:00",
         "part": 1,
-        "lastPlayByPlay": "Darlin Moquete Ponche (K) ",
-        "atBat": "Socrates Brito",
+        "lastPlayByPlay": "Socrates Brito Doble! 2 Carreras Impulsadas ",
+        "atBat": "Jonathan Guzman",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -533,7 +533,10 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": "",
+        "gameAlert": {
+          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/5a81ade1bc235d3d3edaf9081cba9bdd.png",
+          "text": "Cambio de Lanzador"
+        },
         "awayTeam": {
           "id": 4,
           "name": "Leones",
@@ -594,10 +597,7 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": {
-          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/5a81ade1bc235d3d3edaf9081cba9bdd.png",
-          "text": "Cambio de Lanzador"
-        },
+        "gameAlert": "",
         "awayTeam": {
           "id": 6,
           "name": "Toros",
@@ -609,7 +609,7 @@
           "runs_half": 3,
           "errors": 1,
           "hits": 7,
-          "pitcher": "Juan Carela",
+          "pitcher": "Justin Courney",
           "era": "",
           "debut": 0,
           "record": ""
@@ -632,7 +632,7 @@
         },
         "balls": 0,
         "outs": 2,
-        "strikes": 0
+        "strikes": 1
       },
       {
         "id": 2320,
@@ -697,67 +697,6 @@
       }
     ],
     "upcoming": [
-      {
-        "id": 2321,
-        "season_id": 23,
-        "moneyline_g": null,
-        "moneyline_h": null,
-        "handicap_g": null,
-        "handicap_h": null,
-        "over_under": null,
-        "base": 1,
-        "status": 1,
-        "date": "2026-12-18 19:15:00",
-        "part": 1,
-        "lastPlayByPlay": "",
-        "atBat": null,
-        "comment": null,
-        "winningPitcher": null,
-        "losingPitcher": null,
-        "savingPitcher": null,
-        "roundText": "Alta 1ra",
-        "currentInningNum": 1,
-        "battingTeam": "awayTeam",
-        "adImage": null,
-        "adLink": "",
-        "banner": "",
-        "gameAlert": "",
-        "awayTeam": {
-          "id": 7,
-          "name": "Estrellas",
-          "abbreviation": "EO",
-          "color": "159e46",
-          "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/bc83c5669a23ea41ef5f755bfbd50ebd.png",
-          "permalink": "/equipo/estrellas-orientales",
-          "runs": 0,
-          "runs_half": 0,
-          "errors": 0,
-          "hits": 0,
-          "pitcher": null,
-          "era": null,
-          "debut": 0,
-          "record": null
-        },
-        "homeTeam": {
-          "id": 4,
-          "name": "Leones",
-          "abbreviation": "LE",
-          "color": "db2319",
-          "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/3657a463e594aec7d83697355ad2e541.png",
-          "permalink": "/equipo/leones-del-escogido",
-          "runs": 0,
-          "runs_half": 0,
-          "errors": 0,
-          "hits": 0,
-          "pitcher": null,
-          "era": null,
-          "debut": 0,
-          "record": null
-        },
-        "balls": 0,
-        "outs": 0,
-        "strikes": 0
-      },
       {
         "id": 2322,
         "season_id": 23,
@@ -875,6 +814,67 @@
           "era": "",
           "debut": 0,
           "record": ""
+        },
+        "balls": 0,
+        "outs": 0,
+        "strikes": 0
+      },
+      {
+        "id": 2321,
+        "season_id": 23,
+        "moneyline_g": null,
+        "moneyline_h": null,
+        "handicap_g": null,
+        "handicap_h": null,
+        "over_under": null,
+        "base": 1,
+        "status": 1,
+        "date": "2026-12-18 19:15:00",
+        "part": 1,
+        "lastPlayByPlay": "",
+        "atBat": null,
+        "comment": null,
+        "winningPitcher": null,
+        "losingPitcher": null,
+        "savingPitcher": null,
+        "roundText": "Alta 1ra",
+        "currentInningNum": 1,
+        "battingTeam": "awayTeam",
+        "adImage": null,
+        "adLink": "",
+        "banner": "",
+        "gameAlert": "",
+        "awayTeam": {
+          "id": 7,
+          "name": "Estrellas",
+          "abbreviation": "EO",
+          "color": "159e46",
+          "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/bc83c5669a23ea41ef5f755bfbd50ebd.png",
+          "permalink": "/equipo/estrellas-orientales",
+          "runs": 0,
+          "runs_half": 0,
+          "errors": 0,
+          "hits": 0,
+          "pitcher": null,
+          "era": null,
+          "debut": 0,
+          "record": null
+        },
+        "homeTeam": {
+          "id": 4,
+          "name": "Leones",
+          "abbreviation": "LE",
+          "color": "db2319",
+          "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/3657a463e594aec7d83697355ad2e541.png",
+          "permalink": "/equipo/leones-del-escogido",
+          "runs": 0,
+          "runs_half": 0,
+          "errors": 0,
+          "hits": 0,
+          "pitcher": null,
+          "era": null,
+          "debut": 0,
+          "record": null
         },
         "balls": 0,
         "outs": 0,
@@ -18689,7 +18689,7 @@
         "date": "2026-12-16 19:00:00",
         "part": 1,
         "lastPlayByPlay": "Socrates Brito Doble! 2 Carreras Impulsadas ",
-        "atBat": null,
+        "atBat": "Jonathan Guzman",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -18700,7 +18700,10 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": "",
+        "gameAlert": {
+          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/5a81ade1bc235d3d3edaf9081cba9bdd.png",
+          "text": "Cambio de Lanzador"
+        },
         "awayTeam": {
           "id": 4,
           "name": "Leones",
@@ -18761,10 +18764,7 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": {
-          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/5a81ade1bc235d3d3edaf9081cba9bdd.png",
-          "text": "Cambio de Lanzador"
-        },
+        "gameAlert": "",
         "awayTeam": {
           "id": 6,
           "name": "Toros",
@@ -18776,7 +18776,7 @@
           "runs_half": 3,
           "errors": 1,
           "hits": 7,
-          "pitcher": "Juan Carela",
+          "pitcher": "Justin Courney",
           "era": "",
           "debut": 0,
           "record": ""
@@ -18799,7 +18799,7 @@
         },
         "balls": 0,
         "outs": 2,
-        "strikes": 0
+        "strikes": 1
       },
       {
         "id": 2320,
@@ -18864,67 +18864,6 @@
       }
     ],
     "2026-12-18": [
-      {
-        "id": 2321,
-        "season_id": 23,
-        "moneyline_g": null,
-        "moneyline_h": null,
-        "handicap_g": null,
-        "handicap_h": null,
-        "over_under": null,
-        "base": 1,
-        "status": 1,
-        "date": "2026-12-18 19:15:00",
-        "part": 1,
-        "lastPlayByPlay": "",
-        "atBat": null,
-        "comment": null,
-        "winningPitcher": null,
-        "losingPitcher": null,
-        "savingPitcher": null,
-        "roundText": "Alta 1ra",
-        "currentInningNum": 1,
-        "battingTeam": "awayTeam",
-        "adImage": null,
-        "adLink": "",
-        "banner": "",
-        "gameAlert": "",
-        "awayTeam": {
-          "id": 7,
-          "name": "Estrellas",
-          "abbreviation": "EO",
-          "color": "159e46",
-          "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/bc83c5669a23ea41ef5f755bfbd50ebd.png",
-          "permalink": "/equipo/estrellas-orientales",
-          "runs": 0,
-          "runs_half": 0,
-          "errors": 0,
-          "hits": 0,
-          "pitcher": null,
-          "era": null,
-          "debut": 0,
-          "record": null
-        },
-        "homeTeam": {
-          "id": 4,
-          "name": "Leones",
-          "abbreviation": "LE",
-          "color": "db2319",
-          "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/3657a463e594aec7d83697355ad2e541.png",
-          "permalink": "/equipo/leones-del-escogido",
-          "runs": 0,
-          "runs_half": 0,
-          "errors": 0,
-          "hits": 0,
-          "pitcher": null,
-          "era": null,
-          "debut": 0,
-          "record": null
-        },
-        "balls": 0,
-        "outs": 0,
-        "strikes": 0
-      },
       {
         "id": 2322,
         "season_id": 23,
@@ -19042,6 +18981,67 @@
           "era": "",
           "debut": 0,
           "record": ""
+        },
+        "balls": 0,
+        "outs": 0,
+        "strikes": 0
+      },
+      {
+        "id": 2321,
+        "season_id": 23,
+        "moneyline_g": null,
+        "moneyline_h": null,
+        "handicap_g": null,
+        "handicap_h": null,
+        "over_under": null,
+        "base": 1,
+        "status": 1,
+        "date": "2026-12-18 19:15:00",
+        "part": 1,
+        "lastPlayByPlay": "",
+        "atBat": null,
+        "comment": null,
+        "winningPitcher": null,
+        "losingPitcher": null,
+        "savingPitcher": null,
+        "roundText": "Alta 1ra",
+        "currentInningNum": 1,
+        "battingTeam": "awayTeam",
+        "adImage": null,
+        "adLink": "",
+        "banner": "",
+        "gameAlert": "",
+        "awayTeam": {
+          "id": 7,
+          "name": "Estrellas",
+          "abbreviation": "EO",
+          "color": "159e46",
+          "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/bc83c5669a23ea41ef5f755bfbd50ebd.png",
+          "permalink": "/equipo/estrellas-orientales",
+          "runs": 0,
+          "runs_half": 0,
+          "errors": 0,
+          "hits": 0,
+          "pitcher": null,
+          "era": null,
+          "debut": 0,
+          "record": null
+        },
+        "homeTeam": {
+          "id": 4,
+          "name": "Leones",
+          "abbreviation": "LE",
+          "color": "db2319",
+          "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/3657a463e594aec7d83697355ad2e541.png",
+          "permalink": "/equipo/leones-del-escogido",
+          "runs": 0,
+          "runs_half": 0,
+          "errors": 0,
+          "hits": 0,
+          "pitcher": null,
+          "era": null,
+          "debut": 0,
+          "record": null
         },
         "balls": 0,
         "outs": 0,
@@ -20914,6 +20914,13 @@
               "scored": true,
               "is_primary": true,
               "ts": 1797472415
+            },
+            {
+              "reference_id": "21111-1-73",
+              "text": "Jonathan Guzman al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797472439
             }
           ]
         }
@@ -21021,7 +21028,7 @@
           "num": 8,
           "half": "top",
           "label": "Alta 8va",
-          "total_plays": 4,
+          "total_plays": 5,
           "scoring_plays": 1
         }
       ],
@@ -21214,7 +21221,7 @@
       "lastPlayByPlay": "C. Adames Base por Bolas ",
       "counts": {
         "balls": 0,
-        "strikes": 0,
+        "strikes": 1,
         "outs": 2
       },
       "base_state": {
@@ -21259,7 +21266,7 @@
             "H2": 3
           },
           "probables": {
-            "pitcher": "Juan Carela",
+            "pitcher": "Justin Courney",
             "era": "",
             "record": "",
             "debut": false
