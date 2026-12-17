@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-17T02:21:50.252Z",
+    "scraped_at": "2026-12-17T02:22:54.647Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -578,12 +578,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 2,
+        "base": 1,
         "status": 2,
         "date": "2026-12-16 19:30:00",
         "part": 1,
-        "lastPlayByPlay": "Gilberto Celestino  Sencillo y 1 Carrera Impulsada ",
-        "atBat": "Felix Reyes",
+        "lastPlayByPlay": "Felix Reyes Out! Rodado de Selección.  Campo Corto - Segunda Base",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -628,7 +628,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 2,
+        "outs": 3,
         "strikes": 0
       },
       {
@@ -644,7 +644,7 @@
         "date": "2026-12-16 19:30:00",
         "part": 2,
         "lastPlayByPlay": "Robinson Cano Sencillo y 1 Carrera Impulsada ",
-        "atBat": null,
+        "atBat": "Rodolfo Castro",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -655,7 +655,10 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": "",
+        "gameAlert": {
+          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/5a81ade1bc235d3d3edaf9081cba9bdd.png",
+          "text": "Cambio de Lanzador"
+        },
         "awayTeam": {
           "id": 3,
           "name": "Aguilas",
@@ -18742,12 +18745,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 2,
+        "base": 1,
         "status": 2,
         "date": "2026-12-16 19:30:00",
         "part": 1,
-        "lastPlayByPlay": "Gilberto Celestino  Sencillo y 1 Carrera Impulsada ",
-        "atBat": "Felix Reyes",
+        "lastPlayByPlay": "Felix Reyes Out! Rodado de Selección.  Campo Corto - Segunda Base",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -18792,7 +18795,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 2,
+        "outs": 3,
         "strikes": 0
       },
       {
@@ -18808,7 +18811,7 @@
         "date": "2026-12-16 19:30:00",
         "part": 2,
         "lastPlayByPlay": "Robinson Cano Sencillo y 1 Carrera Impulsada ",
-        "atBat": null,
+        "atBat": "Rodolfo Castro",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -18819,7 +18822,10 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": "",
+        "gameAlert": {
+          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/5a81ade1bc235d3d3edaf9081cba9bdd.png",
+          "text": "Cambio de Lanzador"
+        },
         "awayTeam": {
           "id": 3,
           "name": "Aguilas",
@@ -21317,22 +21323,22 @@
       "date": "2026-12-16 19:30:00",
       "roundText": "Alta 7ma",
       "currentInningNum": 7,
-      "lastPlayByPlay": "Gilberto Celestino  Sencillo y 1 Carrera Impulsada ",
+      "lastPlayByPlay": "Felix Reyes Out! Rodado de Selección.  Campo Corto - Segunda Base",
       "counts": {
         "balls": 0,
         "strikes": 0,
-        "outs": 2
+        "outs": 3
       },
       "base_state": {
         "battingTeam": "awayTeam",
-        "base": 2
+        "base": 1
       },
       "base_runners": {
-        "on1B": true,
+        "on1B": false,
         "on2B": false,
         "on3B": false,
-        "runners": 1,
-        "mask": 2
+        "runners": 0,
+        "mask": 1
       },
       "betting": {
         "moneyline": {
@@ -22310,10 +22316,10 @@
             },
             {
               "reference_id": "21119-1-69",
-              "text": "Felix Reyes al bate",
+              "text": "Felix Reyes Out! Rodado de Selección.  Campo Corto - Segunda Base",
               "scored": false,
               "is_primary": true,
-              "ts": 1797474058
+              "ts": 1797474170
             }
           ]
         }
@@ -23587,6 +23593,13 @@
               "scored": true,
               "is_primary": true,
               "ts": 1797474093
+            },
+            {
+              "reference_id": "21129-2-67",
+              "text": "Rodolfo Castro al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797474114
             }
           ]
         }
@@ -23701,7 +23714,7 @@
           "num": 8,
           "half": "bottom",
           "label": "Baja 8va",
-          "total_plays": 3,
+          "total_plays": 4,
           "scoring_plays": 1
         }
       ],
