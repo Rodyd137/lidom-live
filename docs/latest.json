@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-17T02:06:37.699Z",
+    "scraped_at": "2026-12-17T02:07:42.590Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -533,7 +533,10 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": "",
+        "gameAlert": {
+          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/874270c2a6112adca2a2af54cd9588c4.png",
+          "text": "Discusión Arbitral"
+        },
         "awayTeam": {
           "id": 4,
           "name": "Leones",
@@ -594,10 +597,7 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": {
-          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/5a81ade1bc235d3d3edaf9081cba9bdd.png",
-          "text": "Cambio de Lanzador"
-        },
+        "gameAlert": "",
         "awayTeam": {
           "id": 6,
           "name": "Toros",
@@ -609,7 +609,7 @@
           "runs_half": 3,
           "errors": 1,
           "hits": 7,
-          "pitcher": "Dan Kubiuk",
+          "pitcher": "William Bormie",
           "era": "",
           "debut": 0,
           "record": ""
@@ -647,7 +647,7 @@
         "date": "2026-12-16 19:30:00",
         "part": 1,
         "lastPlayByPlay": "",
-        "atBat": null,
+        "atBat": "Santiago Espinal",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -691,9 +691,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 1,
         "outs": 0,
-        "strikes": 0
+        "strikes": 1
       }
     ],
     "upcoming": [
@@ -18700,7 +18700,10 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": "",
+        "gameAlert": {
+          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/874270c2a6112adca2a2af54cd9588c4.png",
+          "text": "Discusión Arbitral"
+        },
         "awayTeam": {
           "id": 4,
           "name": "Leones",
@@ -18761,10 +18764,7 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": {
-          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/5a81ade1bc235d3d3edaf9081cba9bdd.png",
-          "text": "Cambio de Lanzador"
-        },
+        "gameAlert": "",
         "awayTeam": {
           "id": 6,
           "name": "Toros",
@@ -18776,7 +18776,7 @@
           "runs_half": 3,
           "errors": 1,
           "hits": 7,
-          "pitcher": "Dan Kubiuk",
+          "pitcher": "William Bormie",
           "era": "",
           "debut": 0,
           "record": ""
@@ -18814,7 +18814,7 @@
         "date": "2026-12-16 19:30:00",
         "part": 1,
         "lastPlayByPlay": "",
-        "atBat": null,
+        "atBat": "Santiago Espinal",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -18858,9 +18858,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 1,
         "outs": 0,
-        "strikes": 0
+        "strikes": 1
       }
     ],
     "2026-12-18": [
@@ -21308,7 +21308,7 @@
             "H2": 3
           },
           "probables": {
-            "pitcher": "Dan Kubiuk",
+            "pitcher": "William Bormie",
             "era": "",
             "record": "",
             "debut": false
@@ -22479,8 +22479,8 @@
       "currentInningNum": 8,
       "lastPlayByPlay": "",
       "counts": {
-        "balls": 0,
-        "strikes": 0,
+        "balls": 1,
+        "strikes": 1,
         "outs": 0
       },
       "base_state": {
@@ -23413,6 +23413,20 @@
               "ts": 1797473037
             }
           ]
+        },
+        {
+          "num": 8,
+          "half": "top",
+          "label": "Alta 8va",
+          "plays": [
+            {
+              "reference_id": "21129-1-61",
+              "text": "Santiago Espinal al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797473212
+            }
+          ]
         }
       ],
       "plays_summary_by_inning": [
@@ -23512,6 +23526,13 @@
           "half": "bottom",
           "label": "Baja 7ma",
           "total_plays": 3,
+          "scoring_plays": 0
+        },
+        {
+          "num": 8,
+          "half": "top",
+          "label": "Alta 8va",
+          "total_plays": 1,
           "scoring_plays": 0
         }
       ],
