@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2320",
-    "scraped_at": "2026-12-17T02:16:27.969Z",
+    "scraped_at": "2026-12-17T02:17:33.323Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,22 +11,22 @@
     "date": "2026-12-16 19:30:00",
     "roundText": "Baja 8va",
     "currentInningNum": 8,
-    "lastPlayByPlay": "",
+    "lastPlayByPlay": "Wilin Rosario Base por Bolas ",
     "counts": {
-      "balls": 3,
-      "strikes": 1,
+      "balls": 0,
+      "strikes": 0,
       "outs": 0
     },
     "base_state": {
       "battingTeam": "homeTeam",
-      "base": 1
+      "base": 2
     },
     "base_runners": {
-      "on1B": false,
+      "on1B": true,
       "on2B": false,
       "on3B": false,
-      "runners": 0,
-      "mask": 1
+      "runners": 1,
+      "mask": 2
     },
     "betting": {
       "moneyline": {
@@ -983,10 +983,17 @@
         "plays": [
           {
             "reference_id": "21129-2-64",
-            "text": "Wilin Rosario al bate",
+            "text": "Wilin Rosario Base por Bolas ",
             "scored": false,
             "is_primary": true,
-            "ts": 1797473692
+            "ts": 1797473823
+          },
+          {
+            "reference_id": "21129-2-65",
+            "text": "Oscar Gonzalez al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797473830
           }
         ]
       }
@@ -1101,7 +1108,7 @@
         "num": 8,
         "half": "bottom",
         "label": "Baja 8va",
-        "total_plays": 1,
+        "total_plays": 2,
         "scoring_plays": 0
       }
     ],
