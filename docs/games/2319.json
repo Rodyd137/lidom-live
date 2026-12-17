@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2319",
-    "scraped_at": "2026-12-17T01:46:03.557Z",
+    "scraped_at": "2026-12-17T01:47:08.071Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -19,14 +19,14 @@
     },
     "base_state": {
       "battingTeam": "homeTeam",
-      "base": 1
+      "base": 2
     },
     "base_runners": {
-      "on1B": false,
+      "on1B": true,
       "on2B": false,
       "on3B": false,
-      "runners": 0,
-      "mask": 1
+      "runners": 1,
+      "mask": 2
     },
     "betting": {
       "moneyline": {
@@ -884,6 +884,27 @@
             "ts": 1797471714
           }
         ]
+      },
+      {
+        "num": 6,
+        "half": "bottom",
+        "label": "Baja 6ta",
+        "plays": [
+          {
+            "reference_id": "21118-2-52",
+            "text": "E. Florial Base por Bolas ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797471999
+          },
+          {
+            "reference_id": "21118-2-53",
+            "text": "Gustavo Nuñez al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797472006
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -962,6 +983,13 @@
         "half": "top",
         "label": "Alta 6ta",
         "total_plays": 4,
+        "scoring_plays": 0
+      },
+      {
+        "num": 6,
+        "half": "bottom",
+        "label": "Baja 6ta",
+        "total_plays": 2,
         "scoring_plays": 0
       }
     ],

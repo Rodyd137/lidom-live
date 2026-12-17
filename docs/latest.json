@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-17T01:46:01.037Z",
+    "scraped_at": "2026-12-17T01:47:05.773Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -522,7 +522,7 @@
         "date": "2026-12-16 19:00:00",
         "part": 1,
         "lastPlayByPlay": "",
-        "atBat": null,
+        "atBat": "Jesus Baez",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -561,12 +561,12 @@
           "runs_half": 10,
           "errors": 1,
           "hits": 10,
-          "pitcher": "Alimber Santa",
+          "pitcher": "Tyler Thomar",
           "era": "",
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 1,
         "outs": 0,
         "strikes": 0
       },
@@ -578,12 +578,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 2,
         "status": 2,
         "date": "2026-12-16 19:30:00",
         "part": 2,
         "lastPlayByPlay": "",
-        "atBat": null,
+        "atBat": "Gustavo Nuñez",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -688,7 +688,7 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 1,
+        "balls": 3,
         "outs": 2,
         "strikes": 2
       }
@@ -18686,7 +18686,7 @@
         "date": "2026-12-16 19:00:00",
         "part": 1,
         "lastPlayByPlay": "",
-        "atBat": null,
+        "atBat": "Jesus Baez",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -18730,7 +18730,7 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 1,
         "outs": 0,
         "strikes": 0
       },
@@ -18742,12 +18742,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 2,
         "status": 2,
         "date": "2026-12-16 19:30:00",
         "part": 2,
         "lastPlayByPlay": "",
-        "atBat": null,
+        "atBat": "Gustavo Nuñez",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -18852,7 +18852,7 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 1,
+        "balls": 3,
         "outs": 2,
         "strikes": 2
       }
@@ -19889,7 +19889,7 @@
       "currentInningNum": 8,
       "lastPlayByPlay": "",
       "counts": {
-        "balls": 0,
+        "balls": 1,
         "strikes": 0,
         "outs": 0
       },
@@ -19964,21 +19964,10 @@
               "position": ""
             },
             {
-              "id": 6370,
+              "id": 6361,
               "team_id": 4,
-              "name": "Marco Hernandez",
-              "abbreviation": "M. Hernandez",
-              "number": null,
-              "dob": null,
-              "height": "",
-              "image": null,
-              "position": ""
-            },
-            {
-              "id": 6286,
-              "team_id": 4,
-              "name": "Gregory Polanco",
-              "abbreviation": "Gregory Polanco",
+              "name": "Jesus Baez",
+              "abbreviation": "J. Baez",
               "number": null,
               "dob": null,
               "height": "",
@@ -20886,6 +20875,20 @@
               "ts": 1797471831
             }
           ]
+        },
+        {
+          "num": 8,
+          "half": "top",
+          "label": "Alta 8va",
+          "plays": [
+            {
+              "reference_id": "21111-1-69",
+              "text": "Jesus Baez al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797471975
+            }
+          ]
         }
       ],
       "plays_summary_by_inning": [
@@ -20985,6 +20988,13 @@
           "half": "bottom",
           "label": "Baja 7ma",
           "total_plays": 3,
+          "scoring_plays": 0
+        },
+        {
+          "num": 8,
+          "half": "top",
+          "label": "Alta 8va",
+          "total_plays": 1,
           "scoring_plays": 0
         }
       ],
@@ -21182,14 +21192,14 @@
       },
       "base_state": {
         "battingTeam": "homeTeam",
-        "base": 1
+        "base": 2
       },
       "base_runners": {
-        "on1B": false,
+        "on1B": true,
         "on2B": false,
         "on3B": false,
-        "runners": 0,
-        "mask": 1
+        "runners": 1,
+        "mask": 2
       },
       "betting": {
         "moneyline": {
@@ -22047,6 +22057,27 @@
               "ts": 1797471714
             }
           ]
+        },
+        {
+          "num": 6,
+          "half": "bottom",
+          "label": "Baja 6ta",
+          "plays": [
+            {
+              "reference_id": "21118-2-52",
+              "text": "E. Florial Base por Bolas ",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797471999
+            },
+            {
+              "reference_id": "21118-2-53",
+              "text": "Gustavo Nuñez al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797472006
+            }
+          ]
         }
       ],
       "plays_summary_by_inning": [
@@ -22125,6 +22156,13 @@
           "half": "top",
           "label": "Alta 6ta",
           "total_plays": 4,
+          "scoring_plays": 0
+        },
+        {
+          "num": 6,
+          "half": "bottom",
+          "label": "Baja 6ta",
+          "total_plays": 2,
           "scoring_plays": 0
         }
       ],
@@ -22316,7 +22354,7 @@
       "currentInningNum": 7,
       "lastPlayByPlay": "Rober Moore Ponche (K) ",
       "counts": {
-        "balls": 1,
+        "balls": 3,
         "strikes": 2,
         "outs": 2
       },
