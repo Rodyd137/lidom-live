@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2319",
-    "scraped_at": "2026-12-17T02:26:11.890Z",
+    "scraped_at": "2026-12-17T02:27:17.532Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -9,16 +9,16 @@
     "season_id": 23,
     "status": 2,
     "date": "2026-12-16 19:30:00",
-    "roundText": "Alta 7ma",
+    "roundText": "Baja 7ma",
     "currentInningNum": 7,
-    "lastPlayByPlay": "Felix Reyes Out! Rodado de Selección.  Campo Corto - Segunda Base",
+    "lastPlayByPlay": "Angel Feliz Ponche (K) ",
     "counts": {
       "balls": 0,
       "strikes": 0,
-      "outs": 3
+      "outs": 0
     },
     "base_state": {
-      "battingTeam": "awayTeam",
+      "battingTeam": "homeTeam",
       "base": 1
     },
     "base_runners": {
@@ -59,7 +59,7 @@
           "H2": 3
         },
         "probables": {
-          "pitcher": "William Bormie",
+          "pitcher": "Yaramil Hiraldo",
           "era": "",
           "record": "",
           "debut": false
@@ -1010,6 +1010,27 @@
             "ts": 1797474170
           }
         ]
+      },
+      {
+        "num": 7,
+        "half": "bottom",
+        "label": "Baja 7ma",
+        "plays": [
+          {
+            "reference_id": "21119-2-70",
+            "text": "Angel Feliz Ponche (K) ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797474428
+          },
+          {
+            "reference_id": "21119-2-71",
+            "text": "E. Florial al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797474431
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -1103,6 +1124,13 @@
         "label": "Alta 7ma",
         "total_plays": 6,
         "scoring_plays": 1
+      },
+      {
+        "num": 7,
+        "half": "bottom",
+        "label": "Baja 7ma",
+        "total_plays": 2,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
@@ -1150,7 +1178,7 @@
       },
       {
         "num": 7,
-        "part": 1,
+        "part": 2,
         "is_last": 1,
         "awayTeamRuns": 1,
         "homeTeamRuns": 0

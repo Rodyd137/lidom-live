@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2320",
-    "scraped_at": "2026-12-17T02:26:11.912Z",
+    "scraped_at": "2026-12-17T02:27:17.633Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,7 +11,7 @@
     "date": "2026-12-16 19:30:00",
     "roundText": "Baja 8va",
     "currentInningNum": 8,
-    "lastPlayByPlay": "Robinson Cano Sencillo y 1 Carrera Impulsada ",
+    "lastPlayByPlay": "Rodolfo Castro Sencillo Carrera Empujada",
     "counts": {
       "balls": 0,
       "strikes": 0,
@@ -19,14 +19,14 @@
     },
     "base_state": {
       "battingTeam": "homeTeam",
-      "base": 2
+      "base": 4
     },
     "base_runners": {
-      "on1B": true,
+      "on1B": false,
       "on2B": false,
-      "on3B": false,
+      "on3B": true,
       "runners": 1,
-      "mask": 2
+      "mask": 4
     },
     "betting": {
       "moneyline": {
@@ -1004,10 +1004,17 @@
           },
           {
             "reference_id": "21129-2-67",
-            "text": "Rodolfo Castro al bate",
+            "text": "Rodolfo Castro Sencillo Carrera Empujada",
+            "scored": true,
+            "is_primary": true,
+            "ts": 1797474402
+          },
+          {
+            "reference_id": "21129-2-68",
+            "text": "Josh Lester  al bate",
             "scored": false,
             "is_primary": true,
-            "ts": 1797474114
+            "ts": 1797474428
           }
         ]
       }
@@ -1122,8 +1129,8 @@
         "num": 8,
         "half": "bottom",
         "label": "Baja 8va",
-        "total_plays": 4,
-        "scoring_plays": 1
+        "total_plays": 5,
+        "scoring_plays": 2
       }
     ],
     "innings_raw": [
@@ -1222,7 +1229,7 @@
         "id": 2319,
         "date": "2026-12-16 19:30:00",
         "status": 2,
-        "roundText": "Alta 7ma",
+        "roundText": "Baja 7ma",
         "awayTeam": {
           "id": 6,
           "name": "Toros",
