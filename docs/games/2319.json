@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2319",
-    "scraped_at": "2026-12-17T02:20:47.970Z",
+    "scraped_at": "2026-12-17T02:21:52.690Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,7 +11,7 @@
     "date": "2026-12-16 19:30:00",
     "roundText": "Alta 7ma",
     "currentInningNum": 7,
-    "lastPlayByPlay": "Ronny Simon Triple! Jardinero Central",
+    "lastPlayByPlay": "Gilberto Celestino  Sencillo y 1 Carrera Impulsada ",
     "counts": {
       "balls": 0,
       "strikes": 0,
@@ -19,14 +19,14 @@
     },
     "base_state": {
       "battingTeam": "awayTeam",
-      "base": 4
+      "base": 2
     },
     "base_runners": {
-      "on1B": false,
+      "on1B": true,
       "on2B": false,
-      "on3B": true,
+      "on3B": false,
       "runners": 1,
-      "mask": 4
+      "mask": 2
     },
     "betting": {
       "moneyline": {
@@ -53,8 +53,8 @@
         "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/0d180431331e93a791f23a77d4b94122.png",
         "permalink": "/equipo/toros-del-este",
         "totals": {
-          "R": 3,
-          "H": 8,
+          "R": 4,
+          "H": 9,
           "E": 1,
           "H2": 3
         },
@@ -180,7 +180,7 @@
           "H2": 5
         },
         "probables": {
-          "pitcher": " Enyel De Los Santos",
+          "pitcher": "Michael Arias",
           "era": "",
           "record": "",
           "debut": false
@@ -323,7 +323,7 @@
         },
         {
           "num": 7,
-          "away": 0,
+          "away": 1,
           "home": 0
         },
         {
@@ -340,8 +340,8 @@
       "extras": false,
       "totals": {
         "away": {
-          "R": 3,
-          "H": 8,
+          "R": 4,
+          "H": 9,
           "E": 1
         },
         "home": {
@@ -378,15 +378,15 @@
           },
           {
             "num": 7,
-            "R": 3
+            "R": 4
           },
           {
             "num": 8,
-            "R": 3
+            "R": 4
           },
           {
             "num": 9,
-            "R": 3
+            "R": 4
           }
         ],
         "home": [
@@ -997,10 +997,17 @@
           },
           {
             "reference_id": "21119-1-68",
-            "text": "Gilberto Celestino  al bate",
+            "text": "Gilberto Celestino  Sencillo y 1 Carrera Impulsada ",
+            "scored": true,
+            "is_primary": true,
+            "ts": 1797474057
+          },
+          {
+            "reference_id": "21119-1-69",
+            "text": "Felix Reyes al bate",
             "scored": false,
             "is_primary": true,
-            "ts": 1797473992
+            "ts": 1797474058
           }
         ]
       }
@@ -1094,8 +1101,8 @@
         "num": 7,
         "half": "top",
         "label": "Alta 7ma",
-        "total_plays": 5,
-        "scoring_plays": 0
+        "total_plays": 6,
+        "scoring_plays": 1
       }
     ],
     "innings_raw": [
@@ -1145,7 +1152,7 @@
         "num": 7,
         "part": 1,
         "is_last": 1,
-        "awayTeamRuns": 0,
+        "awayTeamRuns": 1,
         "homeTeamRuns": 0
       },
       {
@@ -1168,7 +1175,7 @@
         "id": 2318,
         "date": "2026-12-16 19:00:00",
         "status": 2,
-        "roundText": "Baja 8va",
+        "roundText": "Alta 9na",
         "awayTeam": {
           "id": 4,
           "name": "Leones",
@@ -1210,8 +1217,8 @@
           "name": "Estrellas",
           "abbr": "EO",
           "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/bc83c5669a23ea41ef5f755bfbd50ebd.png",
-          "runs": 1,
-          "hits": 5,
+          "runs": 2,
+          "hits": 6,
           "errors": 2,
           "permalink": "/equipo/estrellas-orientales"
         }
