@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-17T02:03:22.175Z",
+    "scraped_at": "2026-12-17T02:04:27.193Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -517,12 +517,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 2,
         "status": 2,
         "date": "2026-12-16 19:00:00",
         "part": 2,
-        "lastPlayByPlay": "",
-        "atBat": "Julio Carreras",
+        "lastPlayByPlay": "Julio Carreras Base por Bolas ",
+        "atBat": "Carlos Jorge ",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -545,7 +545,7 @@
           "runs_half": 3,
           "errors": 1,
           "hits": 11,
-          "pitcher": "Brian McKenna",
+          "pitcher": "Nick Vespi",
           "era": "",
           "debut": 0,
           "record": ""
@@ -583,7 +583,7 @@
         "date": "2026-12-16 19:30:00",
         "part": 2,
         "lastPlayByPlay": "Elier Hernandez Sencillo y 1 Carrera Impulsada ",
-        "atBat": null,
+        "atBat": "Bryan Lavastida",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -642,16 +642,16 @@
         "base": 1,
         "status": 2,
         "date": "2026-12-16 19:30:00",
-        "part": 2,
-        "lastPlayByPlay": "Fernando Tatis Jr Ponche (K) ",
-        "atBat": "Raimel Tapia",
+        "part": 1,
+        "lastPlayByPlay": "",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
         "savingPitcher": null,
-        "roundText": "Baja 7ma",
-        "currentInningNum": 7,
-        "battingTeam": "homeTeam",
+        "roundText": "Alta 8va",
+        "currentInningNum": 8,
+        "battingTeam": "awayTeam",
         "adImage": null,
         "adLink": "",
         "banner": "",
@@ -688,9 +688,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 2,
-        "outs": 2,
-        "strikes": 1
+        "balls": 0,
+        "outs": 0,
+        "strikes": 0
       }
     ],
     "upcoming": [
@@ -18681,12 +18681,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 2,
         "status": 2,
         "date": "2026-12-16 19:00:00",
         "part": 2,
-        "lastPlayByPlay": "",
-        "atBat": "Julio Carreras",
+        "lastPlayByPlay": "Julio Carreras Base por Bolas ",
+        "atBat": "Carlos Jorge ",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -18709,7 +18709,7 @@
           "runs_half": 3,
           "errors": 1,
           "hits": 11,
-          "pitcher": "Brian McKenna",
+          "pitcher": "Nick Vespi",
           "era": "",
           "debut": 0,
           "record": ""
@@ -18806,16 +18806,16 @@
         "base": 1,
         "status": 2,
         "date": "2026-12-16 19:30:00",
-        "part": 2,
-        "lastPlayByPlay": "Fernando Tatis Jr Ponche (K) ",
-        "atBat": "Raimel Tapia",
+        "part": 1,
+        "lastPlayByPlay": "",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
         "savingPitcher": null,
-        "roundText": "Baja 7ma",
-        "currentInningNum": 7,
-        "battingTeam": "homeTeam",
+        "roundText": "Alta 8va",
+        "currentInningNum": 8,
+        "battingTeam": "awayTeam",
         "adImage": null,
         "adLink": "",
         "banner": "",
@@ -18852,9 +18852,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 2,
-        "outs": 2,
-        "strikes": 1
+        "balls": 0,
+        "outs": 0,
+        "strikes": 0
       }
     ],
     "2026-12-18": [
@@ -19887,7 +19887,7 @@
       "date": "2026-12-16 19:00:00",
       "roundText": "Baja 8va",
       "currentInningNum": 8,
-      "lastPlayByPlay": "",
+      "lastPlayByPlay": "Julio Carreras Base por Bolas ",
       "counts": {
         "balls": 0,
         "strikes": 0,
@@ -19895,14 +19895,14 @@
       },
       "base_state": {
         "battingTeam": "homeTeam",
-        "base": 1
+        "base": 2
       },
       "base_runners": {
-        "on1B": false,
+        "on1B": true,
         "on2B": false,
         "on3B": false,
-        "runners": 0,
-        "mask": 1
+        "runners": 1,
+        "mask": 2
       },
       "betting": {
         "moneyline": {
@@ -19935,7 +19935,7 @@
             "H2": 3
           },
           "probables": {
-            "pitcher": "Brian McKenna",
+            "pitcher": "Nick Vespi",
             "era": "",
             "record": "",
             "debut": false
@@ -20932,10 +20932,17 @@
           "plays": [
             {
               "reference_id": "21111-2-75",
-              "text": "Julio Carreras al bate",
+              "text": "Julio Carreras Base por Bolas ",
               "scored": false,
               "is_primary": true,
-              "ts": 1797472849
+              "ts": 1797473017
+            },
+            {
+              "reference_id": "21111-2-76",
+              "text": "Carlos Jorge  al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797473020
             }
           ]
         }
@@ -21050,7 +21057,7 @@
           "num": 8,
           "half": "bottom",
           "label": "Baja 8va",
-          "total_plays": 1,
+          "total_plays": 2,
           "scoring_plays": 0
         }
       ],
@@ -21150,7 +21157,7 @@
           "id": 2320,
           "date": "2026-12-16 19:30:00",
           "status": 2,
-          "roundText": "Baja 7ma",
+          "roundText": "Alta 8va",
           "awayTeam": {
             "id": 3,
             "name": "Aguilas",
@@ -22367,7 +22374,7 @@
           "id": 2320,
           "date": "2026-12-16 19:30:00",
           "status": 2,
-          "roundText": "Baja 7ma",
+          "roundText": "Alta 8va",
           "awayTeam": {
             "id": 3,
             "name": "Aguilas",
@@ -22455,16 +22462,16 @@
       "season_id": 23,
       "status": 2,
       "date": "2026-12-16 19:30:00",
-      "roundText": "Baja 7ma",
-      "currentInningNum": 7,
-      "lastPlayByPlay": "Fernando Tatis Jr Ponche (K) ",
+      "roundText": "Alta 8va",
+      "currentInningNum": 8,
+      "lastPlayByPlay": "",
       "counts": {
-        "balls": 2,
-        "strikes": 1,
-        "outs": 2
+        "balls": 0,
+        "strikes": 0,
+        "outs": 0
       },
       "base_state": {
-        "battingTeam": "homeTeam",
+        "battingTeam": "awayTeam",
         "base": 1
       },
       "base_runners": {
@@ -23387,10 +23394,10 @@
             },
             {
               "reference_id": "21128-2-60",
-              "text": "Raimel Tapia al bate",
+              "text": "Raimel Tapia Ponche (K) ",
               "scored": false,
               "is_primary": true,
-              "ts": 1797472931
+              "ts": 1797473037
             }
           ]
         }
@@ -23541,14 +23548,14 @@
         {
           "num": 7,
           "part": 2,
-          "is_last": 1,
+          "is_last": 0,
           "awayTeamRuns": 0,
           "homeTeamRuns": 0
         },
         {
           "num": 8,
           "part": 1,
-          "is_last": 0,
+          "is_last": 1,
           "awayTeamRuns": 0,
           "homeTeamRuns": 0
         },
