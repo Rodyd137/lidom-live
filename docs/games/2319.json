@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2319",
-    "scraped_at": "2026-12-17T02:46:52.031Z",
+    "scraped_at": "2026-12-17T02:47:56.848Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,7 +11,7 @@
     "date": "2026-12-16 19:30:00",
     "roundText": "Baja 8va",
     "currentInningNum": 8,
-    "lastPlayByPlay": "",
+    "lastPlayByPlay": "T. Casas Base por Bolas ",
     "counts": {
       "balls": 0,
       "strikes": 0,
@@ -19,14 +19,14 @@
     },
     "base_state": {
       "battingTeam": "homeTeam",
-      "base": 2
+      "base": 5
     },
     "base_runners": {
       "on1B": true,
-      "on2B": false,
+      "on2B": true,
       "on3B": false,
-      "runners": 1,
-      "mask": 2
+      "runners": 2,
+      "mask": 5
     },
     "betting": {
       "moneyline": {
@@ -191,6 +191,17 @@
             "team_id": 1,
             "name": "Gustavo Nuñez",
             "abbreviation": "Gustavo Nuñez",
+            "number": null,
+            "dob": null,
+            "height": "",
+            "image": null,
+            "position": ""
+          },
+          {
+            "id": 6020,
+            "team_id": 1,
+            "name": "Mel Rojas",
+            "abbreviation": "Mel Rojas",
             "number": null,
             "dob": null,
             "height": "",
@@ -1058,6 +1069,34 @@
             "ts": 1797475283
           }
         ]
+      },
+      {
+        "num": 8,
+        "half": "bottom",
+        "label": "Baja 8va",
+        "plays": [
+          {
+            "reference_id": "21120-2-78",
+            "text": "Mel Rojas Base por Bolas ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797475620
+          },
+          {
+            "reference_id": "21120-2-79",
+            "text": "T. Casas Base por Bolas ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797475663
+          },
+          {
+            "reference_id": "21120-2-80",
+            "text": "Elier Hernandez al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797475666
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -1164,6 +1203,13 @@
         "half": "top",
         "label": "Alta 8va",
         "total_plays": 4,
+        "scoring_plays": 0
+      },
+      {
+        "num": 8,
+        "half": "bottom",
+        "label": "Baja 8va",
+        "total_plays": 3,
         "scoring_plays": 0
       }
     ],
