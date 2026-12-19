@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2324",
-    "scraped_at": "2026-12-19T23:51:54.320Z",
+    "scraped_at": "2026-12-19T23:52:59.958Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -9,16 +9,16 @@
     "season_id": 23,
     "status": 2,
     "date": "2026-12-19 19:00:00",
-    "roundText": "Alta 3ra",
+    "roundText": "Baja 3ra",
     "currentInningNum": 3,
-    "lastPlayByPlay": "C. Adames Out: Elevado al Tercera Base",
+    "lastPlayByPlay": "",
     "counts": {
-      "balls": 2,
-      "strikes": 1,
-      "outs": 3
+      "balls": 0,
+      "strikes": 0,
+      "outs": 0
     },
     "base_state": {
-      "battingTeam": "awayTeam",
+      "battingTeam": "homeTeam",
       "base": 1
     },
     "base_runners": {
@@ -611,6 +611,20 @@
             "ts": 1797724150
           }
         ]
+      },
+      {
+        "num": 3,
+        "half": "bottom",
+        "label": "Baja 3ra",
+        "plays": [
+          {
+            "reference_id": "21160-2-22",
+            "text": "Erik Gonzales al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797724365
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -648,6 +662,13 @@
         "label": "Alta 3ra",
         "total_plays": 3,
         "scoring_plays": 0
+      },
+      {
+        "num": 3,
+        "half": "bottom",
+        "label": "Baja 3ra",
+        "total_plays": 1,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
@@ -667,7 +688,7 @@
       },
       {
         "num": 3,
-        "part": 1,
+        "part": 2,
         "is_last": 1,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
