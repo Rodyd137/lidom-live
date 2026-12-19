@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-19T23:54:02.538Z",
+    "scraped_at": "2026-12-19T23:55:08.261Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -517,12 +517,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 2,
         "status": 2,
         "date": "2026-12-19 19:00:00",
         "part": 2,
-        "lastPlayByPlay": "Vidal Brujan  Out: Rodado al Segunda Base - Primera Base",
-        "atBat": "Erik Gonzales",
+        "lastPlayByPlay": "Erik Gonzales Sencillo Campo Corto",
+        "atBat": "Marco Hernandez",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -560,15 +560,15 @@
           "runs": 1,
           "runs_half": 1,
           "errors": 0,
-          "hits": 1,
+          "hits": 2,
           "pitcher": "Winston Santos",
           "era": "",
           "debut": 0,
           "record": ""
         },
         "balls": 0,
-        "outs": 0,
-        "strikes": 0
+        "outs": 1,
+        "strikes": 2
       },
       {
         "id": 2325,
@@ -643,8 +643,8 @@
         "status": 2,
         "date": "2026-12-19 19:00:00",
         "part": 1,
-        "lastPlayByPlay": "Wilmer Difo Base por Bolas ",
-        "atBat": "Ronny Simon",
+        "lastPlayByPlay": "Ronny Simon Out: Elevado al Jardinero Central",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -688,9 +688,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
-        "outs": 2,
-        "strikes": 0
+        "balls": 1,
+        "outs": 3,
+        "strikes": 2
       }
     ],
     "upcoming": [
@@ -19051,12 +19051,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 2,
         "status": 2,
         "date": "2026-12-19 19:00:00",
         "part": 2,
-        "lastPlayByPlay": "Vidal Brujan  Out: Rodado al Segunda Base - Primera Base",
-        "atBat": "Erik Gonzales",
+        "lastPlayByPlay": "Erik Gonzales Sencillo Campo Corto",
+        "atBat": "Marco Hernandez",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -19094,15 +19094,15 @@
           "runs": 1,
           "runs_half": 1,
           "errors": 0,
-          "hits": 1,
+          "hits": 2,
           "pitcher": "Winston Santos",
           "era": "",
           "debut": 0,
           "record": ""
         },
         "balls": 0,
-        "outs": 0,
-        "strikes": 0
+        "outs": 1,
+        "strikes": 2
       },
       {
         "id": 2325,
@@ -19177,8 +19177,8 @@
         "status": 2,
         "date": "2026-12-19 19:00:00",
         "part": 1,
-        "lastPlayByPlay": "Wilmer Difo Base por Bolas ",
-        "atBat": "Ronny Simon",
+        "lastPlayByPlay": "Ronny Simon Out: Elevado al Jardinero Central",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -19222,9 +19222,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
-        "outs": 2,
-        "strikes": 0
+        "balls": 1,
+        "outs": 3,
+        "strikes": 2
       }
     ],
     "2026-12-20": [
@@ -19887,22 +19887,22 @@
       "date": "2026-12-19 19:00:00",
       "roundText": "Baja 3ra",
       "currentInningNum": 3,
-      "lastPlayByPlay": "Vidal Brujan  Out: Rodado al Segunda Base - Primera Base",
+      "lastPlayByPlay": "Erik Gonzales Sencillo Campo Corto",
       "counts": {
         "balls": 0,
-        "strikes": 0,
-        "outs": 0
+        "strikes": 2,
+        "outs": 1
       },
       "base_state": {
         "battingTeam": "homeTeam",
-        "base": 1
+        "base": 2
       },
       "base_runners": {
-        "on1B": false,
+        "on1B": true,
         "on2B": false,
         "on3B": false,
-        "runners": 0,
-        "mask": 1
+        "runners": 1,
+        "mask": 2
       },
       "betting": {
         "moneyline": {
@@ -20051,7 +20051,7 @@
           "permalink": "/equipo/leones-del-escogido",
           "totals": {
             "R": 1,
-            "H": 1,
+            "H": 2,
             "E": 0,
             "H2": 1
           },
@@ -20222,7 +20222,7 @@
           },
           "home": {
             "R": 1,
-            "H": 1,
+            "H": 2,
             "E": 0
           }
         },
@@ -20502,10 +20502,17 @@
             },
             {
               "reference_id": "21160-2-23",
-              "text": "Erik Gonzales al bate",
+              "text": "Erik Gonzales Sencillo Campo Corto",
               "scored": false,
               "is_primary": true,
-              "ts": 1797724382
+              "ts": 1797724471
+            },
+            {
+              "reference_id": "21160-2-24",
+              "text": "Marco Hernandez al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797724476
             }
           ]
         }
@@ -20550,7 +20557,7 @@
           "num": 3,
           "half": "bottom",
           "label": "Baja 3ra",
-          "total_plays": 2,
+          "total_plays": 3,
           "scoring_plays": 0
         }
       ],
@@ -21473,7 +21480,7 @@
             "abbr": "LE",
             "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/3657a463e594aec7d83697355ad2e541.png",
             "runs": 1,
-            "hits": 1,
+            "hits": 2,
             "errors": 0,
             "permalink": "/equipo/leones-del-escogido"
           }
@@ -21572,11 +21579,11 @@
       "date": "2026-12-19 19:00:00",
       "roundText": "Alta 2da",
       "currentInningNum": 2,
-      "lastPlayByPlay": "Wilmer Difo Base por Bolas ",
+      "lastPlayByPlay": "Ronny Simon Out: Elevado al Jardinero Central",
       "counts": {
-        "balls": 0,
-        "strikes": 0,
-        "outs": 2
+        "balls": 1,
+        "strikes": 2,
+        "outs": 3
       },
       "base_state": {
         "battingTeam": "awayTeam",
@@ -22173,10 +22180,10 @@
             },
             {
               "reference_id": "21177-1-23",
-              "text": "Ronny Simon al bate",
+              "text": "Ronny Simon Out: Elevado al Jardinero Central",
               "scored": false,
               "is_primary": true,
-              "ts": 1797724352
+              "ts": 1797724487
             }
           ]
         }
@@ -22291,7 +22298,7 @@
             "abbr": "LE",
             "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/3657a463e594aec7d83697355ad2e541.png",
             "runs": 1,
-            "hits": 1,
+            "hits": 2,
             "errors": 0,
             "permalink": "/equipo/leones-del-escogido"
           }
