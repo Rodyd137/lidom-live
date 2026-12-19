@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-19T23:45:15.785Z",
+    "scraped_at": "2026-12-19T23:46:21.786Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -521,8 +521,8 @@
         "status": 2,
         "date": "2026-12-19 19:00:00",
         "part": 1,
-        "lastPlayByPlay": "",
-        "atBat": "E. Florial",
+        "lastPlayByPlay": "E. Florial Ponche (K) ",
+        "atBat": "Gustavo Nuñez",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -567,7 +567,7 @@
           "record": ""
         },
         "balls": 1,
-        "outs": 0,
+        "outs": 1,
         "strikes": 2
       },
       {
@@ -639,12 +639,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 5,
+        "base": 8,
         "status": 2,
         "date": "2026-12-19 19:00:00",
         "part": 1,
-        "lastPlayByPlay": "Zoilo Almonte Sencillo Jardinero Central",
-        "atBat": "Thayron Liranzo",
+        "lastPlayByPlay": "Thayron Liranzo Base por Bolas ",
+        "atBat": "Jordan Beck",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -19055,8 +19055,8 @@
         "status": 2,
         "date": "2026-12-19 19:00:00",
         "part": 1,
-        "lastPlayByPlay": "",
-        "atBat": "E. Florial",
+        "lastPlayByPlay": "E. Florial Ponche (K) ",
+        "atBat": "Gustavo Nuñez",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -19101,8 +19101,8 @@
           "record": ""
         },
         "balls": 1,
-        "outs": 1,
-        "strikes": 2
+        "outs": 2,
+        "strikes": 1
       },
       {
         "id": 2325,
@@ -19173,12 +19173,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 5,
+        "base": 8,
         "status": 2,
         "date": "2026-12-19 19:00:00",
         "part": 1,
-        "lastPlayByPlay": "Zoilo Almonte Sencillo Jardinero Central",
-        "atBat": "Thayron Liranzo",
+        "lastPlayByPlay": "Thayron Liranzo Base por Bolas ",
+        "atBat": "Jordan Beck",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -19887,11 +19887,11 @@
       "date": "2026-12-19 19:00:00",
       "roundText": "Alta 3ra",
       "currentInningNum": 3,
-      "lastPlayByPlay": "",
+      "lastPlayByPlay": "E. Florial Ponche (K) ",
       "counts": {
         "balls": 1,
-        "strikes": 2,
-        "outs": 1
+        "strikes": 1,
+        "outs": 2
       },
       "base_state": {
         "battingTeam": "awayTeam",
@@ -20467,10 +20467,17 @@
           "plays": [
             {
               "reference_id": "21160-1-19",
-              "text": "E. Florial al bate",
+              "text": "E. Florial Ponche (K) ",
               "scored": false,
               "is_primary": true,
-              "ts": 1797723747
+              "ts": 1797723917
+            },
+            {
+              "reference_id": "21160-1-20",
+              "text": "Gustavo Nuñez al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797723921
             }
           ]
         }
@@ -20508,7 +20515,7 @@
           "num": 3,
           "half": "top",
           "label": "Alta 3ra",
-          "total_plays": 1,
+          "total_plays": 2,
           "scoring_plays": 0
         }
       ],
@@ -21488,7 +21495,7 @@
       "date": "2026-12-19 19:00:00",
       "roundText": "Alta 2da",
       "currentInningNum": 2,
-      "lastPlayByPlay": "Zoilo Almonte Sencillo Jardinero Central",
+      "lastPlayByPlay": "Thayron Liranzo Base por Bolas ",
       "counts": {
         "balls": 0,
         "strikes": 0,
@@ -21496,14 +21503,14 @@
       },
       "base_state": {
         "battingTeam": "awayTeam",
-        "base": 5
+        "base": 8
       },
       "base_runners": {
         "on1B": true,
         "on2B": true,
-        "on3B": false,
-        "runners": 2,
-        "mask": 5
+        "on3B": true,
+        "runners": 3,
+        "mask": 8
       },
       "betting": {
         "moneyline": {
@@ -22047,10 +22054,17 @@
             },
             {
               "reference_id": "21177-1-18",
-              "text": "Thayron Liranzo al bate",
+              "text": "Thayron Liranzo Base por Bolas ",
               "scored": false,
               "is_primary": true,
-              "ts": 1797723816
+              "ts": 1797723967
+            },
+            {
+              "reference_id": "21177-1-19",
+              "text": "Jordan Beck al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797723972
             }
           ]
         }
@@ -22074,7 +22088,7 @@
           "num": 2,
           "half": "top",
           "label": "Alta 2da",
-          "total_plays": 3,
+          "total_plays": 4,
           "scoring_plays": 0
         }
       ],
