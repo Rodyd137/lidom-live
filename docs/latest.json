@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-19T01:58:33.891Z",
+    "scraped_at": "2026-12-19T01:59:37.872Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -517,7 +517,7 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 8,
+        "base": 1,
         "status": 2,
         "date": "2026-12-18 19:15:00",
         "part": 1,
@@ -566,9 +566,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 1,
-        "outs": 2,
-        "strikes": 2
+        "balls": 0,
+        "outs": 3,
+        "strikes": 0
       },
       {
         "id": 2322,
@@ -629,7 +629,7 @@
         },
         "balls": 2,
         "outs": 2,
-        "strikes": 1
+        "strikes": 2
       },
       {
         "id": 2323,
@@ -643,8 +643,8 @@
         "status": 2,
         "date": "2026-12-18 19:15:00",
         "part": 2,
-        "lastPlayByPlay": "Thayron Liranzo Sencillo Jardinero Izquierdo",
-        "atBat": "Rainer Nuñez",
+        "lastPlayByPlay": "Rainer Nuñez Ponche (K) ",
+        "atBat": "Maick Collado",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -689,7 +689,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 1,
+        "outs": 2,
         "strikes": 0
       }
     ],
@@ -18866,12 +18866,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 8,
+        "base": 1,
         "status": 2,
         "date": "2026-12-18 19:15:00",
         "part": 1,
-        "lastPlayByPlay": "Harold Andres Ramirez Base por Bolas ",
-        "atBat": "Robinson Cano",
+        "lastPlayByPlay": "Robinson Cano Out: Elevado al Receptor",
+        "atBat": null,
         "comment": "Trevor Bauer expulsado",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -18915,9 +18915,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 1,
-        "outs": 2,
-        "strikes": 2
+        "balls": 0,
+        "outs": 3,
+        "strikes": 0
       },
       {
         "id": 2322,
@@ -18978,7 +18978,7 @@
         },
         "balls": 2,
         "outs": 2,
-        "strikes": 1
+        "strikes": 2
       },
       {
         "id": 2323,
@@ -18992,8 +18992,8 @@
         "status": 2,
         "date": "2026-12-18 19:15:00",
         "part": 2,
-        "lastPlayByPlay": "Thayron Liranzo Sencillo Jardinero Izquierdo",
-        "atBat": "Rainer Nuñez",
+        "lastPlayByPlay": "Rainer Nuñez Ponche (K) ",
+        "atBat": "Maick Collado",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -19038,7 +19038,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 1,
+        "outs": 2,
         "strikes": 0
       }
     ],
@@ -19886,20 +19886,20 @@
       "currentInningNum": 6,
       "lastPlayByPlay": "Harold Andres Ramirez Base por Bolas ",
       "counts": {
-        "balls": 1,
-        "strikes": 2,
-        "outs": 2
+        "balls": 0,
+        "strikes": 0,
+        "outs": 3
       },
       "base_state": {
         "battingTeam": "awayTeam",
-        "base": 8
+        "base": 1
       },
       "base_runners": {
-        "on1B": true,
-        "on2B": true,
-        "on3B": true,
-        "runners": 3,
-        "mask": 8
+        "on1B": false,
+        "on2B": false,
+        "on3B": false,
+        "runners": 0,
+        "mask": 1
       },
       "betting": {
         "moneyline": {
@@ -21083,7 +21083,7 @@
       "lastPlayByPlay": "Gustavo Nuñez Doble! ",
       "counts": {
         "balls": 2,
-        "strikes": 1,
+        "strikes": 2,
         "outs": 2
       },
       "base_state": {
@@ -22276,11 +22276,11 @@
       "date": "2026-12-18 19:15:00",
       "roundText": "Baja 8va",
       "currentInningNum": 8,
-      "lastPlayByPlay": "Thayron Liranzo Sencillo Jardinero Izquierdo",
+      "lastPlayByPlay": "Rainer Nuñez Ponche (K) ",
       "counts": {
         "balls": 0,
         "strikes": 0,
-        "outs": 1
+        "outs": 2
       },
       "base_state": {
         "battingTeam": "homeTeam",
@@ -23297,10 +23297,17 @@
             },
             {
               "reference_id": "21156-2-69",
-              "text": "Rainer Nuñez al bate",
+              "text": "Rainer Nuñez Ponche (K) ",
               "scored": false,
               "is_primary": true,
-              "ts": 1797645457
+              "ts": 1797645558
+            },
+            {
+              "reference_id": "21156-2-70",
+              "text": "Maick Collado al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797645564
             }
           ]
         }
@@ -23415,7 +23422,7 @@
           "num": 8,
           "half": "bottom",
           "label": "Baja 8va",
-          "total_plays": 3,
+          "total_plays": 4,
           "scoring_plays": 0
         }
       ],
