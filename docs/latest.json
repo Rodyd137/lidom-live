@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-19T02:47:55.870Z",
+    "scraped_at": "2026-12-19T02:49:00.237Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -594,7 +594,10 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": "",
+        "gameAlert": {
+          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/5a81ade1bc235d3d3edaf9081cba9bdd.png",
+          "text": "Cambio de Lanzador"
+        },
         "awayTeam": {
           "id": 1,
           "name": "Tigres",
@@ -639,12 +642,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 3,
         "status": 2,
         "date": "2026-12-18 19:15:00",
         "part": 2,
         "lastPlayByPlay": "",
-        "atBat": null,
+        "atBat": "Jordan Beck",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -667,7 +670,7 @@
           "runs_half": 3,
           "errors": 1,
           "hits": 8,
-          "pitcher": "Enmanuel Mejia",
+          "pitcher": "Hanzel Robles",
           "era": "",
           "debut": 0,
           "record": ""
@@ -688,9 +691,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 2,
         "outs": 0,
-        "strikes": 0
+        "strikes": 1
       }
     ],
     "upcoming": [
@@ -18943,7 +18946,10 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": "",
+        "gameAlert": {
+          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/5a81ade1bc235d3d3edaf9081cba9bdd.png",
+          "text": "Cambio de Lanzador"
+        },
         "awayTeam": {
           "id": 1,
           "name": "Tigres",
@@ -18988,12 +18994,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 3,
         "status": 2,
         "date": "2026-12-18 19:15:00",
         "part": 2,
         "lastPlayByPlay": "",
-        "atBat": null,
+        "atBat": "Jordan Beck",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -19037,9 +19043,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 2,
         "outs": 0,
-        "strikes": 0
+        "strikes": 1
       }
     ],
     "2026-12-19": [
@@ -22649,20 +22655,20 @@
       "currentInningNum": 10,
       "lastPlayByPlay": "",
       "counts": {
-        "balls": 0,
-        "strikes": 0,
+        "balls": 2,
+        "strikes": 1,
         "outs": 0
       },
       "base_state": {
         "battingTeam": "homeTeam",
-        "base": 1
+        "base": 3
       },
       "base_runners": {
         "on1B": false,
-        "on2B": false,
+        "on2B": true,
         "on3B": false,
-        "runners": 0,
-        "mask": 1
+        "runners": 1,
+        "mask": 3
       },
       "betting": {
         "moneyline": {
@@ -22695,7 +22701,7 @@
             "H2": 3
           },
           "probables": {
-            "pitcher": "Enmanuel Mejia",
+            "pitcher": "Hanzel Robles",
             "era": "",
             "record": "",
             "debut": false
@@ -23827,6 +23833,20 @@
               "ts": 1797648332
             }
           ]
+        },
+        {
+          "num": 10,
+          "half": "bottom",
+          "label": "Baja 10ma",
+          "plays": [
+            {
+              "reference_id": "21523-2-86",
+              "text": "Jordan Beck al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797648487
+            }
+          ]
         }
       ],
       "plays_summary_by_inning": [
@@ -23962,6 +23982,13 @@
           "label": "Alta 10ma",
           "total_plays": 7,
           "scoring_plays": 2
+        },
+        {
+          "num": 10,
+          "half": "bottom",
+          "label": "Baja 10ma",
+          "total_plays": 1,
+          "scoring_plays": 0
         }
       ],
       "innings_raw": [
