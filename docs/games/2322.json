@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2322",
-    "scraped_at": "2026-12-19T02:03:56.168Z",
+    "scraped_at": "2026-12-19T02:05:00.905Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,11 +11,11 @@
     "date": "2026-12-18 19:15:00",
     "roundText": "Baja 7ma",
     "currentInningNum": 7,
-    "lastPlayByPlay": "",
+    "lastPlayByPlay": "Luis Liberato Out: Línea al Tercera Base",
     "counts": {
       "balls": 0,
       "strikes": 0,
-      "outs": 0
+      "outs": 1
     },
     "base_state": {
       "battingTeam": "homeTeam",
@@ -926,6 +926,27 @@
             "ts": 1797645604
           }
         ]
+      },
+      {
+        "num": 7,
+        "half": "bottom",
+        "label": "Baja 7ma",
+        "plays": [
+          {
+            "reference_id": "21146-2-57",
+            "text": "Luis Liberato Out: Línea al Tercera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797645887
+          },
+          {
+            "reference_id": "21146-2-58",
+            "text": "Ezequiel Duran al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797645890
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -1019,6 +1040,13 @@
         "label": "Alta 7ma",
         "total_plays": 4,
         "scoring_plays": 0
+      },
+      {
+        "num": 7,
+        "half": "bottom",
+        "label": "Baja 7ma",
+        "total_plays": 2,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
@@ -1108,7 +1136,7 @@
           "abbr": "LE",
           "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/3657a463e594aec7d83697355ad2e541.png",
           "runs": 4,
-          "hits": 4,
+          "hits": 5,
           "errors": 1,
           "permalink": "/equipo/leones-del-escogido"
         }
