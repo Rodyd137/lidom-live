@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-19T02:19:59.228Z",
+    "scraped_at": "2026-12-19T02:21:03.657Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -521,8 +521,8 @@
         "status": 2,
         "date": "2026-12-18 19:15:00",
         "part": 1,
-        "lastPlayByPlay": "Rodolfo Castro Ponche (K) ",
-        "atBat": "Josh Lester ",
+        "lastPlayByPlay": "Josh Lester  Out: Elevado al Tercera Base",
+        "atBat": "Leonardo Bernal ",
         "comment": "Trevor Bauer expulsado",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -567,7 +567,7 @@
           "record": ""
         },
         "balls": 1,
-        "outs": 1,
+        "outs": 2,
         "strikes": 0
       },
       {
@@ -583,7 +583,7 @@
         "date": "2026-12-18 19:15:00",
         "part": 1,
         "lastPlayByPlay": "",
-        "atBat": null,
+        "atBat": "T. Casas",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -627,9 +627,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 1,
         "outs": 0,
-        "strikes": 0
+        "strikes": 2
       },
       {
         "id": 2323,
@@ -18870,8 +18870,8 @@
         "status": 2,
         "date": "2026-12-18 19:15:00",
         "part": 1,
-        "lastPlayByPlay": "Rodolfo Castro Ponche (K) ",
-        "atBat": "Josh Lester ",
+        "lastPlayByPlay": "Josh Lester  Out: Elevado al Tercera Base",
+        "atBat": "Leonardo Bernal ",
         "comment": "Trevor Bauer expulsado",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -18916,7 +18916,7 @@
           "record": ""
         },
         "balls": 1,
-        "outs": 1,
+        "outs": 2,
         "strikes": 0
       },
       {
@@ -18932,7 +18932,7 @@
         "date": "2026-12-18 19:15:00",
         "part": 1,
         "lastPlayByPlay": "",
-        "atBat": null,
+        "atBat": "T. Casas",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -18976,9 +18976,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 1,
         "outs": 0,
-        "strikes": 0
+        "strikes": 2
       },
       {
         "id": 2323,
@@ -19884,11 +19884,11 @@
       "date": "2026-12-18 19:15:00",
       "roundText": "Alta 7ma",
       "currentInningNum": 7,
-      "lastPlayByPlay": "Rodolfo Castro Ponche (K) ",
+      "lastPlayByPlay": "Josh Lester  Out: Elevado al Tercera Base",
       "counts": {
         "balls": 1,
         "strikes": 0,
-        "outs": 1
+        "outs": 2
       },
       "base_state": {
         "battingTeam": "awayTeam",
@@ -20877,10 +20877,17 @@
             },
             {
               "reference_id": "21137-1-66",
-              "text": "Josh Lester  al bate",
+              "text": "Josh Lester  Out: Elevado al Tercera Base",
               "scored": false,
               "is_primary": true,
-              "ts": 1797646759
+              "ts": 1797646814
+            },
+            {
+              "reference_id": "21137-1-67",
+              "text": "Leonardo Bernal  al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797646817
             }
           ]
         }
@@ -20974,7 +20981,7 @@
           "num": 7,
           "half": "top",
           "label": "Alta 7ma",
-          "total_plays": 2,
+          "total_plays": 3,
           "scoring_plays": 0
         }
       ],
@@ -21166,8 +21173,8 @@
       "currentInningNum": 8,
       "lastPlayByPlay": "",
       "counts": {
-        "balls": 0,
-        "strikes": 0,
+        "balls": 1,
+        "strikes": 2,
         "outs": 0
       },
       "base_state": {
@@ -22128,6 +22135,20 @@
               "ts": 1797646638
             }
           ]
+        },
+        {
+          "num": 8,
+          "half": "top",
+          "label": "Alta 8va",
+          "plays": [
+            {
+              "reference_id": "21147-1-63",
+              "text": "T. Casas al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797646802
+            }
+          ]
         }
       ],
       "plays_summary_by_inning": [
@@ -22227,6 +22248,13 @@
           "half": "bottom",
           "label": "Baja 7ma",
           "total_plays": 6,
+          "scoring_plays": 0
+        },
+        {
+          "num": 8,
+          "half": "top",
+          "label": "Alta 8va",
+          "total_plays": 1,
           "scoring_plays": 0
         }
       ],
