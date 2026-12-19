@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-19T02:30:44.260Z",
+    "scraped_at": "2026-12-19T02:31:48.755Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -533,7 +533,10 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": "",
+        "gameAlert": {
+          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/874270c2a6112adca2a2af54cd9588c4.png",
+          "text": "Discusión Arbitral"
+        },
         "awayTeam": {
           "id": 7,
           "name": "Estrellas",
@@ -639,19 +642,19 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 3,
         "status": 2,
         "date": "2026-12-18 19:15:00",
-        "part": 2,
-        "lastPlayByPlay": "Francisco Urbaez Ponche (K) ",
-        "atBat": null,
+        "part": 1,
+        "lastPlayByPlay": "",
+        "atBat": "Carlos Jorge ",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
         "savingPitcher": null,
-        "roundText": "Baja 9na",
-        "currentInningNum": 9,
-        "battingTeam": "homeTeam",
+        "roundText": "Alta 10ma",
+        "currentInningNum": 10,
+        "battingTeam": "awayTeam",
         "adImage": null,
         "adLink": "",
         "banner": "",
@@ -683,13 +686,13 @@
           "runs_half": 0,
           "errors": 2,
           "hits": 8,
-          "pitcher": "Yaramil Hiraldo",
+          "pitcher": "Julian Fernandez",
           "era": "",
           "debut": 0,
           "record": ""
         },
         "balls": 0,
-        "outs": 3,
+        "outs": 0,
         "strikes": 0
       }
     ],
@@ -18882,7 +18885,10 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": "",
+        "gameAlert": {
+          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/874270c2a6112adca2a2af54cd9588c4.png",
+          "text": "Discusión Arbitral"
+        },
         "awayTeam": {
           "id": 7,
           "name": "Estrellas",
@@ -18988,19 +18994,19 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 3,
         "status": 2,
         "date": "2026-12-18 19:15:00",
-        "part": 2,
-        "lastPlayByPlay": "Francisco Urbaez Ponche (K) ",
-        "atBat": null,
+        "part": 1,
+        "lastPlayByPlay": "",
+        "atBat": "Carlos Jorge ",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
         "savingPitcher": null,
-        "roundText": "Baja 9na",
-        "currentInningNum": 9,
-        "battingTeam": "homeTeam",
+        "roundText": "Alta 10ma",
+        "currentInningNum": 10,
+        "battingTeam": "awayTeam",
         "adImage": null,
         "adLink": "",
         "banner": "",
@@ -19032,13 +19038,13 @@
           "runs_half": 0,
           "errors": 2,
           "hits": 8,
-          "pitcher": "Yaramil Hiraldo",
+          "pitcher": "Julian Fernandez",
           "era": "",
           "debut": 0,
           "record": ""
         },
         "balls": 0,
-        "outs": 3,
+        "outs": 0,
         "strikes": 0
       }
     ],
@@ -21123,7 +21129,7 @@
           "id": 2323,
           "date": "2026-12-18 19:15:00",
           "status": 2,
-          "roundText": "Baja 9na",
+          "roundText": "Alta 10ma",
           "awayTeam": {
             "id": 5,
             "name": "Gigantes",
@@ -22417,7 +22423,7 @@
           "id": 2323,
           "date": "2026-12-18 19:15:00",
           "status": 2,
-          "roundText": "Baja 9na",
+          "roundText": "Alta 10ma",
           "awayTeam": {
             "id": 5,
             "name": "Gigantes",
@@ -22505,24 +22511,24 @@
       "season_id": 23,
       "status": 2,
       "date": "2026-12-18 19:15:00",
-      "roundText": "Baja 9na",
-      "currentInningNum": 9,
-      "lastPlayByPlay": "Francisco Urbaez Ponche (K) ",
+      "roundText": "Alta 10ma",
+      "currentInningNum": 10,
+      "lastPlayByPlay": "",
       "counts": {
         "balls": 0,
         "strikes": 0,
-        "outs": 3
+        "outs": 0
       },
       "base_state": {
-        "battingTeam": "homeTeam",
-        "base": 1
+        "battingTeam": "awayTeam",
+        "base": 3
       },
       "base_runners": {
         "on1B": false,
-        "on2B": false,
+        "on2B": true,
         "on3B": false,
-        "runners": 0,
-        "mask": 1
+        "runners": 1,
+        "mask": 3
       },
       "betting": {
         "moneyline": {
@@ -22676,7 +22682,7 @@
             "H2": 0
           },
           "probables": {
-            "pitcher": "Yaramil Hiraldo",
+            "pitcher": "Julian Fernandez",
             "era": "",
             "record": "",
             "debut": false
@@ -22831,9 +22837,14 @@
             "num": 9,
             "away": 0,
             "home": 0
+          },
+          {
+            "num": 10,
+            "away": 0,
+            "home": 0
           }
         ],
-        "extras": false,
+        "extras": true,
         "totals": {
           "away": {
             "R": 3,
@@ -22883,6 +22894,10 @@
             {
               "num": 9,
               "R": 3
+            },
+            {
+              "num": 10,
+              "R": 3
             }
           ],
           "home": [
@@ -22920,6 +22935,10 @@
             },
             {
               "num": 9,
+              "R": 3
+            },
+            {
+              "num": 10,
               "R": 3
             }
           ]
@@ -23618,6 +23637,20 @@
               "ts": 1797647351
             }
           ]
+        },
+        {
+          "num": 10,
+          "half": "top",
+          "label": "Alta 10ma",
+          "plays": [
+            {
+              "reference_id": "21523-1-79",
+              "text": "Carlos Jorge  al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797647470
+            }
+          ]
         }
       ],
       "plays_summary_by_inning": [
@@ -23746,6 +23779,13 @@
           "label": "Baja 9na",
           "total_plays": 5,
           "scoring_plays": 0
+        },
+        {
+          "num": 10,
+          "half": "top",
+          "label": "Alta 10ma",
+          "total_plays": 1,
+          "scoring_plays": 0
         }
       ],
       "innings_raw": [
@@ -23808,6 +23848,13 @@
         {
           "num": 9,
           "part": 2,
+          "is_last": 0,
+          "awayTeamRuns": 0,
+          "homeTeamRuns": 0
+        },
+        {
+          "num": 10,
+          "part": 1,
           "is_last": 1,
           "awayTeamRuns": 0,
           "homeTeamRuns": 0
