@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2326",
-    "scraped_at": "2026-12-19T23:32:06.795Z",
+    "scraped_at": "2026-12-19T23:33:12.864Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -9,24 +9,24 @@
     "season_id": 23,
     "status": 2,
     "date": "2026-12-19 19:00:00",
-    "roundText": "Alta 1ra",
+    "roundText": "Baja 1ra",
     "currentInningNum": 1,
-    "lastPlayByPlay": "Gilberto Celestino   Out: Rodado al Campo Corto - Primera Base",
+    "lastPlayByPlay": "Euribiel Ángeles   Out: Rodado al Tercera Base - Primera Base",
     "counts": {
       "balls": 0,
       "strikes": 0,
-      "outs": 3
+      "outs": 1
     },
     "base_state": {
-      "battingTeam": "awayTeam",
-      "base": 8
+      "battingTeam": "homeTeam",
+      "base": 1
     },
     "base_runners": {
-      "on1B": true,
-      "on2B": true,
-      "on3B": true,
-      "runners": 3,
-      "mask": 8
+      "on1B": false,
+      "on2B": false,
+      "on3B": false,
+      "runners": 0,
+      "mask": 1
     },
     "betting": {
       "moneyline": {
@@ -513,6 +513,27 @@
             "ts": 1797723116
           }
         ]
+      },
+      {
+        "num": 1,
+        "half": "bottom",
+        "label": "Baja 1ra",
+        "plays": [
+          {
+            "reference_id": "21176-2-12",
+            "text": "Euribiel Ángeles   Out: Rodado al Tercera Base - Primera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797723178
+          },
+          {
+            "reference_id": "21176-2-13",
+            "text": "Jorge Mateo al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797723180
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -522,12 +543,19 @@
         "label": "Alta 1ra",
         "total_plays": 11,
         "scoring_plays": 2
+      },
+      {
+        "num": 1,
+        "half": "bottom",
+        "label": "Baja 1ra",
+        "total_plays": 2,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
       {
         "num": 1,
-        "part": 1,
+        "part": 2,
         "is_last": 1,
         "awayTeamRuns": 5,
         "homeTeamRuns": 0
