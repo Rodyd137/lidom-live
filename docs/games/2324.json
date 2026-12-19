@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2324",
-    "scraped_at": "2026-12-19T23:56:17.536Z",
+    "scraped_at": "2026-12-19T23:57:23.935Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,22 +11,22 @@
     "date": "2026-12-19 19:00:00",
     "roundText": "Baja 3ra",
     "currentInningNum": 3,
-    "lastPlayByPlay": "Erik Gonzales Sencillo Campo Corto",
+    "lastPlayByPlay": "Marco Hernandez  Out: Rodado al Primera Base",
     "counts": {
-      "balls": 1,
-      "strikes": 2,
-      "outs": 1
+      "balls": 0,
+      "strikes": 0,
+      "outs": 2
     },
     "base_state": {
       "battingTeam": "homeTeam",
-      "base": 2
+      "base": 3
     },
     "base_runners": {
-      "on1B": true,
-      "on2B": false,
+      "on1B": false,
+      "on2B": true,
       "on3B": false,
       "runners": 1,
-      "mask": 2
+      "mask": 3
     },
     "betting": {
       "moneyline": {
@@ -633,10 +633,17 @@
           },
           {
             "reference_id": "21160-2-24",
-            "text": "Marco Hernandez al bate",
+            "text": "Marco Hernandez  Out: Rodado al Primera Base",
             "scored": false,
             "is_primary": true,
-            "ts": 1797724476
+            "ts": 1797724631
+          },
+          {
+            "reference_id": "21160-2-25",
+            "text": "Gregory Polanco al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797724636
           }
         ]
       }
@@ -681,7 +688,7 @@
         "num": 3,
         "half": "bottom",
         "label": "Baja 3ra",
-        "total_plays": 3,
+        "total_plays": 4,
         "scoring_plays": 0
       }
     ],
@@ -761,8 +768,8 @@
           "name": "Aguilas",
           "abbr": "AC",
           "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/f0fb0b8bc2a38afca24fa01fd5f74635.png",
-          "runs": 1,
-          "hits": 4,
+          "runs": 2,
+          "hits": 5,
           "errors": 1,
           "permalink": "/equipo/aguilas-cibaenas"
         },
@@ -781,7 +788,7 @@
         "id": 2326,
         "date": "2026-12-19 19:00:00",
         "status": 2,
-        "roundText": "Alta 2da",
+        "roundText": "Baja 2da",
         "awayTeam": {
           "id": 6,
           "name": "Toros",
