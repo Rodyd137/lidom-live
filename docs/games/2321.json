@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2321",
-    "scraped_at": "2026-12-19T02:02:51.996Z",
+    "scraped_at": "2026-12-19T02:03:56.121Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -9,16 +9,16 @@
     "season_id": 23,
     "status": 2,
     "date": "2026-12-18 19:15:00",
-    "roundText": "Alta 6ta",
+    "roundText": "Baja 6ta",
     "currentInningNum": 6,
-    "lastPlayByPlay": "Robinson Cano Out: Elevado al Receptor",
+    "lastPlayByPlay": "F. Cordero Ponche (K) ",
     "counts": {
       "balls": 0,
       "strikes": 0,
-      "outs": 3
+      "outs": 1
     },
     "base_state": {
-      "battingTeam": "awayTeam",
+      "battingTeam": "homeTeam",
       "base": 1
     },
     "base_runners": {
@@ -940,6 +940,27 @@
             "ts": 1797645577
           }
         ]
+      },
+      {
+        "num": 6,
+        "half": "bottom",
+        "label": "Baja 6ta",
+        "plays": [
+          {
+            "reference_id": "21136-2-58",
+            "text": "F. Cordero Ponche (K) ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797645817
+          },
+          {
+            "reference_id": "21136-2-59",
+            "text": "Victor Robles al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797645821
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -1019,6 +1040,13 @@
         "label": "Alta 6ta",
         "total_plays": 8,
         "scoring_plays": 1
+      },
+      {
+        "num": 6,
+        "half": "bottom",
+        "label": "Baja 6ta",
+        "total_plays": 2,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
@@ -1059,7 +1087,7 @@
       },
       {
         "num": 6,
-        "part": 1,
+        "part": 2,
         "is_last": 1,
         "awayTeamRuns": 2,
         "homeTeamRuns": 0
@@ -1117,7 +1145,7 @@
         "id": 2323,
         "date": "2026-12-18 19:15:00",
         "status": 2,
-        "roundText": "Baja 8va",
+        "roundText": "Alta 9na",
         "awayTeam": {
           "id": 5,
           "name": "Gigantes",
