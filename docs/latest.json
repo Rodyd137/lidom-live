@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-20T00:31:30.913Z",
+    "scraped_at": "2026-12-20T00:32:37.050Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -521,8 +521,8 @@
         "status": 2,
         "date": "2026-12-19 19:00:00",
         "part": 1,
-        "lastPlayByPlay": "",
-        "atBat": "Francisco Mejia",
+        "lastPlayByPlay": "Francisco Mejia Base por Bolas ",
+        "atBat": "Angel Feliz",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -533,7 +533,10 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": "",
+        "gameAlert": {
+          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/7736146c2cbfd3ee22e555aada3db41e.png",
+          "text": "Reunión Lomita"
+        },
         "awayTeam": {
           "id": 1,
           "name": "Tigres",
@@ -566,7 +569,7 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 1,
         "outs": 0,
         "strikes": 0
       },
@@ -688,7 +691,7 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 3,
         "outs": 2,
         "strikes": 0
       }
@@ -19055,8 +19058,8 @@
         "status": 2,
         "date": "2026-12-19 19:00:00",
         "part": 1,
-        "lastPlayByPlay": "",
-        "atBat": "Francisco Mejia",
+        "lastPlayByPlay": "Francisco Mejia Base por Bolas ",
+        "atBat": "Angel Feliz",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -19067,7 +19070,10 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": "",
+        "gameAlert": {
+          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/7736146c2cbfd3ee22e555aada3db41e.png",
+          "text": "Reunión Lomita"
+        },
         "awayTeam": {
           "id": 1,
           "name": "Tigres",
@@ -19100,7 +19106,7 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 1,
         "outs": 0,
         "strikes": 0
       },
@@ -19173,7 +19179,7 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 5,
+        "base": 8,
         "status": 2,
         "date": "2026-12-19 19:00:00",
         "part": 1,
@@ -19887,9 +19893,9 @@
       "date": "2026-12-19 19:00:00",
       "roundText": "Alta 5ta",
       "currentInningNum": 5,
-      "lastPlayByPlay": "",
+      "lastPlayByPlay": "Francisco Mejia Base por Bolas ",
       "counts": {
-        "balls": 0,
+        "balls": 1,
         "strikes": 0,
         "outs": 0
       },
@@ -20621,10 +20627,17 @@
           "plays": [
             {
               "reference_id": "21162-1-36",
-              "text": "Francisco Mejia al bate",
+              "text": "Francisco Mejia Base por Bolas ",
               "scored": false,
               "is_primary": true,
-              "ts": 1797726554
+              "ts": 1797726693
+            },
+            {
+              "reference_id": "21162-1-37",
+              "text": "Angel Feliz al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797726699
             }
           ]
         }
@@ -20690,7 +20703,7 @@
           "num": 5,
           "half": "top",
           "label": "Alta 5ta",
-          "total_plays": 1,
+          "total_plays": 2,
           "scoring_plays": 0
         }
       ],
@@ -21839,14 +21852,14 @@
       },
       "base_state": {
         "battingTeam": "awayTeam",
-        "base": 5
+        "base": 8
       },
       "base_runners": {
         "on1B": true,
         "on2B": true,
-        "on3B": false,
-        "runners": 2,
-        "mask": 5
+        "on3B": true,
+        "runners": 3,
+        "mask": 8
       },
       "betting": {
         "moneyline": {
