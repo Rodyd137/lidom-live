@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2325",
-    "scraped_at": "2026-12-20T01:24:30.387Z",
+    "scraped_at": "2026-12-20T01:25:36.934Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,22 +11,22 @@
     "date": "2026-12-19 19:00:00",
     "roundText": "Alta 7ma",
     "currentInningNum": 7,
-    "lastPlayByPlay": "",
+    "lastPlayByPlay": "Santiago Espinal Sencillo ",
     "counts": {
       "balls": 0,
-      "strikes": 0,
+      "strikes": 1,
       "outs": 0
     },
     "base_state": {
       "battingTeam": "awayTeam",
-      "base": 1
+      "base": 2
     },
     "base_runners": {
-      "on1B": false,
+      "on1B": true,
       "on2B": false,
       "on3B": false,
-      "runners": 0,
-      "mask": 1
+      "runners": 1,
+      "mask": 2
     },
     "betting": {
       "moneyline": {
@@ -54,7 +54,7 @@
         "permalink": "/equipo/aguilas-cibaenas",
         "totals": {
           "R": 4,
-          "H": 9,
+          "H": 10,
           "E": 1,
           "H2": 3
         },
@@ -341,7 +341,7 @@
       "totals": {
         "away": {
           "R": 4,
-          "H": 9,
+          "H": 10,
           "E": 1
         },
         "home": {
@@ -891,6 +891,27 @@
             "ts": 1797729709
           }
         ]
+      },
+      {
+        "num": 7,
+        "half": "top",
+        "label": "Alta 7ma",
+        "plays": [
+          {
+            "reference_id": "21173-1-54",
+            "text": "Santiago Espinal Sencillo ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797729918
+          },
+          {
+            "reference_id": "21173-1-55",
+            "text": "Luis Liberato al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797729921
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -977,6 +998,13 @@
         "label": "Baja 6ta",
         "total_plays": 5,
         "scoring_plays": 1
+      },
+      {
+        "num": 7,
+        "half": "top",
+        "label": "Alta 7ma",
+        "total_plays": 2,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
@@ -1075,7 +1103,7 @@
         "id": 2326,
         "date": "2026-12-19 19:00:00",
         "status": 2,
-        "roundText": "Alta 6ta",
+        "roundText": "Baja 6ta",
         "awayTeam": {
           "id": 6,
           "name": "Toros",

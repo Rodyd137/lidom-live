@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2326",
-    "scraped_at": "2026-12-20T01:24:30.452Z",
+    "scraped_at": "2026-12-20T01:25:36.993Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -9,24 +9,24 @@
     "season_id": 23,
     "status": 2,
     "date": "2026-12-19 19:00:00",
-    "roundText": "Alta 6ta",
+    "roundText": "Baja 6ta",
     "currentInningNum": 6,
-    "lastPlayByPlay": "Gilberto Celestino   Out: Rodado al Primera Base",
+    "lastPlayByPlay": "",
     "counts": {
-      "balls": 1,
-      "strikes": 2,
-      "outs": 3
+      "balls": 0,
+      "strikes": 0,
+      "outs": 0
     },
     "base_state": {
-      "battingTeam": "awayTeam",
-      "base": 2
+      "battingTeam": "homeTeam",
+      "base": 1
     },
     "base_runners": {
-      "on1B": true,
+      "on1B": false,
       "on2B": false,
       "on3B": false,
-      "runners": 1,
-      "mask": 2
+      "runners": 0,
+      "mask": 1
     },
     "betting": {
       "moneyline": {
@@ -947,6 +947,20 @@
             "ts": 1797729758
           }
         ]
+      },
+      {
+        "num": 6,
+        "half": "bottom",
+        "label": "Baja 6ta",
+        "plays": [
+          {
+            "reference_id": "21181-2-62",
+            "text": "Robinson Cano al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797729914
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -1026,6 +1040,13 @@
         "label": "Alta 6ta",
         "total_plays": 5,
         "scoring_plays": 1
+      },
+      {
+        "num": 6,
+        "half": "bottom",
+        "label": "Baja 6ta",
+        "total_plays": 1,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
@@ -1066,7 +1087,7 @@
       },
       {
         "num": 6,
-        "part": 1,
+        "part": 2,
         "is_last": 1,
         "awayTeamRuns": 1,
         "homeTeamRuns": 0
@@ -1131,7 +1152,7 @@
           "abbr": "AC",
           "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/f0fb0b8bc2a38afca24fa01fd5f74635.png",
           "runs": 4,
-          "hits": 9,
+          "hits": 10,
           "errors": 1,
           "permalink": "/equipo/aguilas-cibaenas"
         },
