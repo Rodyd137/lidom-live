@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-20T00:14:59.071Z",
+    "scraped_at": "2026-12-20T00:16:05.521Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -521,8 +521,8 @@
         "status": 2,
         "date": "2026-12-19 19:00:00",
         "part": 1,
-        "lastPlayByPlay": "T. Casas Out: Línea al Jardinero Izquierdo",
-        "atBat": "Elier Hernandez",
+        "lastPlayByPlay": "Elier Hernandez Ponche (K) ",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -566,9 +566,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 2,
-        "outs": 1,
-        "strikes": 1
+        "balls": 0,
+        "outs": 2,
+        "strikes": 0
       },
       {
         "id": 2325,
@@ -583,7 +583,7 @@
         "date": "2026-12-19 19:00:00",
         "part": 1,
         "lastPlayByPlay": "",
-        "atBat": null,
+        "atBat": "Adael Amador",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -627,7 +627,7 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 2,
         "outs": 0,
         "strikes": 0
       },
@@ -644,7 +644,7 @@
         "date": "2026-12-19 19:00:00",
         "part": 2,
         "lastPlayByPlay": "Euribiel Ángeles  Out! Rodado de Selección.  Tercera Base - Segunda Base",
-        "atBat": null,
+        "atBat": "Jorge Mateo",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -690,7 +690,7 @@
         },
         "balls": 0,
         "outs": 1,
-        "strikes": 0
+        "strikes": 1
       }
     ],
     "upcoming": [
@@ -19055,8 +19055,8 @@
         "status": 2,
         "date": "2026-12-19 19:00:00",
         "part": 1,
-        "lastPlayByPlay": "T. Casas Out: Línea al Jardinero Izquierdo",
-        "atBat": "Elier Hernandez",
+        "lastPlayByPlay": "Elier Hernandez Ponche (K) ",
+        "atBat": "Bryan Lavastida",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -19100,9 +19100,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 2,
-        "outs": 1,
-        "strikes": 1
+        "balls": 0,
+        "outs": 2,
+        "strikes": 0
       },
       {
         "id": 2325,
@@ -19117,7 +19117,7 @@
         "date": "2026-12-19 19:00:00",
         "part": 1,
         "lastPlayByPlay": "",
-        "atBat": null,
+        "atBat": "Adael Amador",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -19161,7 +19161,7 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 2,
         "outs": 0,
         "strikes": 0
       },
@@ -19224,7 +19224,7 @@
         },
         "balls": 0,
         "outs": 1,
-        "strikes": 0
+        "strikes": 1
       }
     ],
     "2026-12-20": [
@@ -19887,11 +19887,11 @@
       "date": "2026-12-19 19:00:00",
       "roundText": "Alta 4ta",
       "currentInningNum": 4,
-      "lastPlayByPlay": "T. Casas Out: Línea al Jardinero Izquierdo",
+      "lastPlayByPlay": "Elier Hernandez Ponche (K) ",
       "counts": {
-        "balls": 2,
-        "strikes": 1,
-        "outs": 1
+        "balls": 0,
+        "strikes": 0,
+        "outs": 2
       },
       "base_state": {
         "battingTeam": "awayTeam",
@@ -20565,10 +20565,17 @@
             },
             {
               "reference_id": "21161-1-30",
-              "text": "Elier Hernandez al bate",
+              "text": "Elier Hernandez Ponche (K) ",
               "scored": false,
               "is_primary": true,
-              "ts": 1797725601
+              "ts": 1797725759
+            },
+            {
+              "reference_id": "21161-1-31",
+              "text": "Bryan Lavastida al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797725763
             }
           ]
         }
@@ -20620,7 +20627,7 @@
           "num": 4,
           "half": "top",
           "label": "Alta 4ta",
-          "total_plays": 3,
+          "total_plays": 4,
           "scoring_plays": 1
         }
       ],
@@ -20812,7 +20819,7 @@
       "currentInningNum": 4,
       "lastPlayByPlay": "",
       "counts": {
-        "balls": 0,
+        "balls": 2,
         "strikes": 0,
         "outs": 0
       },
@@ -21466,6 +21473,20 @@
               "ts": 1797725588
             }
           ]
+        },
+        {
+          "num": 4,
+          "half": "top",
+          "label": "Alta 4ta",
+          "plays": [
+            {
+              "reference_id": "21170-1-29",
+              "text": "Adael Amador al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797725728
+            }
+          ]
         }
       ],
       "plays_summary_by_inning": [
@@ -21509,6 +21530,13 @@
           "half": "bottom",
           "label": "Baja 3ra",
           "total_plays": 4,
+          "scoring_plays": 0
+        },
+        {
+          "num": 4,
+          "half": "top",
+          "label": "Alta 4ta",
+          "total_plays": 1,
           "scoring_plays": 0
         }
       ],
@@ -21701,7 +21729,7 @@
       "lastPlayByPlay": "Euribiel Ángeles  Out! Rodado de Selección.  Tercera Base - Segunda Base",
       "counts": {
         "balls": 0,
-        "strikes": 0,
+        "strikes": 1,
         "outs": 1
       },
       "base_state": {
