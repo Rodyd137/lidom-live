@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2329",
-    "scraped_at": "2026-12-20T23:31:39.395Z",
+    "scraped_at": "2026-12-20T23:32:44.610Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,7 +11,7 @@
     "date": "2026-12-20 17:00:00",
     "roundText": "Baja 6ta",
     "currentInningNum": 6,
-    "lastPlayByPlay": "Robinson Cano Sencillo Jardinero Izquierdo",
+    "lastPlayByPlay": "Carlos Mario Martinez Out: Elevado al Jardinero Central",
     "counts": {
       "balls": 0,
       "strikes": 0,
@@ -19,14 +19,14 @@
     },
     "base_state": {
       "battingTeam": "homeTeam",
-      "base": 2
+      "base": 5
     },
     "base_runners": {
       "on1B": true,
-      "on2B": false,
+      "on2B": true,
       "on3B": false,
-      "runners": 1,
-      "mask": 2
+      "runners": 2,
+      "mask": 5
     },
     "betting": {
       "moneyline": {
@@ -934,10 +934,31 @@
           },
           {
             "reference_id": "21208-2-61",
-            "text": "David Villar al bate",
+            "text": "David Villar Out: Elevado al Jardinero Central",
             "scored": false,
             "is_primary": true,
-            "ts": 1797809234
+            "ts": 1797809499
+          },
+          {
+            "reference_id": "21208-2-62",
+            "text": "David Villar Base por Bolas ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797809534
+          },
+          {
+            "reference_id": "21208-2-63",
+            "text": "Carlos Mario Martinez Out: Elevado al Jardinero Central",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797809541
+          },
+          {
+            "reference_id": "21208-2-64",
+            "text": "Magneuris Sierra al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797809547
           }
         ]
       }
@@ -1024,7 +1045,7 @@
         "num": 6,
         "half": "bottom",
         "label": "Baja 6ta",
-        "total_plays": 3,
+        "total_plays": 6,
         "scoring_plays": 0
       }
     ],
