@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-20T02:58:40.550Z",
+    "scraped_at": "2026-12-20T02:59:45.579Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -517,12 +517,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 2,
+        "base": 3,
         "status": 2,
         "date": "2026-12-19 19:00:00",
         "part": 2,
-        "lastPlayByPlay": "Juan Santana  Out: Rodado al Segunda Base - Campo Corto - Carrera Empujada",
-        "atBat": "Magneuris Sierra",
+        "lastPlayByPlay": "Juan Santana Segunda Base Wild Pitch",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -566,7 +566,7 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 1,
+        "balls": 2,
         "outs": 2,
         "strikes": 1
       },
@@ -19051,12 +19051,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 2,
+        "base": 3,
         "status": 2,
         "date": "2026-12-19 19:00:00",
         "part": 2,
-        "lastPlayByPlay": "Juan Santana  Out: Rodado al Segunda Base - Campo Corto - Carrera Empujada",
-        "atBat": "Magneuris Sierra",
+        "lastPlayByPlay": "Juan Santana Segunda Base Wild Pitch",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -19100,7 +19100,7 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 1,
+        "balls": 2,
         "outs": 2,
         "strikes": 1
       },
@@ -22755,22 +22755,22 @@
       "date": "2026-12-19 19:00:00",
       "roundText": "Baja 9na",
       "currentInningNum": 9,
-      "lastPlayByPlay": "Juan Santana  Out: Rodado al Segunda Base - Campo Corto - Carrera Empujada",
+      "lastPlayByPlay": "Juan Santana Segunda Base Wild Pitch",
       "counts": {
-        "balls": 1,
+        "balls": 2,
         "strikes": 1,
         "outs": 2
       },
       "base_state": {
         "battingTeam": "homeTeam",
-        "base": 2
+        "base": 3
       },
       "base_runners": {
-        "on1B": true,
-        "on2B": false,
+        "on1B": false,
+        "on2B": true,
         "on3B": false,
         "runners": 1,
-        "mask": 2
+        "mask": 3
       },
       "betting": {
         "moneyline": {
@@ -24001,7 +24001,7 @@
             {
               "reference_id": "21184-2-97",
               "text": "Juan Santana  Out: Rodado al Segunda Base - Campo Corto - Carrera Empujada",
-              "scored": true,
+              "scored": false,
               "is_primary": true,
               "ts": 1797735495
             },
@@ -24011,6 +24011,13 @@
               "scored": false,
               "is_primary": true,
               "ts": 1797735500
+            },
+            {
+              "reference_id": "21184-2-97-309953",
+              "text": "Juan Santana Segunda Base Wild Pitch",
+              "scored": false,
+              "is_primary": false,
+              "ts": 1797735534
             }
           ]
         }
@@ -24139,8 +24146,8 @@
           "num": 9,
           "half": "bottom",
           "label": "Baja 9na",
-          "total_plays": 7,
-          "scoring_plays": 2
+          "total_plays": 8,
+          "scoring_plays": 1
         }
       ],
       "innings_raw": [
