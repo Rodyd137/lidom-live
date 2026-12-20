@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-20T23:30:31.507Z",
+    "scraped_at": "2026-12-20T23:31:36.501Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -578,19 +578,19 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 2,
+        "base": 1,
         "status": 2,
         "date": "2026-12-20 17:00:00",
-        "part": 2,
-        "lastPlayByPlay": "Aristides Aquino Ponche (K) ",
-        "atBat": null,
+        "part": 1,
+        "lastPlayByPlay": "",
+        "atBat": "Manuel Peña",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
         "savingPitcher": null,
-        "roundText": "Baja 7ma",
-        "currentInningNum": 7,
-        "battingTeam": "homeTeam",
+        "roundText": "Alta 8va",
+        "currentInningNum": 8,
+        "battingTeam": "awayTeam",
         "adImage": null,
         "adLink": "",
         "banner": "",
@@ -622,14 +622,14 @@
           "runs_half": 7,
           "errors": 0,
           "hits": 10,
-          "pitcher": "Kelvin Caceres",
+          "pitcher": "Hanzel Robles",
           "era": "",
           "debut": 0,
           "record": ""
         },
-        "balls": 1,
-        "outs": 3,
-        "strikes": 2
+        "balls": 0,
+        "outs": 0,
+        "strikes": 0
       },
       {
         "id": 2329,
@@ -689,8 +689,8 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 1,
-        "strikes": 1
+        "outs": 2,
+        "strikes": 0
       }
     ],
     "upcoming": [
@@ -19297,19 +19297,19 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 2,
+        "base": 1,
         "status": 2,
         "date": "2026-12-20 17:00:00",
-        "part": 2,
-        "lastPlayByPlay": "Aristides Aquino Ponche (K) ",
-        "atBat": null,
+        "part": 1,
+        "lastPlayByPlay": "",
+        "atBat": "Manuel Peña",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
         "savingPitcher": null,
-        "roundText": "Baja 7ma",
-        "currentInningNum": 7,
-        "battingTeam": "homeTeam",
+        "roundText": "Alta 8va",
+        "currentInningNum": 8,
+        "battingTeam": "awayTeam",
         "adImage": null,
         "adLink": "",
         "banner": "",
@@ -19341,14 +19341,14 @@
           "runs_half": 7,
           "errors": 0,
           "hits": 10,
-          "pitcher": "Kelvin Caceres",
+          "pitcher": "Hanzel Robles",
           "era": "",
           "debut": 0,
           "record": ""
         },
-        "balls": 1,
-        "outs": 3,
-        "strikes": 2
+        "balls": 0,
+        "outs": 0,
+        "strikes": 0
       },
       {
         "id": 2329,
@@ -19408,8 +19408,8 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 1,
-        "strikes": 1
+        "outs": 2,
+        "strikes": 0
       }
     ],
     "2026-12-21": [
@@ -21033,7 +21033,7 @@
           "id": 2328,
           "date": "2026-12-20 17:00:00",
           "status": 2,
-          "roundText": "Baja 7ma",
+          "roundText": "Alta 8va",
           "awayTeam": {
             "id": 6,
             "name": "Toros",
@@ -21147,24 +21147,24 @@
       "season_id": 23,
       "status": 2,
       "date": "2026-12-20 17:00:00",
-      "roundText": "Baja 7ma",
-      "currentInningNum": 7,
-      "lastPlayByPlay": "Aristides Aquino Ponche (K) ",
+      "roundText": "Alta 8va",
+      "currentInningNum": 8,
+      "lastPlayByPlay": "",
       "counts": {
-        "balls": 1,
-        "strikes": 2,
-        "outs": 3
+        "balls": 0,
+        "strikes": 0,
+        "outs": 0
       },
       "base_state": {
-        "battingTeam": "homeTeam",
-        "base": 2
+        "battingTeam": "awayTeam",
+        "base": 1
       },
       "base_runners": {
-        "on1B": true,
+        "on1B": false,
         "on2B": false,
         "on3B": false,
-        "runners": 1,
-        "mask": 2
+        "runners": 0,
+        "mask": 1
       },
       "betting": {
         "moneyline": {
@@ -21318,7 +21318,7 @@
             "H2": 7
           },
           "probables": {
-            "pitcher": "Kelvin Caceres",
+            "pitcher": "Hanzel Robles",
             "era": "",
             "record": "",
             "debut": false
@@ -22078,6 +22078,20 @@
               "ts": 1797809303
             }
           ]
+        },
+        {
+          "num": 8,
+          "half": "top",
+          "label": "Alta 8va",
+          "plays": [
+            {
+              "reference_id": "21201-1-60",
+              "text": "Manuel Peña al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797809486
+            }
+          ]
         }
       ],
       "plays_summary_by_inning": [
@@ -22178,6 +22192,13 @@
           "label": "Baja 7ma",
           "total_plays": 4,
           "scoring_plays": 0
+        },
+        {
+          "num": 8,
+          "half": "top",
+          "label": "Alta 8va",
+          "total_plays": 1,
+          "scoring_plays": 0
         }
       ],
       "innings_raw": [
@@ -22226,14 +22247,14 @@
         {
           "num": 7,
           "part": 2,
-          "is_last": 1,
+          "is_last": 0,
           "awayTeamRuns": 0,
           "homeTeamRuns": 0
         },
         {
           "num": 8,
           "part": 1,
-          "is_last": 0,
+          "is_last": 1,
           "awayTeamRuns": 0,
           "homeTeamRuns": 0
         },
@@ -22369,8 +22390,8 @@
       "lastPlayByPlay": "Robinson Cano Sencillo Jardinero Izquierdo",
       "counts": {
         "balls": 0,
-        "strikes": 1,
-        "outs": 1
+        "strikes": 0,
+        "outs": 2
       },
       "base_state": {
         "battingTeam": "homeTeam",
@@ -23479,7 +23500,7 @@
           "id": 2328,
           "date": "2026-12-20 17:00:00",
           "status": 2,
-          "roundText": "Baja 7ma",
+          "roundText": "Alta 8va",
           "awayTeam": {
             "id": 6,
             "name": "Toros",
