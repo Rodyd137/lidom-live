@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-20T22:52:26.929Z",
+    "scraped_at": "2026-12-20T22:53:31.672Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -578,19 +578,19 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 3,
+        "base": 1,
         "status": 2,
         "date": "2026-12-20 17:00:00",
-        "part": 2,
-        "lastPlayByPlay": "Julio Carreras Ponche (K) ",
-        "atBat": null,
+        "part": 1,
+        "lastPlayByPlay": "",
+        "atBat": "Rafael Lantigua ",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
         "savingPitcher": null,
-        "roundText": "Baja 5ta",
-        "currentInningNum": 5,
-        "battingTeam": "homeTeam",
+        "roundText": "Alta 6ta",
+        "currentInningNum": 6,
+        "battingTeam": "awayTeam",
         "adImage": null,
         "adLink": "",
         "banner": "",
@@ -628,7 +628,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 3,
+        "outs": 0,
         "strikes": 0
       },
       {
@@ -643,8 +643,8 @@
         "status": 2,
         "date": "2026-12-20 17:00:00",
         "part": 1,
-        "lastPlayByPlay": "Gustavo Nuñez Ponche (K) ",
-        "atBat": "Y. Encarnación",
+        "lastPlayByPlay": "Y. Encarnación Out: Línea al Jardinero Derecho ",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -688,9 +688,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 3,
-        "outs": 2,
-        "strikes": 2
+        "balls": 0,
+        "outs": 3,
+        "strikes": 0
       }
     ],
     "upcoming": [
@@ -19297,19 +19297,19 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 3,
+        "base": 1,
         "status": 2,
         "date": "2026-12-20 17:00:00",
-        "part": 2,
-        "lastPlayByPlay": "Julio Carreras Ponche (K) ",
-        "atBat": null,
+        "part": 1,
+        "lastPlayByPlay": "",
+        "atBat": "Rafael Lantigua ",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
         "savingPitcher": null,
-        "roundText": "Baja 5ta",
-        "currentInningNum": 5,
-        "battingTeam": "homeTeam",
+        "roundText": "Alta 6ta",
+        "currentInningNum": 6,
+        "battingTeam": "awayTeam",
         "adImage": null,
         "adLink": "",
         "banner": "",
@@ -19347,7 +19347,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 3,
+        "outs": 0,
         "strikes": 0
       },
       {
@@ -19362,8 +19362,8 @@
         "status": 2,
         "date": "2026-12-20 17:00:00",
         "part": 1,
-        "lastPlayByPlay": "Gustavo Nuñez Ponche (K) ",
-        "atBat": "Y. Encarnación",
+        "lastPlayByPlay": "Y. Encarnación Out: Línea al Jardinero Derecho ",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -19407,9 +19407,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 3,
-        "outs": 2,
-        "strikes": 2
+        "balls": 0,
+        "outs": 3,
+        "strikes": 0
       }
     ],
     "2026-12-21": [
@@ -20844,7 +20844,7 @@
           "id": 2328,
           "date": "2026-12-20 17:00:00",
           "status": 2,
-          "roundText": "Baja 5ta",
+          "roundText": "Alta 6ta",
           "awayTeam": {
             "id": 6,
             "name": "Toros",
@@ -20958,24 +20958,24 @@
       "season_id": 23,
       "status": 2,
       "date": "2026-12-20 17:00:00",
-      "roundText": "Baja 5ta",
-      "currentInningNum": 5,
-      "lastPlayByPlay": "Julio Carreras Ponche (K) ",
+      "roundText": "Alta 6ta",
+      "currentInningNum": 6,
+      "lastPlayByPlay": "",
       "counts": {
         "balls": 0,
         "strikes": 0,
-        "outs": 3
+        "outs": 0
       },
       "base_state": {
-        "battingTeam": "homeTeam",
-        "base": 3
+        "battingTeam": "awayTeam",
+        "base": 1
       },
       "base_runners": {
         "on1B": false,
-        "on2B": true,
+        "on2B": false,
         "on3B": false,
-        "runners": 1,
-        "mask": 3
+        "runners": 0,
+        "mask": 1
       },
       "betting": {
         "moneyline": {
@@ -21756,6 +21756,20 @@
               "ts": 1797807083
             }
           ]
+        },
+        {
+          "num": 6,
+          "half": "top",
+          "label": "Alta 6ta",
+          "plays": [
+            {
+              "reference_id": "21199-1-45",
+              "text": "Rafael Lantigua  al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797807194
+            }
+          ]
         }
       ],
       "plays_summary_by_inning": [
@@ -21828,6 +21842,13 @@
           "label": "Baja 5ta",
           "total_plays": 7,
           "scoring_plays": 3
+        },
+        {
+          "num": 6,
+          "half": "top",
+          "label": "Alta 6ta",
+          "total_plays": 1,
+          "scoring_plays": 0
         }
       ],
       "innings_raw": [
@@ -21862,14 +21883,14 @@
         {
           "num": 5,
           "part": 2,
-          "is_last": 1,
+          "is_last": 0,
           "awayTeamRuns": 0,
           "homeTeamRuns": 4
         },
         {
           "num": 6,
           "part": 1,
-          "is_last": 0,
+          "is_last": 1,
           "awayTeamRuns": 0,
           "homeTeamRuns": 0
         },
@@ -22016,11 +22037,11 @@
       "date": "2026-12-20 17:00:00",
       "roundText": "Alta 5ta",
       "currentInningNum": 5,
-      "lastPlayByPlay": "Gustavo Nuñez Ponche (K) ",
+      "lastPlayByPlay": "Y. Encarnación Out: Línea al Jardinero Derecho ",
       "counts": {
-        "balls": 3,
-        "strikes": 2,
-        "outs": 2
+        "balls": 0,
+        "strikes": 0,
+        "outs": 3
       },
       "base_state": {
         "battingTeam": "awayTeam",
@@ -22813,10 +22834,10 @@
             },
             {
               "reference_id": "21207-1-47",
-              "text": "Y. Encarnación al bate",
+              "text": "Y. Encarnación Out: Línea al Jardinero Derecho ",
               "scored": false,
               "is_primary": true,
-              "ts": 1797806834
+              "ts": 1797807174
             }
           ]
         }
@@ -22982,7 +23003,7 @@
           "id": 2328,
           "date": "2026-12-20 17:00:00",
           "status": 2,
-          "roundText": "Baja 5ta",
+          "roundText": "Alta 6ta",
           "awayTeam": {
             "id": 6,
             "name": "Toros",
