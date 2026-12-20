@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2327",
-    "scraped_at": "2026-12-20T23:00:05.736Z",
+    "scraped_at": "2026-12-20T23:01:11.048Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,11 +11,11 @@
     "date": "2026-12-20 17:00:00",
     "roundText": "Baja 6ta",
     "currentInningNum": 6,
-    "lastPlayByPlay": "",
+    "lastPlayByPlay": "Yamaico Navarro  Out: Rodado al Tercera Base - Primera Base",
     "counts": {
       "balls": 0,
       "strikes": 0,
-      "outs": 0
+      "outs": 1
     },
     "base_state": {
       "battingTeam": "homeTeam",
@@ -849,6 +849,34 @@
             "ts": 1797807435
           }
         ]
+      },
+      {
+        "num": 6,
+        "half": "bottom",
+        "label": "Baja 6ta",
+        "plays": [
+          {
+            "reference_id": "21190-2-49",
+            "text": "Marco Hernandez Triple! ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797807626
+          },
+          {
+            "reference_id": "21190-2-50",
+            "text": "Yamaico Navarro  Out: Rodado al Tercera Base - Primera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797807660
+          },
+          {
+            "reference_id": "21190-2-51",
+            "text": "Socrates Brito al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797807664
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -926,6 +954,13 @@
         "num": 6,
         "half": "top",
         "label": "Alta 6ta",
+        "total_plays": 3,
+        "scoring_plays": 0
+      },
+      {
+        "num": 6,
+        "half": "bottom",
+        "label": "Baja 6ta",
         "total_plays": 3,
         "scoring_plays": 0
       }
