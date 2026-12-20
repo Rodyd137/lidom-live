@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-20T01:17:46.086Z",
+    "scraped_at": "2026-12-20T01:18:52.210Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -642,12 +642,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 2,
+        "base": 3,
         "status": 2,
         "date": "2026-12-19 19:00:00",
         "part": 1,
-        "lastPlayByPlay": "Francisco Urbaez Ponche (K) ",
-        "atBat": "Wilmer Difo",
+        "lastPlayByPlay": "Wilmer Difo  Out: Rodado al Primera Base",
+        "atBat": "Ronny Simon",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -658,7 +658,10 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": "",
+        "gameAlert": {
+          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/62805e34fcdf70fbf980df29eb65c92a.png",
+          "text": "Revisión Jugada"
+        },
         "awayTeam": {
           "id": 6,
           "name": "Toros",
@@ -692,7 +695,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 1,
+        "outs": 2,
         "strikes": 0
       }
     ],
@@ -19179,12 +19182,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 2,
+        "base": 3,
         "status": 2,
         "date": "2026-12-19 19:00:00",
         "part": 1,
-        "lastPlayByPlay": "Francisco Urbaez Ponche (K) ",
-        "atBat": "Wilmer Difo",
+        "lastPlayByPlay": "Wilmer Difo  Out: Rodado al Primera Base",
+        "atBat": "Ronny Simon",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -19195,7 +19198,10 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": "",
+        "gameAlert": {
+          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/62805e34fcdf70fbf980df29eb65c92a.png",
+          "text": "Revisión Jugada"
+        },
         "awayTeam": {
           "id": 6,
           "name": "Toros",
@@ -19229,7 +19235,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 1,
+        "outs": 2,
         "strikes": 0
       }
     ],
@@ -22243,22 +22249,22 @@
       "date": "2026-12-19 19:00:00",
       "roundText": "Alta 6ta",
       "currentInningNum": 6,
-      "lastPlayByPlay": "Francisco Urbaez Ponche (K) ",
+      "lastPlayByPlay": "Wilmer Difo  Out: Rodado al Primera Base",
       "counts": {
         "balls": 0,
         "strikes": 0,
-        "outs": 1
+        "outs": 2
       },
       "base_state": {
         "battingTeam": "awayTeam",
-        "base": 2
+        "base": 3
       },
       "base_runners": {
-        "on1B": true,
-        "on2B": false,
+        "on1B": false,
+        "on2B": true,
         "on3B": false,
         "runners": 1,
-        "mask": 2
+        "mask": 3
       },
       "betting": {
         "moneyline": {
@@ -23159,10 +23165,17 @@
             },
             {
               "reference_id": "21181-1-59",
-              "text": "Wilmer Difo al bate",
+              "text": "Wilmer Difo  Out: Rodado al Primera Base",
               "scored": false,
               "is_primary": true,
-              "ts": 1797729404
+              "ts": 1797729493
+            },
+            {
+              "reference_id": "21181-1-60",
+              "text": "Ronny Simon al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797729494
             }
           ]
         }
@@ -23242,7 +23255,7 @@
           "num": 6,
           "half": "top",
           "label": "Alta 6ta",
-          "total_plays": 3,
+          "total_plays": 4,
           "scoring_plays": 0
         }
       ],
