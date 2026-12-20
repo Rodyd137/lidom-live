@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2328",
-    "scraped_at": "2026-12-20T23:38:11.169Z",
+    "scraped_at": "2026-12-20T23:39:16.555Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -9,16 +9,16 @@
     "season_id": 23,
     "status": 2,
     "date": "2026-12-20 17:00:00",
-    "roundText": "Alta 8va",
+    "roundText": "Baja 8va",
     "currentInningNum": 8,
-    "lastPlayByPlay": "Rafael Lantigua  Out: Elevado al Jardinero Central",
+    "lastPlayByPlay": "Kelvin Gutierrez Out: Elevado al Campo Corto",
     "counts": {
       "balls": 0,
       "strikes": 0,
-      "outs": 3
+      "outs": 1
     },
     "base_state": {
-      "battingTeam": "awayTeam",
+      "battingTeam": "homeTeam",
       "base": 1
     },
     "base_runners": {
@@ -968,6 +968,27 @@
             "ts": 1797809721
           }
         ]
+      },
+      {
+        "num": 8,
+        "half": "bottom",
+        "label": "Baja 8va",
+        "plays": [
+          {
+            "reference_id": "21201-2-63",
+            "text": "Kelvin Gutierrez Out: Elevado al Campo Corto",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797809937
+          },
+          {
+            "reference_id": "21201-2-64",
+            "text": "Julio Carreras al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797809941
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -1075,6 +1096,13 @@
         "label": "Alta 8va",
         "total_plays": 3,
         "scoring_plays": 0
+      },
+      {
+        "num": 8,
+        "half": "bottom",
+        "label": "Baja 8va",
+        "total_plays": 2,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
@@ -1129,7 +1157,7 @@
       },
       {
         "num": 8,
-        "part": 1,
+        "part": 2,
         "is_last": 1,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
@@ -1189,7 +1217,7 @@
           "name": "Estrellas",
           "abbr": "EO",
           "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/bc83c5669a23ea41ef5f755bfbd50ebd.png",
-          "runs": 5,
+          "runs": 6,
           "hits": 9,
           "errors": 2,
           "permalink": "/equipo/estrellas-orientales"

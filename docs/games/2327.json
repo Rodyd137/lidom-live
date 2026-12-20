@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2327",
-    "scraped_at": "2026-12-20T23:38:11.092Z",
+    "scraped_at": "2026-12-20T23:39:16.557Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,10 +11,10 @@
     "date": "2026-12-20 17:00:00",
     "roundText": "Baja 8va",
     "currentInningNum": 8,
-    "lastPlayByPlay": "",
+    "lastPlayByPlay": "Matt Foster Ponche (K) ",
     "counts": {
       "balls": 0,
-      "strikes": 0,
+      "strikes": 1,
       "outs": 1
     },
     "base_state": {
@@ -982,6 +982,27 @@
             "ts": 1797809637
           }
         ]
+      },
+      {
+        "num": 8,
+        "half": "bottom",
+        "label": "Baja 8va",
+        "plays": [
+          {
+            "reference_id": "21192-2-64",
+            "text": "Matt Foster Ponche (K) ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797809899
+          },
+          {
+            "reference_id": "21192-2-65",
+            "text": "Randy Florentino al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797809910
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -1089,6 +1110,13 @@
         "label": "Alta 8va",
         "total_plays": 4,
         "scoring_plays": 0
+      },
+      {
+        "num": 8,
+        "half": "bottom",
+        "label": "Baja 8va",
+        "total_plays": 2,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
@@ -1161,7 +1189,7 @@
         "id": 2328,
         "date": "2026-12-20 17:00:00",
         "status": 2,
-        "roundText": "Alta 8va",
+        "roundText": "Baja 8va",
         "awayTeam": {
           "id": 6,
           "name": "Toros",
@@ -1203,7 +1231,7 @@
           "name": "Estrellas",
           "abbr": "EO",
           "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/bc83c5669a23ea41ef5f755bfbd50ebd.png",
-          "runs": 5,
+          "runs": 6,
           "hits": 9,
           "errors": 2,
           "permalink": "/equipo/estrellas-orientales"
