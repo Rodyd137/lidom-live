@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2329",
-    "scraped_at": "2026-12-20T22:55:44.547Z",
+    "scraped_at": "2026-12-20T22:56:49.582Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -9,24 +9,24 @@
     "season_id": 23,
     "status": 2,
     "date": "2026-12-20 17:00:00",
-    "roundText": "Alta 5ta",
+    "roundText": "Baja 5ta",
     "currentInningNum": 5,
-    "lastPlayByPlay": "Y. Encarnación Out: Línea al Jardinero Derecho ",
+    "lastPlayByPlay": "Carlos Mario Martinez Golpeado por Pelota ",
     "counts": {
-      "balls": 0,
+      "balls": 1,
       "strikes": 0,
-      "outs": 3
+      "outs": 0
     },
     "base_state": {
-      "battingTeam": "awayTeam",
-      "base": 5
+      "battingTeam": "homeTeam",
+      "base": 2
     },
     "base_runners": {
       "on1B": true,
-      "on2B": true,
+      "on2B": false,
       "on3B": false,
-      "runners": 2,
-      "mask": 5
+      "runners": 1,
+      "mask": 2
     },
     "betting": {
       "moneyline": {
@@ -814,6 +814,27 @@
             "ts": 1797807174
           }
         ]
+      },
+      {
+        "num": 5,
+        "half": "bottom",
+        "label": "Baja 5ta",
+        "plays": [
+          {
+            "reference_id": "21207-2-48",
+            "text": "Carlos Mario Martinez Golpeado por Pelota ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797807386
+          },
+          {
+            "reference_id": "21207-2-49",
+            "text": "Miguel Bleis al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797807388
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -879,6 +900,13 @@
         "label": "Alta 5ta",
         "total_plays": 5,
         "scoring_plays": 0
+      },
+      {
+        "num": 5,
+        "half": "bottom",
+        "label": "Baja 5ta",
+        "total_plays": 2,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
@@ -912,7 +940,7 @@
       },
       {
         "num": 5,
-        "part": 1,
+        "part": 2,
         "is_last": 1,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
