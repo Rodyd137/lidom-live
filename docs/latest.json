@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-20T01:08:57.844Z",
+    "scraped_at": "2026-12-20T01:10:04.096Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -517,12 +517,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 2,
         "status": 2,
         "date": "2026-12-19 19:00:00",
         "part": 1,
-        "lastPlayByPlay": "",
-        "atBat": "Elier Hernandez",
+        "lastPlayByPlay": "Elier Hernandez Base por Bolas ",
+        "atBat": "Bryan Lavastida",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -566,7 +566,7 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 1,
+        "balls": 0,
         "outs": 0,
         "strikes": 0
       },
@@ -582,7 +582,7 @@
         "status": 2,
         "date": "2026-12-19 19:00:00",
         "part": 1,
-        "lastPlayByPlay": "Geraldo Perdomo Sencillo y 1 Carrera Impulsada ",
+        "lastPlayByPlay": "Geraldo Perdomo Sencillo y 1 Carrera Impulsada, out intento de llegar a segunda",
         "atBat": null,
         "comment": "",
         "winningPitcher": null,
@@ -643,8 +643,8 @@
         "status": 2,
         "date": "2026-12-19 19:00:00",
         "part": 2,
-        "lastPlayByPlay": "Marco Luciano  se embasa por Error del Tercera Base",
-        "atBat": "Oscar Gonzalez",
+        "lastPlayByPlay": "Oscar Gonzalez  Out: Rodado al Tercera Base - Segunda Base - Primera Base - Doble Play!",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -689,8 +689,8 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 1,
-        "strikes": 0
+        "outs": 3,
+        "strikes": 2
       }
     ],
     "upcoming": [
@@ -19051,12 +19051,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 2,
         "status": 2,
         "date": "2026-12-19 19:00:00",
         "part": 1,
-        "lastPlayByPlay": "",
-        "atBat": "Elier Hernandez",
+        "lastPlayByPlay": "Elier Hernandez Base por Bolas ",
+        "atBat": "Bryan Lavastida",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -19100,7 +19100,7 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 1,
+        "balls": 0,
         "outs": 0,
         "strikes": 0
       },
@@ -19116,7 +19116,7 @@
         "status": 2,
         "date": "2026-12-19 19:00:00",
         "part": 1,
-        "lastPlayByPlay": "Geraldo Perdomo Sencillo y 1 Carrera Impulsada ",
+        "lastPlayByPlay": "Geraldo Perdomo Sencillo y 1 Carrera Impulsada, out intento de llegar a segunda",
         "atBat": null,
         "comment": "",
         "winningPitcher": null,
@@ -19177,8 +19177,8 @@
         "status": 2,
         "date": "2026-12-19 19:00:00",
         "part": 2,
-        "lastPlayByPlay": "Marco Luciano  se embasa por Error del Tercera Base",
-        "atBat": "Oscar Gonzalez",
+        "lastPlayByPlay": "Oscar Gonzalez  Out: Rodado al Tercera Base - Segunda Base - Primera Base - Doble Play!",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -19223,8 +19223,8 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 1,
-        "strikes": 0
+        "outs": 3,
+        "strikes": 2
       }
     ],
     "2026-12-20": [
@@ -19887,22 +19887,22 @@
       "date": "2026-12-19 19:00:00",
       "roundText": "Alta 7ma",
       "currentInningNum": 7,
-      "lastPlayByPlay": "",
+      "lastPlayByPlay": "Elier Hernandez Base por Bolas ",
       "counts": {
-        "balls": 1,
+        "balls": 0,
         "strikes": 0,
         "outs": 0
       },
       "base_state": {
         "battingTeam": "awayTeam",
-        "base": 1
+        "base": 2
       },
       "base_runners": {
-        "on1B": false,
+        "on1B": true,
         "on2B": false,
         "on3B": false,
-        "runners": 0,
-        "mask": 1
+        "runners": 1,
+        "mask": 2
       },
       "betting": {
         "moneyline": {
@@ -20775,10 +20775,17 @@
           "plays": [
             {
               "reference_id": "21164-1-52",
-              "text": "Elier Hernandez al bate",
+              "text": "Elier Hernandez Base por Bolas ",
               "scored": false,
               "is_primary": true,
-              "ts": 1797728779
+              "ts": 1797728990
+            },
+            {
+              "reference_id": "21164-1-53",
+              "text": "Bryan Lavastida al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797728997
             }
           ]
         }
@@ -20872,7 +20879,7 @@
           "num": 7,
           "half": "top",
           "label": "Alta 7ma",
-          "total_plays": 1,
+          "total_plays": 2,
           "scoring_plays": 0
         }
       ],
@@ -21062,7 +21069,7 @@
       "date": "2026-12-19 19:00:00",
       "roundText": "Alta 6ta",
       "currentInningNum": 6,
-      "lastPlayByPlay": "Geraldo Perdomo Sencillo y 1 Carrera Impulsada ",
+      "lastPlayByPlay": "Geraldo Perdomo Sencillo y 1 Carrera Impulsada, out intento de llegar a segunda",
       "counts": {
         "balls": 0,
         "strikes": 0,
@@ -21894,7 +21901,7 @@
             },
             {
               "reference_id": "21172-1-48",
-              "text": "Geraldo Perdomo Sencillo y 1 Carrera Impulsada ",
+              "text": "Geraldo Perdomo Sencillo y 1 Carrera Impulsada, out intento de llegar a segunda",
               "scored": true,
               "is_primary": true,
               "ts": 1797728917
@@ -22167,11 +22174,11 @@
       "date": "2026-12-19 19:00:00",
       "roundText": "Baja 5ta",
       "currentInningNum": 5,
-      "lastPlayByPlay": "Marco Luciano  se embasa por Error del Tercera Base",
+      "lastPlayByPlay": "Oscar Gonzalez  Out: Rodado al Tercera Base - Segunda Base - Primera Base - Doble Play!",
       "counts": {
         "balls": 0,
-        "strikes": 0,
-        "outs": 1
+        "strikes": 2,
+        "outs": 3
       },
       "base_state": {
         "battingTeam": "homeTeam",
@@ -23055,10 +23062,10 @@
             },
             {
               "reference_id": "21180-2-56",
-              "text": "Oscar Gonzalez al bate",
+              "text": "Oscar Gonzalez  Out: Rodado al Tercera Base - Segunda Base - Primera Base - Doble Play!",
               "scored": false,
               "is_primary": true,
-              "ts": 1797728872
+              "ts": 1797728981
             }
           ]
         }
