@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2327",
-    "scraped_at": "2026-12-20T22:45:57.108Z",
+    "scraped_at": "2026-12-20T22:47:03.088Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -15,7 +15,7 @@
     "counts": {
       "balls": 0,
       "strikes": 0,
-      "outs": 0
+      "outs": 1
     },
     "base_state": {
       "battingTeam": "homeTeam",
@@ -793,6 +793,20 @@
             "ts": 1797806608
           }
         ]
+      },
+      {
+        "num": 5,
+        "half": "bottom",
+        "label": "Baja 5ta",
+        "plays": [
+          {
+            "reference_id": "21189-2-43",
+            "text": "Luis de los Santos al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797806796
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -857,6 +871,13 @@
         "half": "top",
         "label": "Alta 5ta",
         "total_plays": 4,
+        "scoring_plays": 0
+      },
+      {
+        "num": 5,
+        "half": "bottom",
+        "label": "Baja 5ta",
+        "total_plays": 1,
         "scoring_plays": 0
       }
     ],
@@ -946,8 +967,8 @@
           "name": "Gigantes",
           "abbr": "GC",
           "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/d8b8a0a312b685f33e63d453b0d2db83.png",
-          "runs": 3,
-          "hits": 6,
+          "runs": 6,
+          "hits": 8,
           "errors": 0,
           "permalink": "/equipo/gigantes-del-cibao"
         }
