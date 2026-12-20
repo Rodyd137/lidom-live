@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2324",
-    "scraped_at": "2026-12-20T01:15:36.667Z",
+    "scraped_at": "2026-12-20T01:16:43.289Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,22 +11,22 @@
     "date": "2026-12-19 19:00:00",
     "roundText": "Alta 7ma",
     "currentInningNum": 7,
-    "lastPlayByPlay": "Bryan Lavastida Ponche (K) ",
+    "lastPlayByPlay": "Francisco Mejia hit y 1 Carrera Impulsada ",
     "counts": {
-      "balls": 1,
-      "strikes": 1,
+      "balls": 0,
+      "strikes": 0,
       "outs": 1
     },
     "base_state": {
       "battingTeam": "awayTeam",
-      "base": 3
+      "base": 2
     },
     "base_runners": {
-      "on1B": false,
-      "on2B": true,
+      "on1B": true,
+      "on2B": false,
       "on3B": false,
       "runners": 1,
-      "mask": 3
+      "mask": 2
     },
     "betting": {
       "moneyline": {
@@ -53,8 +53,8 @@
         "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/9888ecc384811ab5781b0310ae9401a9.png",
         "permalink": "/equipo/tigres-del-licey",
         "totals": {
-          "R": 1,
-          "H": 4,
+          "R": 2,
+          "H": 5,
           "E": 4,
           "H2": 1
         },
@@ -323,7 +323,7 @@
         },
         {
           "num": 7,
-          "away": 0,
+          "away": 1,
           "home": 0
         },
         {
@@ -340,8 +340,8 @@
       "extras": false,
       "totals": {
         "away": {
-          "R": 1,
-          "H": 4,
+          "R": 2,
+          "H": 5,
           "E": 4
         },
         "home": {
@@ -378,15 +378,15 @@
           },
           {
             "num": 7,
-            "R": 1
+            "R": 2
           },
           {
             "num": 8,
-            "R": 1
+            "R": 2
           },
           {
             "num": 9,
-            "R": 1
+            "R": 2
           }
         ],
         "home": [
@@ -912,11 +912,25 @@
             "ts": 1797729232
           },
           {
+            "reference_id": "21164-1-53-309756",
+            "text": "Elier Hernandez Robo de Base Segunda Base",
+            "scored": false,
+            "is_primary": false,
+            "ts": 1797729335
+          },
+          {
             "reference_id": "21164-1-54",
-            "text": "Francisco Mejia al bate",
+            "text": "Francisco Mejia hit y 1 Carrera Impulsada ",
+            "scored": true,
+            "is_primary": true,
+            "ts": 1797729355
+          },
+          {
+            "reference_id": "21164-1-55",
+            "text": "Angel Feliz al bate",
             "scored": false,
             "is_primary": true,
-            "ts": 1797729236
+            "ts": 1797729363
           }
         ]
       }
@@ -1010,8 +1024,8 @@
         "num": 7,
         "half": "top",
         "label": "Alta 7ma",
-        "total_plays": 3,
-        "scoring_plays": 0
+        "total_plays": 5,
+        "scoring_plays": 1
       }
     ],
     "innings_raw": [
@@ -1061,7 +1075,7 @@
         "num": 7,
         "part": 1,
         "is_last": 1,
-        "awayTeamRuns": 0,
+        "awayTeamRuns": 1,
         "homeTeamRuns": 0
       },
       {
