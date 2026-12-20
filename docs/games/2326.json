@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2326",
-    "scraped_at": "2026-12-20T02:57:38.110Z",
+    "scraped_at": "2026-12-20T02:58:43.066Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,22 +11,22 @@
     "date": "2026-12-19 19:00:00",
     "roundText": "Baja 9na",
     "currentInningNum": 9,
-    "lastPlayByPlay": "Euribiel Ángeles  Out! Rodado de Selección.  Segunda Base - Campo Corto - Carrera Empujada",
+    "lastPlayByPlay": "Juan Santana  Out: Rodado al Segunda Base - Campo Corto - Carrera Empujada",
     "counts": {
-      "balls": 0,
-      "strikes": 0,
-      "outs": 1
+      "balls": 1,
+      "strikes": 1,
+      "outs": 2
     },
     "base_state": {
       "battingTeam": "homeTeam",
-      "base": 6
+      "base": 2
     },
     "base_runners": {
       "on1B": true,
       "on2B": false,
-      "on3B": true,
-      "runners": 2,
-      "mask": 6
+      "on3B": false,
+      "runners": 1,
+      "mask": 2
     },
     "betting": {
       "moneyline": {
@@ -174,7 +174,7 @@
         "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/bc83c5669a23ea41ef5f755bfbd50ebd.png",
         "permalink": "/equipo/estrellas-orientales",
         "totals": {
-          "R": 5,
+          "R": 6,
           "H": 14,
           "E": 1,
           "H2": 0
@@ -334,7 +334,7 @@
         {
           "num": 9,
           "away": 2,
-          "home": 1
+          "home": 2
         }
       ],
       "extras": false,
@@ -345,7 +345,7 @@
           "E": 2
         },
         "home": {
-          "R": 5,
+          "R": 6,
           "H": 14,
           "E": 1
         }
@@ -424,7 +424,7 @@
           },
           {
             "num": 9,
-            "R": 5
+            "R": 6
           }
         ]
       }
@@ -1256,10 +1256,17 @@
           },
           {
             "reference_id": "21184-2-97",
-            "text": "Juan Santana al bate",
+            "text": "Juan Santana  Out: Rodado al Segunda Base - Campo Corto - Carrera Empujada",
+            "scored": true,
+            "is_primary": true,
+            "ts": 1797735495
+          },
+          {
+            "reference_id": "21184-2-98",
+            "text": "Magneuris Sierra al bate",
             "scored": false,
             "is_primary": true,
-            "ts": 1797735412
+            "ts": 1797735500
           }
         ]
       }
@@ -1388,8 +1395,8 @@
         "num": 9,
         "half": "bottom",
         "label": "Baja 9na",
-        "total_plays": 6,
-        "scoring_plays": 1
+        "total_plays": 7,
+        "scoring_plays": 2
       }
     ],
     "innings_raw": [
@@ -1454,7 +1461,7 @@
         "part": 2,
         "is_last": 1,
         "awayTeamRuns": 2,
-        "homeTeamRuns": 1
+        "homeTeamRuns": 2
       }
     ],
     "siblingGames": [
