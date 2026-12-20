@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2326",
-    "scraped_at": "2026-12-20T00:23:51.879Z",
+    "scraped_at": "2026-12-20T00:24:57.906Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -9,24 +9,24 @@
     "season_id": 23,
     "status": 2,
     "date": "2026-12-19 19:00:00",
-    "roundText": "Baja 3ra",
-    "currentInningNum": 3,
-    "lastPlayByPlay": "Oscar Gonzalez Out! Rodado de Selección.  Tercera Base - Segunda Base",
+    "roundText": "Alta 4ta",
+    "currentInningNum": 4,
+    "lastPlayByPlay": "Thayron Liranzo Base por Bolas ",
     "counts": {
       "balls": 0,
       "strikes": 0,
-      "outs": 3
+      "outs": 0
     },
     "base_state": {
-      "battingTeam": "homeTeam",
-      "base": 8
+      "battingTeam": "awayTeam",
+      "base": 2
     },
     "base_runners": {
       "on1B": true,
-      "on2B": true,
-      "on3B": true,
-      "runners": 3,
-      "mask": 8
+      "on2B": false,
+      "on3B": false,
+      "runners": 1,
+      "mask": 2
     },
     "betting": {
       "moneyline": {
@@ -730,6 +730,27 @@
             "ts": 1797726074
           }
         ]
+      },
+      {
+        "num": 4,
+        "half": "top",
+        "label": "Alta 4ta",
+        "plays": [
+          {
+            "reference_id": "21179-1-37",
+            "text": "Thayron Liranzo Base por Bolas ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797726287
+          },
+          {
+            "reference_id": "21179-1-38",
+            "text": "Jordan Beck al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797726290
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -774,6 +795,13 @@
         "label": "Baja 3ra",
         "total_plays": 6,
         "scoring_plays": 0
+      },
+      {
+        "num": 4,
+        "half": "top",
+        "label": "Alta 4ta",
+        "total_plays": 2,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
@@ -794,14 +822,14 @@
       {
         "num": 3,
         "part": 2,
-        "is_last": 1,
+        "is_last": 0,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
       },
       {
         "num": 4,
         "part": 1,
-        "is_last": 0,
+        "is_last": 1,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
       },
@@ -863,7 +891,7 @@
           "abbr": "LE",
           "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/3657a463e594aec7d83697355ad2e541.png",
           "runs": 2,
-          "hits": 3,
+          "hits": 4,
           "errors": 0,
           "permalink": "/equipo/leones-del-escogido"
         }
