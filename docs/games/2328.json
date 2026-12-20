@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2328",
-    "scraped_at": "2026-12-20T22:15:24.482Z",
+    "scraped_at": "2026-12-20T22:16:31.731Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -9,24 +9,24 @@
     "season_id": 23,
     "status": 2,
     "date": "2026-12-20 17:00:00",
-    "roundText": "Alta 4ta",
+    "roundText": "Baja 4ta",
     "currentInningNum": 4,
-    "lastPlayByPlay": "Zoilo Almonte  Out: Rodado al Segunda Base - Campo Corto - Primera Base - Doble Play!",
+    "lastPlayByPlay": "Aristides Aquino  Out: Rodado al Campo Corto - Primera Base",
     "counts": {
       "balls": 0,
       "strikes": 0,
-      "outs": 3
+      "outs": 1
     },
     "base_state": {
-      "battingTeam": "awayTeam",
-      "base": 2
+      "battingTeam": "homeTeam",
+      "base": 1
     },
     "base_runners": {
-      "on1B": true,
+      "on1B": false,
       "on2B": false,
       "on3B": false,
-      "runners": 1,
-      "mask": 2
+      "runners": 0,
+      "mask": 1
     },
     "betting": {
       "moneyline": {
@@ -59,7 +59,7 @@
           "H2": 1
         },
         "probables": {
-          "pitcher": "Evan Grills",
+          "pitcher": "Deyni Olivero",
           "era": "",
           "record": "",
           "debut": false
@@ -681,6 +681,27 @@
             "ts": 1797804804
           }
         ]
+      },
+      {
+        "num": 4,
+        "half": "bottom",
+        "label": "Baja 4ta",
+        "plays": [
+          {
+            "reference_id": "21197-2-28",
+            "text": "Aristides Aquino  Out: Rodado al Campo Corto - Primera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797804975
+          },
+          {
+            "reference_id": "21197-2-29",
+            "text": "Kelvin Gutierrez al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797804977
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -732,6 +753,13 @@
         "label": "Alta 4ta",
         "total_plays": 3,
         "scoring_plays": 0
+      },
+      {
+        "num": 4,
+        "half": "bottom",
+        "label": "Baja 4ta",
+        "total_plays": 2,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
@@ -758,7 +786,7 @@
       },
       {
         "num": 4,
-        "part": 1,
+        "part": 2,
         "is_last": 1,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
