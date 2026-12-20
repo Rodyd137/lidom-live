@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-20T02:46:51.089Z",
+    "scraped_at": "2026-12-20T02:47:55.112Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -517,12 +517,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 2,
         "status": 2,
         "date": "2026-12-19 19:00:00",
         "part": 2,
         "lastPlayByPlay": "",
-        "atBat": null,
+        "atBat": "Josh Lester ",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -560,7 +560,7 @@
           "runs": 4,
           "runs_half": 0,
           "errors": 1,
-          "hits": 13,
+          "hits": 14,
           "pitcher": "Geison Urbaez",
           "era": "",
           "debut": 0,
@@ -19051,12 +19051,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 2,
         "status": 2,
         "date": "2026-12-19 19:00:00",
         "part": 2,
         "lastPlayByPlay": "",
-        "atBat": null,
+        "atBat": "Josh Lester ",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -19094,7 +19094,7 @@
           "runs": 4,
           "runs_half": 0,
           "errors": 1,
-          "hits": 13,
+          "hits": 14,
           "pitcher": "Geison Urbaez",
           "era": "",
           "debut": 0,
@@ -21234,7 +21234,7 @@
             "abbr": "EO",
             "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/bc83c5669a23ea41ef5f755bfbd50ebd.png",
             "runs": 4,
-            "hits": 13,
+            "hits": 14,
             "errors": 1,
             "permalink": "/equipo/estrellas-orientales"
           }
@@ -22682,7 +22682,7 @@
             "abbr": "EO",
             "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/bc83c5669a23ea41ef5f755bfbd50ebd.png",
             "runs": 4,
-            "hits": 13,
+            "hits": 14,
             "errors": 1,
             "permalink": "/equipo/estrellas-orientales"
           }
@@ -22763,14 +22763,14 @@
       },
       "base_state": {
         "battingTeam": "homeTeam",
-        "base": 1
+        "base": 2
       },
       "base_runners": {
-        "on1B": false,
+        "on1B": true,
         "on2B": false,
         "on3B": false,
-        "runners": 0,
-        "mask": 1
+        "runners": 1,
+        "mask": 2
       },
       "betting": {
         "moneyline": {
@@ -22919,7 +22919,7 @@
           "permalink": "/equipo/estrellas-orientales",
           "totals": {
             "R": 4,
-            "H": 13,
+            "H": 14,
             "E": 1,
             "H2": 0
           },
@@ -23090,7 +23090,7 @@
           },
           "home": {
             "R": 4,
-            "H": 13,
+            "H": 14,
             "E": 1
           }
         },
@@ -23957,6 +23957,27 @@
               "ts": 1797734634
             }
           ]
+        },
+        {
+          "num": 9,
+          "half": "bottom",
+          "label": "Baja 9na",
+          "plays": [
+            {
+              "reference_id": "21184-2-93",
+              "text": "Rodolfo Castro Sencillo Campo Corto",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797734840
+            },
+            {
+              "reference_id": "21184-2-94",
+              "text": "Josh Lester  al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797734853
+            }
+          ]
         }
       ],
       "plays_summary_by_inning": [
@@ -24078,6 +24099,13 @@
           "label": "Alta 9na",
           "total_plays": 6,
           "scoring_plays": 1
+        },
+        {
+          "num": 9,
+          "half": "bottom",
+          "label": "Baja 9na",
+          "total_plays": 2,
+          "scoring_plays": 0
         }
       ],
       "innings_raw": [

@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2326",
-    "scraped_at": "2026-12-20T02:46:52.702Z",
+    "scraped_at": "2026-12-20T02:47:57.036Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -19,14 +19,14 @@
     },
     "base_state": {
       "battingTeam": "homeTeam",
-      "base": 1
+      "base": 2
     },
     "base_runners": {
-      "on1B": false,
+      "on1B": true,
       "on2B": false,
       "on3B": false,
-      "runners": 0,
-      "mask": 1
+      "runners": 1,
+      "mask": 2
     },
     "betting": {
       "moneyline": {
@@ -175,7 +175,7 @@
         "permalink": "/equipo/estrellas-orientales",
         "totals": {
           "R": 4,
-          "H": 13,
+          "H": 14,
           "E": 1,
           "H2": 0
         },
@@ -346,7 +346,7 @@
         },
         "home": {
           "R": 4,
-          "H": 13,
+          "H": 14,
           "E": 1
         }
       },
@@ -1213,6 +1213,27 @@
             "ts": 1797734634
           }
         ]
+      },
+      {
+        "num": 9,
+        "half": "bottom",
+        "label": "Baja 9na",
+        "plays": [
+          {
+            "reference_id": "21184-2-93",
+            "text": "Rodolfo Castro Sencillo Campo Corto",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797734840
+          },
+          {
+            "reference_id": "21184-2-94",
+            "text": "Josh Lester  al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797734853
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -1334,6 +1355,13 @@
         "label": "Alta 9na",
         "total_plays": 6,
         "scoring_plays": 1
+      },
+      {
+        "num": 9,
+        "half": "bottom",
+        "label": "Baja 9na",
+        "total_plays": 2,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
