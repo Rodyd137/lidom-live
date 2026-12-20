@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2329",
-    "scraped_at": "2026-12-20T23:39:16.563Z",
+    "scraped_at": "2026-12-20T23:40:22.171Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,22 +11,22 @@
     "date": "2026-12-20 17:00:00",
     "roundText": "Baja 6ta",
     "currentInningNum": 6,
-    "lastPlayByPlay": "Jorge Mateo Base por Bolas ",
+    "lastPlayByPlay": "Fernando Tatis Jr Base por Bolas Intencional ",
     "counts": {
-      "balls": 1,
+      "balls": 0,
       "strikes": 0,
       "outs": 2
     },
     "base_state": {
       "battingTeam": "homeTeam",
-      "base": 7
+      "base": 8
     },
     "base_runners": {
-      "on1B": false,
+      "on1B": true,
       "on2B": true,
       "on3B": true,
-      "runners": 2,
-      "mask": 7
+      "runners": 3,
+      "mask": 8
     },
     "betting": {
       "moneyline": {
@@ -963,16 +963,30 @@
           {
             "reference_id": "21208-2-65",
             "text": "Jorge Mateo Base por Bolas ",
-            "scored": false,
+            "scored": true,
             "is_primary": true,
             "ts": 1797809712
           },
           {
+            "reference_id": "21208-2-65-310345",
+            "text": "David Villar Carrera Empujada Wild Pitch",
+            "scored": true,
+            "is_primary": false,
+            "ts": 1797809959
+          },
+          {
             "reference_id": "21208-2-66",
-            "text": "Fernando Tatis Jr al bate",
+            "text": "Fernando Tatis Jr Base por Bolas Intencional ",
             "scored": false,
             "is_primary": true,
-            "ts": 1797809713
+            "ts": 1797809965
+          },
+          {
+            "reference_id": "21208-2-67",
+            "text": "Oscar Gonzalez al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797809968
           }
         ]
       }
@@ -1059,8 +1073,8 @@
         "num": 6,
         "half": "bottom",
         "label": "Baja 6ta",
-        "total_plays": 8,
-        "scoring_plays": 1
+        "total_plays": 10,
+        "scoring_plays": 3
       }
     ],
     "innings_raw": [
