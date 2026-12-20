@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2326",
-    "scraped_at": "2026-12-20T02:25:21.189Z",
+    "scraped_at": "2026-12-20T02:26:25.818Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,22 +11,22 @@
     "date": "2026-12-19 19:00:00",
     "roundText": "Baja 8va",
     "currentInningNum": 8,
-    "lastPlayByPlay": "Magneuris Sierra Base por Bolas ",
+    "lastPlayByPlay": "Oscar Gonzalez Sencillo y 1 Carrera Impulsada ",
     "counts": {
-      "balls": 2,
-      "strikes": 1,
+      "balls": 0,
+      "strikes": 0,
       "outs": 2
     },
     "base_state": {
       "battingTeam": "homeTeam",
-      "base": 5
+      "base": 8
     },
     "base_runners": {
       "on1B": true,
       "on2B": true,
-      "on3B": false,
-      "runners": 2,
-      "mask": 5
+      "on3B": true,
+      "runners": 3,
+      "mask": 8
     },
     "betting": {
       "moneyline": {
@@ -174,8 +174,8 @@
         "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/bc83c5669a23ea41ef5f755bfbd50ebd.png",
         "permalink": "/equipo/estrellas-orientales",
         "totals": {
-          "R": 3,
-          "H": 12,
+          "R": 4,
+          "H": 13,
           "E": 1,
           "H2": 0
         },
@@ -329,7 +329,7 @@
         {
           "num": 8,
           "away": 0,
-          "home": 1
+          "home": 2
         },
         {
           "num": 9,
@@ -345,8 +345,8 @@
           "E": 2
         },
         "home": {
-          "R": 3,
-          "H": 12,
+          "R": 4,
+          "H": 13,
           "E": 1
         }
       },
@@ -420,11 +420,11 @@
           },
           {
             "num": 8,
-            "R": 3
+            "R": 4
           },
           {
             "num": 9,
-            "R": 3
+            "R": 4
           }
         ]
       }
@@ -1144,10 +1144,24 @@
           },
           {
             "reference_id": "21183-2-84",
-            "text": "Marco Luciano  al bate",
+            "text": "Marco Luciano  Base por Bolas ",
             "scored": false,
             "is_primary": true,
-            "ts": 1797733269
+            "ts": 1797733549
+          },
+          {
+            "reference_id": "21183-2-85",
+            "text": "Oscar Gonzalez Sencillo y 1 Carrera Impulsada ",
+            "scored": true,
+            "is_primary": true,
+            "ts": 1797733571
+          },
+          {
+            "reference_id": "21183-2-86",
+            "text": "Wilin Rosario al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797733578
           }
         ]
       }
@@ -1262,8 +1276,8 @@
         "num": 8,
         "half": "bottom",
         "label": "Baja 8va",
-        "total_plays": 7,
-        "scoring_plays": 1
+        "total_plays": 9,
+        "scoring_plays": 2
       }
     ],
     "innings_raw": [
@@ -1321,7 +1335,7 @@
         "part": 2,
         "is_last": 1,
         "awayTeamRuns": 0,
-        "homeTeamRuns": 1
+        "homeTeamRuns": 2
       },
       {
         "num": 9,
