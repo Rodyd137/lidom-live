@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-20T00:08:20.890Z",
+    "scraped_at": "2026-12-20T00:09:27.066Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -517,19 +517,19 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 5,
+        "base": 1,
         "status": 2,
         "date": "2026-12-19 19:00:00",
-        "part": 2,
-        "lastPlayByPlay": "Marmolejos Ponche (K) ",
+        "part": 1,
+        "lastPlayByPlay": "",
         "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
         "savingPitcher": null,
-        "roundText": "Baja 3ra",
-        "currentInningNum": 3,
-        "battingTeam": "homeTeam",
+        "roundText": "Alta 4ta",
+        "currentInningNum": 4,
+        "battingTeam": "awayTeam",
         "adImage": null,
         "adLink": "",
         "banner": "",
@@ -566,9 +566,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 2,
-        "outs": 3,
-        "strikes": 2
+        "balls": 0,
+        "outs": 0,
+        "strikes": 0
       },
       {
         "id": 2325,
@@ -594,10 +594,7 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": {
-          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/5a81ade1bc235d3d3edaf9081cba9bdd.png",
-          "text": "Cambio de Lanzador"
-        },
+        "gameAlert": "",
         "awayTeam": {
           "id": 3,
           "name": "Aguilas",
@@ -632,7 +629,7 @@
         },
         "balls": 0,
         "outs": 0,
-        "strikes": 0
+        "strikes": 2
       },
       {
         "id": 2326,
@@ -19054,19 +19051,19 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 5,
+        "base": 1,
         "status": 2,
         "date": "2026-12-19 19:00:00",
-        "part": 2,
-        "lastPlayByPlay": "Marmolejos Ponche (K) ",
-        "atBat": null,
+        "part": 1,
+        "lastPlayByPlay": "",
+        "atBat": "L. Gurriel",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
         "savingPitcher": null,
-        "roundText": "Baja 3ra",
-        "currentInningNum": 3,
-        "battingTeam": "homeTeam",
+        "roundText": "Alta 4ta",
+        "currentInningNum": 4,
+        "battingTeam": "awayTeam",
         "adImage": null,
         "adLink": "",
         "banner": "",
@@ -19103,9 +19100,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 2,
-        "outs": 3,
-        "strikes": 2
+        "balls": 0,
+        "outs": 0,
+        "strikes": 0
       },
       {
         "id": 2325,
@@ -19131,10 +19128,7 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": {
-          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/5a81ade1bc235d3d3edaf9081cba9bdd.png",
-          "text": "Cambio de Lanzador"
-        },
+        "gameAlert": "",
         "awayTeam": {
           "id": 3,
           "name": "Aguilas",
@@ -19169,7 +19163,7 @@
         },
         "balls": 0,
         "outs": 0,
-        "strikes": 0
+        "strikes": 2
       },
       {
         "id": 2326,
@@ -19891,24 +19885,24 @@
       "season_id": 23,
       "status": 2,
       "date": "2026-12-19 19:00:00",
-      "roundText": "Baja 3ra",
-      "currentInningNum": 3,
-      "lastPlayByPlay": "Marmolejos Ponche (K) ",
+      "roundText": "Alta 4ta",
+      "currentInningNum": 4,
+      "lastPlayByPlay": "",
       "counts": {
-        "balls": 2,
-        "strikes": 2,
-        "outs": 3
+        "balls": 0,
+        "strikes": 0,
+        "outs": 0
       },
       "base_state": {
-        "battingTeam": "homeTeam",
-        "base": 5
+        "battingTeam": "awayTeam",
+        "base": 1
       },
       "base_runners": {
-        "on1B": true,
-        "on2B": true,
+        "on1B": false,
+        "on2B": false,
         "on3B": false,
-        "runners": 2,
-        "mask": 5
+        "runners": 0,
+        "mask": 1
       },
       "betting": {
         "moneyline": {
@@ -20549,6 +20543,20 @@
               "ts": 1797725151
             }
           ]
+        },
+        {
+          "num": 4,
+          "half": "top",
+          "label": "Alta 4ta",
+          "plays": [
+            {
+              "reference_id": "21161-1-28",
+              "text": "L. Gurriel al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797725365
+            }
+          ]
         }
       ],
       "plays_summary_by_inning": [
@@ -20593,6 +20601,13 @@
           "label": "Baja 3ra",
           "total_plays": 7,
           "scoring_plays": 1
+        },
+        {
+          "num": 4,
+          "half": "top",
+          "label": "Alta 4ta",
+          "total_plays": 1,
+          "scoring_plays": 0
         }
       ],
       "innings_raw": [
@@ -20613,14 +20628,14 @@
         {
           "num": 3,
           "part": 2,
-          "is_last": 1,
+          "is_last": 0,
           "awayTeamRuns": 0,
           "homeTeamRuns": 1
         },
         {
           "num": 4,
           "part": 1,
-          "is_last": 0,
+          "is_last": 1,
           "awayTeamRuns": 0,
           "homeTeamRuns": 0
         },
@@ -20784,7 +20799,7 @@
       "lastPlayByPlay": "Carlos Jorge  Base por Bolas ",
       "counts": {
         "balls": 0,
-        "strikes": 0,
+        "strikes": 2,
         "outs": 0
       },
       "base_state": {
@@ -21539,7 +21554,7 @@
           "id": 2324,
           "date": "2026-12-19 19:00:00",
           "status": 2,
-          "roundText": "Baja 3ra",
+          "roundText": "Alta 4ta",
           "awayTeam": {
             "id": 1,
             "name": "Tigres",
@@ -22434,7 +22449,7 @@
           "id": 2324,
           "date": "2026-12-19 19:00:00",
           "status": 2,
-          "roundText": "Baja 3ra",
+          "roundText": "Alta 4ta",
           "awayTeam": {
             "id": 1,
             "name": "Tigres",
