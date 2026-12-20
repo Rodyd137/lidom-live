@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2325",
-    "scraped_at": "2026-12-20T01:12:19.444Z",
+    "scraped_at": "2026-12-20T01:13:25.190Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,22 +11,22 @@
     "date": "2026-12-19 19:00:00",
     "roundText": "Baja 6ta",
     "currentInningNum": 6,
-    "lastPlayByPlay": "",
+    "lastPlayByPlay": "Marcell Ozuna  Base por Bolas ",
     "counts": {
-      "balls": 3,
+      "balls": 1,
       "strikes": 0,
       "outs": 0
     },
     "base_state": {
       "battingTeam": "homeTeam",
-      "base": 1
+      "base": 2
     },
     "base_runners": {
-      "on1B": false,
+      "on1B": true,
       "on2B": false,
       "on3B": false,
-      "runners": 0,
-      "mask": 1
+      "runners": 1,
+      "mask": 2
     },
     "betting": {
       "moneyline": {
@@ -857,10 +857,17 @@
         "plays": [
           {
             "reference_id": "21172-2-49",
-            "text": "Marcell Ozuna  al bate",
+            "text": "Marcell Ozuna  Base por Bolas ",
             "scored": false,
             "is_primary": true,
-            "ts": 1797729083
+            "ts": 1797729173
+          },
+          {
+            "reference_id": "21172-2-50",
+            "text": "Luis Garcias Jr al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797729183
           }
         ]
       }
@@ -947,7 +954,7 @@
         "num": 6,
         "half": "bottom",
         "label": "Baja 6ta",
-        "total_plays": 1,
+        "total_plays": 2,
         "scoring_plays": 0
       }
     ],
@@ -1047,14 +1054,14 @@
         "id": 2326,
         "date": "2026-12-19 19:00:00",
         "status": 2,
-        "roundText": "Baja 5ta",
+        "roundText": "Alta 6ta",
         "awayTeam": {
           "id": 6,
           "name": "Toros",
           "abbr": "TE",
           "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/0d180431331e93a791f23a77d4b94122.png",
           "runs": 9,
-          "hits": 9,
+          "hits": 10,
           "errors": 2,
           "permalink": "/equipo/toros-del-este"
         },
