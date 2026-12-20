@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2326",
-    "scraped_at": "2026-12-20T00:26:03.868Z",
+    "scraped_at": "2026-12-20T00:27:09.855Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,22 +11,22 @@
     "date": "2026-12-19 19:00:00",
     "roundText": "Alta 4ta",
     "currentInningNum": 4,
-    "lastPlayByPlay": "Thayron Liranzo Segunda Base Wild Pitch",
+    "lastPlayByPlay": "Jordan Beck Out: Elevado al Jardinero Central - Robo de Base - Tercera Base",
     "counts": {
       "balls": 0,
-      "strikes": 0,
-      "outs": 0
+      "strikes": 2,
+      "outs": 1
     },
     "base_state": {
       "battingTeam": "awayTeam",
-      "base": 2
+      "base": 4
     },
     "base_runners": {
-      "on1B": true,
+      "on1B": false,
       "on2B": false,
-      "on3B": false,
+      "on3B": true,
       "runners": 1,
-      "mask": 2
+      "mask": 4
     },
     "betting": {
       "moneyline": {
@@ -744,18 +744,25 @@
             "ts": 1797726287
           },
           {
-            "reference_id": "21179-1-38",
-            "text": "Jordan Beck al bate",
-            "scored": false,
-            "is_primary": true,
-            "ts": 1797726290
-          },
-          {
             "reference_id": "21179-1-37-309635",
             "text": "Thayron Liranzo Segunda Base Wild Pitch",
             "scored": false,
             "is_primary": false,
             "ts": 1797726307
+          },
+          {
+            "reference_id": "21179-1-38",
+            "text": "Jordan Beck Out: Elevado al Jardinero Central - Robo de Base - Tercera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797726396
+          },
+          {
+            "reference_id": "21179-1-39",
+            "text": "Manuel Peña al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797726401
           }
         ]
       }
@@ -807,7 +814,7 @@
         "num": 4,
         "half": "top",
         "label": "Alta 4ta",
-        "total_plays": 3,
+        "total_plays": 4,
         "scoring_plays": 0
       }
     ],
