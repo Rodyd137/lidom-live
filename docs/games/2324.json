@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2324",
-    "scraped_at": "2026-12-20T00:39:17.479Z",
+    "scraped_at": "2026-12-20T00:40:23.947Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -9,24 +9,24 @@
     "season_id": 23,
     "status": 2,
     "date": "2026-12-19 19:00:00",
-    "roundText": "Alta 5ta",
+    "roundText": "Baja 5ta",
     "currentInningNum": 5,
-    "lastPlayByPlay": "E. Florial  Out: Rodado al Segunda Base - Primera Base",
+    "lastPlayByPlay": "Erik Gonzales Sencillo Jardinero Central",
     "counts": {
       "balls": 0,
       "strikes": 0,
-      "outs": 3
+      "outs": 0
     },
     "base_state": {
-      "battingTeam": "awayTeam",
-      "base": 1
+      "battingTeam": "homeTeam",
+      "base": 2
     },
     "base_runners": {
-      "on1B": false,
+      "on1B": true,
       "on2B": false,
       "on3B": false,
-      "runners": 0,
-      "mask": 1
+      "runners": 1,
+      "mask": 2
     },
     "betting": {
       "moneyline": {
@@ -175,7 +175,7 @@
         "permalink": "/equipo/leones-del-escogido",
         "totals": {
           "R": 2,
-          "H": 4,
+          "H": 5,
           "E": 0,
           "H2": 2
         },
@@ -346,7 +346,7 @@
         },
         "home": {
           "R": 2,
-          "H": 4,
+          "H": 5,
           "E": 0
         }
       },
@@ -765,6 +765,27 @@
             "ts": 1797726963
           }
         ]
+      },
+      {
+        "num": 5,
+        "half": "bottom",
+        "label": "Baja 5ta",
+        "plays": [
+          {
+            "reference_id": "21162-2-39",
+            "text": "Erik Gonzales Sencillo Jardinero Central",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797727217
+          },
+          {
+            "reference_id": "21162-2-40",
+            "text": "Marco Hernandez al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797727219
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -830,6 +851,13 @@
         "label": "Alta 5ta",
         "total_plays": 3,
         "scoring_plays": 0
+      },
+      {
+        "num": 5,
+        "half": "bottom",
+        "label": "Baja 5ta",
+        "total_plays": 2,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
@@ -863,7 +891,7 @@
       },
       {
         "num": 5,
-        "part": 1,
+        "part": 2,
         "is_last": 1,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
