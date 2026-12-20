@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2326",
-    "scraped_at": "2026-12-20T02:56:33.329Z",
+    "scraped_at": "2026-12-20T02:57:38.110Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,22 +11,22 @@
     "date": "2026-12-19 19:00:00",
     "roundText": "Baja 9na",
     "currentInningNum": 9,
-    "lastPlayByPlay": "Leonardo Bernal  Base por Bolas ",
+    "lastPlayByPlay": "Euribiel Ángeles  Out! Rodado de Selección.  Segunda Base - Campo Corto - Carrera Empujada",
     "counts": {
-      "balls": 1,
-      "strikes": 1,
-      "outs": 0
+      "balls": 0,
+      "strikes": 0,
+      "outs": 1
     },
     "base_state": {
       "battingTeam": "homeTeam",
-      "base": 8
+      "base": 6
     },
     "base_runners": {
       "on1B": true,
-      "on2B": true,
+      "on2B": false,
       "on3B": true,
-      "runners": 3,
-      "mask": 8
+      "runners": 2,
+      "mask": 6
     },
     "betting": {
       "moneyline": {
@@ -174,7 +174,7 @@
         "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/bc83c5669a23ea41ef5f755bfbd50ebd.png",
         "permalink": "/equipo/estrellas-orientales",
         "totals": {
-          "R": 4,
+          "R": 5,
           "H": 14,
           "E": 1,
           "H2": 0
@@ -334,7 +334,7 @@
         {
           "num": 9,
           "away": 2,
-          "home": 0
+          "home": 1
         }
       ],
       "extras": false,
@@ -345,7 +345,7 @@
           "E": 2
         },
         "home": {
-          "R": 4,
+          "R": 5,
           "H": 14,
           "E": 1
         }
@@ -424,7 +424,7 @@
           },
           {
             "num": 9,
-            "R": 4
+            "R": 5
           }
         ]
       }
@@ -1249,10 +1249,17 @@
           },
           {
             "reference_id": "21184-2-96",
-            "text": "Euribiel Ángeles  al bate",
+            "text": "Euribiel Ángeles  Out! Rodado de Selección.  Segunda Base - Campo Corto - Carrera Empujada",
+            "scored": true,
+            "is_primary": true,
+            "ts": 1797735409
+          },
+          {
+            "reference_id": "21184-2-97",
+            "text": "Juan Santana al bate",
             "scored": false,
             "is_primary": true,
-            "ts": 1797735288
+            "ts": 1797735412
           }
         ]
       }
@@ -1381,8 +1388,8 @@
         "num": 9,
         "half": "bottom",
         "label": "Baja 9na",
-        "total_plays": 5,
-        "scoring_plays": 0
+        "total_plays": 6,
+        "scoring_plays": 1
       }
     ],
     "innings_raw": [
@@ -1447,7 +1454,7 @@
         "part": 2,
         "is_last": 1,
         "awayTeamRuns": 2,
-        "homeTeamRuns": 0
+        "homeTeamRuns": 1
       }
     ],
     "siblingGames": [
