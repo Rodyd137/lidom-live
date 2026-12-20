@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-20T01:16:39.253Z",
+    "scraped_at": "2026-12-20T01:17:46.086Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -533,7 +533,10 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": "",
+        "gameAlert": {
+          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/5a81ade1bc235d3d3edaf9081cba9bdd.png",
+          "text": "Cambio de Lanzador"
+        },
         "awayTeam": {
           "id": 1,
           "name": "Tigres",
@@ -578,7 +581,7 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 6,
+        "base": 7,
         "status": 2,
         "date": "2026-12-19 19:00:00",
         "part": 2,
@@ -627,7 +630,7 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 1,
         "outs": 1,
         "strikes": 0
       },
@@ -643,7 +646,7 @@
         "status": 2,
         "date": "2026-12-19 19:00:00",
         "part": 1,
-        "lastPlayByPlay": "Manuel Peña Sencillo Jardinero Central",
+        "lastPlayByPlay": "Francisco Urbaez Ponche (K) ",
         "atBat": "Wilmer Difo",
         "comment": "",
         "winningPitcher": null,
@@ -19067,7 +19070,10 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": "",
+        "gameAlert": {
+          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/5a81ade1bc235d3d3edaf9081cba9bdd.png",
+          "text": "Cambio de Lanzador"
+        },
         "awayTeam": {
           "id": 1,
           "name": "Tigres",
@@ -19112,7 +19118,7 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 6,
+        "base": 7,
         "status": 2,
         "date": "2026-12-19 19:00:00",
         "part": 2,
@@ -19161,7 +19167,7 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 1,
         "outs": 1,
         "strikes": 0
       },
@@ -19177,7 +19183,7 @@
         "status": 2,
         "date": "2026-12-19 19:00:00",
         "part": 1,
-        "lastPlayByPlay": "Manuel Peña Sencillo Jardinero Central",
+        "lastPlayByPlay": "Francisco Urbaez Ponche (K) ",
         "atBat": "Wilmer Difo",
         "comment": "",
         "winningPitcher": null,
@@ -21092,20 +21098,20 @@
       "currentInningNum": 6,
       "lastPlayByPlay": "Pablo Reyes  Out: Rodado al Campo Corto - Segunda Base",
       "counts": {
-        "balls": 0,
+        "balls": 1,
         "strikes": 0,
         "outs": 1
       },
       "base_state": {
         "battingTeam": "homeTeam",
-        "base": 6
+        "base": 7
       },
       "base_runners": {
-        "on1B": true,
-        "on2B": false,
+        "on1B": false,
+        "on2B": true,
         "on3B": true,
         "runners": 2,
-        "mask": 6
+        "mask": 7
       },
       "betting": {
         "moneyline": {
@@ -23150,6 +23156,13 @@
               "scored": false,
               "is_primary": true,
               "ts": 1797729401
+            },
+            {
+              "reference_id": "21181-1-59",
+              "text": "Wilmer Difo al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797729404
             }
           ]
         }
@@ -23229,7 +23242,7 @@
           "num": 6,
           "half": "top",
           "label": "Alta 6ta",
-          "total_plays": 2,
+          "total_plays": 3,
           "scoring_plays": 0
         }
       ],
