@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2330",
-    "scraped_at": "2026-12-21T23:45:38.939Z",
+    "scraped_at": "2026-12-21T23:46:45.608Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -9,16 +9,16 @@
     "season_id": 23,
     "status": 2,
     "date": "2026-12-21 19:15:00",
-    "roundText": "Alta 2da",
+    "roundText": "Baja 2da",
     "currentInningNum": 2,
-    "lastPlayByPlay": "Juan Santana Out: Elevado al Jardinero Central",
+    "lastPlayByPlay": "",
     "counts": {
-      "balls": 3,
+      "balls": 2,
       "strikes": 2,
-      "outs": 3
+      "outs": 0
     },
     "base_state": {
-      "battingTeam": "awayTeam",
+      "battingTeam": "homeTeam",
       "base": 1
     },
     "base_runners": {
@@ -513,6 +513,20 @@
             "ts": 1797896566
           }
         ]
+      },
+      {
+        "num": 2,
+        "half": "bottom",
+        "label": "Baja 2da",
+        "plays": [
+          {
+            "reference_id": "21213-2-10",
+            "text": "Ronny Mauricio al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797896778
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -536,6 +550,13 @@
         "label": "Alta 2da",
         "total_plays": 3,
         "scoring_plays": 0
+      },
+      {
+        "num": 2,
+        "half": "bottom",
+        "label": "Baja 2da",
+        "total_plays": 1,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
@@ -548,7 +569,7 @@
       },
       {
         "num": 2,
-        "part": 1,
+        "part": 2,
         "is_last": 1,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
@@ -614,8 +635,8 @@
           "name": "Leones",
           "abbr": "LE",
           "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/3657a463e594aec7d83697355ad2e541.png",
-          "runs": 1,
-          "hits": 2,
+          "runs": 3,
+          "hits": 4,
           "errors": 0,
           "permalink": "/equipo/leones-del-escogido"
         },
