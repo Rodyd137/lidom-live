@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-21T23:48:54.642Z",
+    "scraped_at": "2026-12-21T23:50:01.019Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -517,7 +517,7 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 2,
         "status": 2,
         "date": "2026-12-21 19:15:00",
         "part": 2,
@@ -566,9 +566,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 1,
+        "balls": 0,
         "outs": 2,
-        "strikes": 1
+        "strikes": 0
       },
       {
         "id": 2331,
@@ -583,7 +583,7 @@
         "date": "2026-12-21 19:15:00",
         "part": 1,
         "lastPlayByPlay": "Victor Robles Sencillo y 1 Carrera Impulsada ",
-        "atBat": null,
+        "atBat": "Erik Gonzales",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -19424,12 +19424,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 2,
         "status": 2,
         "date": "2026-12-21 19:15:00",
         "part": 2,
-        "lastPlayByPlay": "Jose Barrero Ponche (K) ",
-        "atBat": "Elier Hernandez",
+        "lastPlayByPlay": "Elier Hernandez Base por Bolas ",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -19473,9 +19473,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 1,
+        "balls": 0,
         "outs": 2,
-        "strikes": 1
+        "strikes": 0
       },
       {
         "id": 2331,
@@ -19490,7 +19490,7 @@
         "date": "2026-12-21 19:15:00",
         "part": 1,
         "lastPlayByPlay": "Victor Robles Sencillo y 1 Carrera Impulsada ",
-        "atBat": null,
+        "atBat": "Erik Gonzales",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -19899,22 +19899,22 @@
       "date": "2026-12-21 19:15:00",
       "roundText": "Baja 2da",
       "currentInningNum": 2,
-      "lastPlayByPlay": "Jose Barrero Ponche (K) ",
+      "lastPlayByPlay": "Elier Hernandez Base por Bolas ",
       "counts": {
-        "balls": 1,
-        "strikes": 1,
+        "balls": 0,
+        "strikes": 0,
         "outs": 2
       },
       "base_state": {
         "battingTeam": "homeTeam",
-        "base": 1
+        "base": 2
       },
       "base_runners": {
-        "on1B": false,
+        "on1B": true,
         "on2B": false,
         "on3B": false,
-        "runners": 0,
-        "mask": 1
+        "runners": 1,
+        "mask": 2
       },
       "betting": {
         "moneyline": {
@@ -20423,10 +20423,17 @@
             },
             {
               "reference_id": "21213-2-12",
-              "text": "Elier Hernandez al bate",
+              "text": "Elier Hernandez Base por Bolas ",
               "scored": false,
               "is_primary": true,
-              "ts": 1797896903
+              "ts": 1797896997
+            },
+            {
+              "reference_id": "21213-2-13",
+              "text": "Miguel Andujar al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797897001
             }
           ]
         }
@@ -20457,7 +20464,7 @@
           "num": 2,
           "half": "bottom",
           "label": "Baja 2da",
-          "total_plays": 3,
+          "total_plays": 4,
           "scoring_plays": 0
         }
       ],
@@ -20790,10 +20797,10 @@
               "position": ""
             },
             {
-              "id": 6383,
+              "id": 6079,
               "team_id": 4,
-              "name": "Victor Robles",
-              "abbreviation": "Victor Robles",
+              "name": "Erik Gonzales",
+              "abbreviation": "Erik Gonzales",
               "number": null,
               "dob": null,
               "height": "",
@@ -21120,6 +21127,13 @@
               "scored": true,
               "is_primary": true,
               "ts": 1797896824
+            },
+            {
+              "reference_id": "21222-1-14",
+              "text": "Erik Gonzales al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797896994
             }
           ]
         }
@@ -21143,7 +21157,7 @@
           "num": 2,
           "half": "top",
           "label": "Alta 2da",
-          "total_plays": 6,
+          "total_plays": 7,
           "scoring_plays": 3
         }
       ],
