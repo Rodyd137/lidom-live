@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2332",
-    "scraped_at": "2026-12-21T23:55:39.296Z",
+    "scraped_at": "2026-12-21T23:56:46.288Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,11 +11,11 @@
     "date": "2026-12-21 19:15:00",
     "roundText": "Alta 2da",
     "currentInningNum": 2,
-    "lastPlayByPlay": "",
+    "lastPlayByPlay": "Carlos Peguero Out: Elevado al Tercera Base",
     "counts": {
       "balls": 0,
       "strikes": 0,
-      "outs": 0
+      "outs": 2
     },
     "base_state": {
       "battingTeam": "awayTeam",
@@ -499,6 +499,34 @@
             "ts": 1797896264
           }
         ]
+      },
+      {
+        "num": 2,
+        "half": "top",
+        "label": "Alta 2da",
+        "plays": [
+          {
+            "reference_id": "21231-1-8",
+            "text": "Gary Sanchez Ponche (K) ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797897365
+          },
+          {
+            "reference_id": "21231-1-9",
+            "text": "Carlos Peguero Out: Elevado al Tercera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797897373
+          },
+          {
+            "reference_id": "21231-1-10",
+            "text": "Deyvinson de los Santos al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797897376
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -513,6 +541,13 @@
         "num": 1,
         "half": "bottom",
         "label": "Baja 1ra",
+        "total_plays": 3,
+        "scoring_plays": 0
+      },
+      {
+        "num": 2,
+        "half": "top",
+        "label": "Alta 2da",
         "total_plays": 3,
         "scoring_plays": 0
       }
