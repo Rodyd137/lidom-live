@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-21T00:43:57.197Z",
+    "scraped_at": "2026-12-21T00:45:01.659Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -517,12 +517,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 2,
         "status": 2,
         "date": "2026-12-20 17:00:00",
         "part": 1,
-        "lastPlayByPlay": "Miguel Andujar Out: Elevado al Jardinero Central",
-        "atBat": "Jose Barrero",
+        "lastPlayByPlay": "Jose Barrero Golpeado por Pelota ",
+        "atBat": "Emilio Bonifacio",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -533,7 +533,10 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": "",
+        "gameAlert": {
+          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/1775bee60b9573a431bce977c77c8146.png",
+          "text": "Pelea "
+        },
         "awayTeam": {
           "id": 1,
           "name": "Tigres",
@@ -566,7 +569,7 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 1,
+        "balls": 0,
         "outs": 2,
         "strikes": 0
       },
@@ -19236,12 +19239,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 2,
         "status": 2,
         "date": "2026-12-20 17:00:00",
         "part": 1,
-        "lastPlayByPlay": "Miguel Andujar Out: Elevado al Jardinero Central",
-        "atBat": "Jose Barrero",
+        "lastPlayByPlay": "Jose Barrero Golpeado por Pelota ",
+        "atBat": "Emilio Bonifacio",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -19252,7 +19255,10 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": "",
+        "gameAlert": {
+          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/1775bee60b9573a431bce977c77c8146.png",
+          "text": "Pelea "
+        },
         "awayTeam": {
           "id": 1,
           "name": "Tigres",
@@ -19285,7 +19291,7 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 1,
+        "balls": 0,
         "outs": 2,
         "strikes": 0
       },
@@ -22625,22 +22631,22 @@
       "date": "2026-12-20 17:00:00",
       "roundText": "Alta 9na",
       "currentInningNum": 9,
-      "lastPlayByPlay": "Miguel Andujar Out: Elevado al Jardinero Central",
+      "lastPlayByPlay": "Jose Barrero Golpeado por Pelota ",
       "counts": {
-        "balls": 1,
+        "balls": 0,
         "strikes": 0,
         "outs": 2
       },
       "base_state": {
         "battingTeam": "awayTeam",
-        "base": 1
+        "base": 2
       },
       "base_runners": {
-        "on1B": false,
+        "on1B": true,
         "on2B": false,
         "on3B": false,
-        "runners": 0,
-        "mask": 1
+        "runners": 1,
+        "mask": 2
       },
       "betting": {
         "moneyline": {
@@ -23814,10 +23820,17 @@
             },
             {
               "reference_id": "21211-1-93",
-              "text": "Jose Barrero al bate",
+              "text": "Jose Barrero Golpeado por Pelota ",
               "scored": false,
               "is_primary": true,
-              "ts": 1797813782
+              "ts": 1797813839
+            },
+            {
+              "reference_id": "21211-1-94",
+              "text": "Emilio Bonifacio al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797813845
             }
           ]
         }
@@ -23939,7 +23952,7 @@
           "num": 9,
           "half": "top",
           "label": "Alta 9na",
-          "total_plays": 3,
+          "total_plays": 4,
           "scoring_plays": 0
         }
       ],
