@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2329",
-    "scraped_at": "2026-12-21T00:22:24.076Z",
+    "scraped_at": "2026-12-21T00:23:29.142Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,7 +11,7 @@
     "date": "2026-12-20 17:00:00",
     "roundText": "Alta 8va",
     "currentInningNum": 8,
-    "lastPlayByPlay": "Y. Encarnación Ponche (K) ",
+    "lastPlayByPlay": "L. Gurriel Sencillo y 2 Carreras Impulsadas ",
     "counts": {
       "balls": 0,
       "strikes": 0,
@@ -19,14 +19,14 @@
     },
     "base_state": {
       "battingTeam": "awayTeam",
-      "base": 8
+      "base": 6
     },
     "base_runners": {
       "on1B": true,
-      "on2B": true,
+      "on2B": false,
       "on3B": true,
-      "runners": 3,
-      "mask": 8
+      "runners": 2,
+      "mask": 6
     },
     "betting": {
       "moneyline": {
@@ -53,8 +53,8 @@
         "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/9888ecc384811ab5781b0310ae9401a9.png",
         "permalink": "/equipo/tigres-del-licey",
         "totals": {
-          "R": 12,
-          "H": 14,
+          "R": 14,
+          "H": 15,
           "E": 0,
           "H2": 8
         },
@@ -328,7 +328,7 @@
         },
         {
           "num": 8,
-          "away": 4,
+          "away": 6,
           "home": 0
         },
         {
@@ -340,8 +340,8 @@
       "extras": false,
       "totals": {
         "away": {
-          "R": 12,
-          "H": 14,
+          "R": 14,
+          "H": 15,
           "E": 0
         },
         "home": {
@@ -382,11 +382,11 @@
           },
           {
             "num": 8,
-            "R": 12
+            "R": 14
           },
           {
             "num": 9,
-            "R": 12
+            "R": 14
           }
         ],
         "home": [
@@ -1123,10 +1123,17 @@
           },
           {
             "reference_id": "21210-1-84",
-            "text": "L. Gurriel al bate",
+            "text": "L. Gurriel Sencillo y 2 Carreras Impulsadas ",
+            "scored": true,
+            "is_primary": true,
+            "ts": 1797812588
+          },
+          {
+            "reference_id": "21210-1-85",
+            "text": "T. Casas al bate",
             "scored": false,
             "is_primary": true,
-            "ts": 1797812443
+            "ts": 1797812591
           }
         ]
       }
@@ -1234,8 +1241,8 @@
         "num": 8,
         "half": "top",
         "label": "Alta 8va",
-        "total_plays": 10,
-        "scoring_plays": 3
+        "total_plays": 11,
+        "scoring_plays": 4
       }
     ],
     "innings_raw": [
@@ -1292,7 +1299,7 @@
         "num": 8,
         "part": 1,
         "is_last": 1,
-        "awayTeamRuns": 4,
+        "awayTeamRuns": 6,
         "homeTeamRuns": 0
       },
       {
