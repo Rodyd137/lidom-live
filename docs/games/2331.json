@@ -1,32 +1,32 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2331",
-    "scraped_at": "2026-12-21T17:15:47.416Z",
+    "scraped_at": "2026-12-21T23:41:11.546Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
     "id": 2331,
     "season_id": 23,
-    "status": 1,
+    "status": 2,
     "date": "2026-12-21 19:15:00",
-    "roundText": "Alta 1ra",
-    "currentInningNum": 1,
-    "lastPlayByPlay": "",
+    "roundText": "Alta 2da",
+    "currentInningNum": 2,
+    "lastPlayByPlay": "Socrates Brito Sencillo ",
     "counts": {
       "balls": 0,
       "strikes": 0,
-      "outs": 0
+      "outs": 2
     },
     "base_state": {
       "battingTeam": "awayTeam",
-      "base": 1
+      "base": 3
     },
     "base_runners": {
       "on1B": false,
-      "on2B": false,
+      "on2B": true,
       "on3B": false,
-      "runners": 0,
-      "mask": 1
+      "runners": 1,
+      "mask": 3
     },
     "betting": {
       "moneyline": {
@@ -54,17 +54,84 @@
         "permalink": "/equipo/leones-del-escogido",
         "totals": {
           "R": 0,
-          "H": 0,
+          "H": 2,
           "E": 0,
           "H2": 0
         },
         "probables": {
-          "pitcher": null,
-          "era": null,
-          "record": null,
+          "pitcher": "Radhames Liz",
+          "era": "",
+          "record": "",
           "debut": false
         },
-        "players": []
+        "players": [
+          {
+            "id": 6078,
+            "team_id": 4,
+            "name": "Vidal Brujan",
+            "abbreviation": "Vidal Brujan",
+            "number": null,
+            "dob": null,
+            "height": "",
+            "image": null,
+            "position": ""
+          },
+          {
+            "id": 6370,
+            "team_id": 4,
+            "name": "Marco Hernandez",
+            "abbreviation": "M. Hernandez",
+            "number": null,
+            "dob": null,
+            "height": "",
+            "image": null,
+            "position": ""
+          },
+          {
+            "id": 6286,
+            "team_id": 4,
+            "name": "Gregory Polanco",
+            "abbreviation": "Gregory Polanco",
+            "number": null,
+            "dob": null,
+            "height": "",
+            "image": null,
+            "position": ""
+          },
+          {
+            "id": 6383,
+            "team_id": 4,
+            "name": "Victor Robles",
+            "abbreviation": "Victor Robles",
+            "number": null,
+            "dob": null,
+            "height": "",
+            "image": null,
+            "position": ""
+          },
+          {
+            "id": 6037,
+            "team_id": 4,
+            "name": "Socrates Brito",
+            "abbreviation": "Brito",
+            "number": null,
+            "dob": null,
+            "height": "",
+            "image": null,
+            "position": ""
+          },
+          {
+            "id": 6154,
+            "team_id": 4,
+            "name": "M. De la Cruz",
+            "abbreviation": "M. De la Cruz",
+            "number": null,
+            "dob": null,
+            "height": "",
+            "image": null,
+            "position": ""
+          }
+        ]
       },
       "home": {
         "id": 3,
@@ -80,12 +147,57 @@
           "H2": 0
         },
         "probables": {
-          "pitcher": null,
-          "era": null,
-          "record": null,
+          "pitcher": "Esmil Rogers",
+          "era": "",
+          "record": "",
           "debut": false
         },
-        "players": []
+        "players": [
+          {
+            "id": 6432,
+            "team_id": 3,
+            "name": "Geraldo Perdomo",
+            "abbreviation": "G. Perdomo",
+            "number": null,
+            "dob": null,
+            "height": "",
+            "image": null,
+            "position": ""
+          },
+          {
+            "id": 6334,
+            "team_id": 3,
+            "name": "Santiago Espinal",
+            "abbreviation": "S. Espinal",
+            "number": null,
+            "dob": null,
+            "height": "",
+            "image": null,
+            "position": ""
+          },
+          {
+            "id": 6312,
+            "team_id": 3,
+            "name": "Leody Taveras",
+            "abbreviation": "L. Taveras",
+            "number": null,
+            "dob": null,
+            "height": "",
+            "image": null,
+            "position": ""
+          },
+          {
+            "id": 6412,
+            "team_id": 3,
+            "name": "Ezequiel Duran",
+            "abbreviation": "E. Duran",
+            "number": null,
+            "dob": null,
+            "height": "",
+            "image": null,
+            "position": ""
+          }
+        ]
       }
     },
     "comment": "",
@@ -141,7 +253,7 @@
       "totals": {
         "away": {
           "R": 0,
-          "H": 0,
+          "H": 2,
           "E": 0
         },
         "home": {
@@ -229,20 +341,134 @@
         ]
       }
     },
-    "plays_by_inning": [],
-    "plays_summary_by_inning": [],
+    "plays_by_inning": [
+      {
+        "num": 1,
+        "half": "top",
+        "label": "Alta 1ra",
+        "plays": [
+          {
+            "reference_id": "21221-1-1",
+            "text": "Vidal Brujan  Out: Rodado al Campo Corto - Primera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797895376
+          },
+          {
+            "reference_id": "21221-1-2",
+            "text": "Marco Hernandez  Out: Rodado al Segunda Base - Primera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797895498
+          },
+          {
+            "reference_id": "21221-1-3",
+            "text": "Gregory Polanco Out: Elevado al Jardinero Derecho ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797895576
+          }
+        ]
+      },
+      {
+        "num": 1,
+        "half": "bottom",
+        "label": "Baja 1ra",
+        "plays": [
+          {
+            "reference_id": "21221-2-4",
+            "text": "Geraldo Perdomo  Out: Rodado al Primera Base - Lanzador",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797895850
+          },
+          {
+            "reference_id": "21221-2-5",
+            "text": "Santiago Espinal Ponche (K) ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797895961
+          },
+          {
+            "reference_id": "21221-2-6",
+            "text": "Leody Taveras Base por Bolas ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797896079
+          },
+          {
+            "reference_id": "21221-2-7",
+            "text": "Ezequiel Duran Out: Elevado al Jardinero Central",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797896114
+          }
+        ]
+      },
+      {
+        "num": 2,
+        "half": "top",
+        "label": "Alta 2da",
+        "plays": [
+          {
+            "reference_id": "21222-1-8",
+            "text": "Victor Robles Ponche (K) ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797896344
+          },
+          {
+            "reference_id": "21222-1-9",
+            "text": "Socrates Brito Sencillo ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797896373
+          },
+          {
+            "reference_id": "21222-1-10",
+            "text": "M. De la Cruz al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797896403
+          }
+        ]
+      }
+    ],
+    "plays_summary_by_inning": [
+      {
+        "num": 1,
+        "half": "top",
+        "label": "Alta 1ra",
+        "total_plays": 3,
+        "scoring_plays": 0
+      },
+      {
+        "num": 1,
+        "half": "bottom",
+        "label": "Baja 1ra",
+        "total_plays": 4,
+        "scoring_plays": 0
+      },
+      {
+        "num": 2,
+        "half": "top",
+        "label": "Alta 2da",
+        "total_plays": 3,
+        "scoring_plays": 0
+      }
+    ],
     "innings_raw": [
       {
         "num": 1,
-        "part": 1,
-        "is_last": 1,
+        "part": 2,
+        "is_last": 0,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
       },
       {
         "num": 2,
         "part": 1,
-        "is_last": 0,
+        "is_last": 1,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
       },
@@ -300,8 +526,8 @@
       {
         "id": 2330,
         "date": "2026-12-21 19:15:00",
-        "status": 1,
-        "roundText": "Alta 1ra",
+        "status": 2,
+        "roundText": "Alta 2da",
         "awayTeam": {
           "id": 7,
           "name": "Estrellas",
@@ -326,15 +552,15 @@
       {
         "id": 2332,
         "date": "2026-12-21 19:15:00",
-        "status": 1,
-        "roundText": "Alta 1ra",
+        "status": 2,
+        "roundText": "Baja 1ra",
         "awayTeam": {
           "id": 5,
           "name": "Gigantes",
           "abbr": "GC",
           "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/d8b8a0a312b685f33e63d453b0d2db83.png",
           "runs": 0,
-          "hits": 0,
+          "hits": 1,
           "errors": 0,
           "permalink": "/equipo/gigantes-del-cibao"
         },
@@ -344,7 +570,7 @@
           "abbr": "TE",
           "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/0d180431331e93a791f23a77d4b94122.png",
           "runs": 0,
-          "hits": 0,
+          "hits": 1,
           "errors": 0,
           "permalink": "/equipo/toros-del-este"
         }
