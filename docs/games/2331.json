@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2331",
-    "scraped_at": "2026-12-21T23:44:32.614Z",
+    "scraped_at": "2026-12-21T23:45:38.958Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,10 +11,10 @@
     "date": "2026-12-21 19:15:00",
     "roundText": "Alta 2da",
     "currentInningNum": 2,
-    "lastPlayByPlay": "M. De la Cruz Sencillo ",
+    "lastPlayByPlay": "F. Cordero  Out: Rodado al Campo Corto - Primera Base - Carrera Empujada",
     "counts": {
       "balls": 0,
-      "strikes": 0,
+      "strikes": 2,
       "outs": 2
     },
     "base_state": {
@@ -136,6 +136,17 @@
             "team_id": 4,
             "name": "F. Cordero",
             "abbreviation": "F. Cordero",
+            "number": null,
+            "dob": null,
+            "height": "",
+            "image": null,
+            "position": ""
+          },
+          {
+            "id": 6117,
+            "team_id": 4,
+            "name": "Jonathan Guzman",
+            "abbreviation": "Jonathan Guzman",
             "number": null,
             "dob": null,
             "height": "",
@@ -444,10 +455,17 @@
           },
           {
             "reference_id": "21222-1-11",
-            "text": "F. Cordero al bate",
+            "text": "F. Cordero  Out: Rodado al Campo Corto - Primera Base - Carrera Empujada",
+            "scored": true,
+            "is_primary": true,
+            "ts": 1797896677
+          },
+          {
+            "reference_id": "21222-1-12",
+            "text": "Jonathan Guzman al bate",
             "scored": false,
             "is_primary": true,
-            "ts": 1797896643
+            "ts": 1797896694
           }
         ]
       }
@@ -471,8 +489,8 @@
         "num": 2,
         "half": "top",
         "label": "Alta 2da",
-        "total_plays": 4,
-        "scoring_plays": 0
+        "total_plays": 5,
+        "scoring_plays": 1
       }
     ],
     "innings_raw": [
