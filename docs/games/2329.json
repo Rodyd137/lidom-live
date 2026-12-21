@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2329",
-    "scraped_at": "2026-12-21T00:09:30.033Z",
+    "scraped_at": "2026-12-21T00:10:34.754Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,22 +11,22 @@
     "date": "2026-12-20 17:00:00",
     "roundText": "Alta 8va",
     "currentInningNum": 8,
-    "lastPlayByPlay": "T. Casas Sencillo Jardinero Izquierdo",
+    "lastPlayByPlay": "Francisco Mejia Out: Elevado al Jardinero Central",
     "counts": {
-      "balls": 1,
-      "strikes": 1,
-      "outs": 0
+      "balls": 0,
+      "strikes": 0,
+      "outs": 1
     },
     "base_state": {
       "battingTeam": "awayTeam",
-      "base": 5
+      "base": 7
     },
     "base_runners": {
-      "on1B": true,
+      "on1B": false,
       "on2B": true,
-      "on3B": false,
+      "on3B": true,
       "runners": 2,
-      "mask": 5
+      "mask": 7
     },
     "betting": {
       "moneyline": {
@@ -53,8 +53,8 @@
         "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/9888ecc384811ab5781b0310ae9401a9.png",
         "permalink": "/equipo/tigres-del-licey",
         "totals": {
-          "R": 8,
-          "H": 12,
+          "R": 9,
+          "H": 13,
           "E": 0,
           "H2": 8
         },
@@ -328,7 +328,7 @@
         },
         {
           "num": 8,
-          "away": 0,
+          "away": 1,
           "home": 0
         },
         {
@@ -340,8 +340,8 @@
       "extras": false,
       "totals": {
         "away": {
-          "R": 8,
-          "H": 12,
+          "R": 9,
+          "H": 13,
           "E": 0
         },
         "home": {
@@ -382,11 +382,11 @@
           },
           {
             "num": 8,
-            "R": 8
+            "R": 9
           },
           {
             "num": 9,
-            "R": 8
+            "R": 9
           }
         ],
         "home": [
@@ -1074,10 +1074,24 @@
           },
           {
             "reference_id": "21210-1-77",
-            "text": "Ronny Mauricio al bate",
+            "text": "Ronny Mauricio Doble! 1 Carrera Impulsada ",
+            "scored": true,
+            "is_primary": true,
+            "ts": 1797811779
+          },
+          {
+            "reference_id": "21210-1-78",
+            "text": "Francisco Mejia Out: Elevado al Jardinero Central",
             "scored": false,
             "is_primary": true,
-            "ts": 1797811701
+            "ts": 1797811826
+          },
+          {
+            "reference_id": "21210-1-79",
+            "text": "Miguel Andujar al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797811829
           }
         ]
       }
@@ -1185,8 +1199,8 @@
         "num": 8,
         "half": "top",
         "label": "Alta 8va",
-        "total_plays": 3,
-        "scoring_plays": 0
+        "total_plays": 5,
+        "scoring_plays": 1
       }
     ],
     "innings_raw": [
@@ -1243,7 +1257,7 @@
         "num": 8,
         "part": 1,
         "is_last": 1,
-        "awayTeamRuns": 0,
+        "awayTeamRuns": 1,
         "homeTeamRuns": 0
       },
       {
