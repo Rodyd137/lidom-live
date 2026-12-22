@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2332",
-    "scraped_at": "2026-12-22T01:14:41.928Z",
+    "scraped_at": "2026-12-22T01:15:48.272Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,22 +11,22 @@
     "date": "2026-12-21 19:15:00",
     "roundText": "Baja 5ta",
     "currentInningNum": 5,
-    "lastPlayByPlay": "Jordan Beck Sencillo y 1 Carrera Impulsada ",
+    "lastPlayByPlay": "Braxton Fulford Base por Bolas ",
     "counts": {
-      "balls": 1,
-      "strikes": 2,
-      "outs": 1
+      "balls": 0,
+      "strikes": 0,
+      "outs": 2
     },
     "base_state": {
       "battingTeam": "homeTeam",
-      "base": 7
+      "base": 6
     },
     "base_runners": {
-      "on1B": false,
-      "on2B": true,
+      "on1B": true,
+      "on2B": false,
       "on3B": true,
       "runners": 2,
-      "mask": 7
+      "mask": 6
     },
     "betting": {
       "moneyline": {
@@ -816,16 +816,23 @@
           {
             "reference_id": "21234-2-44",
             "text": "Jordan Beck Sencillo y 1 Carrera Impulsada ",
-            "scored": true,
+            "scored": false,
             "is_primary": true,
             "ts": 1797901868
           },
           {
+            "reference_id": "21234-2-44-310728",
+            "text": "Jordan Beck Out Robando Base! Receptor - Segunda Base",
+            "scored": false,
+            "is_primary": false,
+            "ts": 1797902109
+          },
+          {
             "reference_id": "21234-2-45",
-            "text": "Braxton Fulford al bate",
+            "text": "Braxton Fulford Base por Bolas ",
             "scored": false,
             "is_primary": true,
-            "ts": 1797901872
+            "ts": 1797902135
           }
         ]
       }
@@ -898,8 +905,8 @@
         "num": 5,
         "half": "bottom",
         "label": "Baja 5ta",
-        "total_plays": 9,
-        "scoring_plays": 3
+        "total_plays": 10,
+        "scoring_plays": 2
       }
     ],
     "innings_raw": [
