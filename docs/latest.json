@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-22T23:56:56.273Z",
+    "scraped_at": "2026-12-22T23:58:01.518Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -517,12 +517,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 5,
+        "base": 7,
         "status": 2,
         "date": "2026-12-22 19:15:00",
         "part": 1,
-        "lastPlayByPlay": "Gregory Polanco Elevado de Sacrificio Carrera Empujada",
-        "atBat": "Yamaico Navarro",
+        "lastPlayByPlay": "Yamaico Navarro  Out: Rodado al Segunda Base - Primera Base",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -566,9 +566,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 3,
-        "outs": 2,
-        "strikes": 0
+        "balls": 1,
+        "outs": 3,
+        "strikes": 2
       },
       {
         "id": 2335,
@@ -582,8 +582,8 @@
         "status": 2,
         "date": "2026-12-22 19:15:00",
         "part": 1,
-        "lastPlayByPlay": "",
-        "atBat": null,
+        "lastPlayByPlay": "Anderson de los Santos  Out: Rodado al Campo Corto - Primera Base",
+        "atBat": "John Garcia",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -19608,12 +19608,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 5,
+        "base": 7,
         "status": 2,
         "date": "2026-12-22 19:15:00",
         "part": 1,
-        "lastPlayByPlay": "Gregory Polanco Elevado de Sacrificio Carrera Empujada",
-        "atBat": "Yamaico Navarro",
+        "lastPlayByPlay": "Yamaico Navarro  Out: Rodado al Segunda Base - Primera Base",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -19657,9 +19657,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 3,
-        "outs": 2,
-        "strikes": 0
+        "balls": 1,
+        "outs": 3,
+        "strikes": 2
       },
       {
         "id": 2335,
@@ -19673,8 +19673,8 @@
         "status": 2,
         "date": "2026-12-22 19:15:00",
         "part": 1,
-        "lastPlayByPlay": "",
-        "atBat": null,
+        "lastPlayByPlay": "Anderson de los Santos  Out: Rodado al Campo Corto - Primera Base",
+        "atBat": "John Garcia",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -19898,22 +19898,22 @@
       "date": "2026-12-22 19:15:00",
       "roundText": "Alta 2da",
       "currentInningNum": 2,
-      "lastPlayByPlay": "Gregory Polanco Elevado de Sacrificio Carrera Empujada",
+      "lastPlayByPlay": "Yamaico Navarro  Out: Rodado al Segunda Base - Primera Base",
       "counts": {
-        "balls": 3,
-        "strikes": 0,
-        "outs": 2
+        "balls": 1,
+        "strikes": 2,
+        "outs": 3
       },
       "base_state": {
         "battingTeam": "awayTeam",
-        "base": 5
+        "base": 7
       },
       "base_runners": {
-        "on1B": true,
+        "on1B": false,
         "on2B": true,
-        "on3B": false,
+        "on3B": true,
         "runners": 2,
-        "mask": 5
+        "mask": 7
       },
       "betting": {
         "moneyline": {
@@ -20458,16 +20458,23 @@
             {
               "reference_id": "21240-1-18",
               "text": "Gregory Polanco Elevado de Sacrificio Carrera Empujada",
-              "scored": true,
+              "scored": false,
               "is_primary": true,
               "ts": 1797983742
             },
             {
+              "reference_id": "21240-1-18-311172",
+              "text": "Erik Gonzales Doble! Robo de Base - Segunda Base - Tercera Base",
+              "scored": false,
+              "is_primary": false,
+              "ts": 1797983864
+            },
+            {
               "reference_id": "21240-1-19",
-              "text": "Yamaico Navarro al bate",
+              "text": "Yamaico Navarro  Out: Rodado al Segunda Base - Primera Base",
               "scored": false,
               "is_primary": true,
-              "ts": 1797983745
+              "ts": 1797983876
             }
           ]
         }
@@ -20491,8 +20498,8 @@
           "num": 2,
           "half": "top",
           "label": "Alta 2da",
-          "total_plays": 9,
-          "scoring_plays": 4
+          "total_plays": 10,
+          "scoring_plays": 3
         }
       ],
       "innings_raw": [
@@ -20681,7 +20688,7 @@
       "date": "2026-12-22 19:15:00",
       "roundText": "Alta 3ra",
       "currentInningNum": 3,
-      "lastPlayByPlay": "",
+      "lastPlayByPlay": "Anderson de los Santos  Out: Rodado al Campo Corto - Primera Base",
       "counts": {
         "balls": 0,
         "strikes": 0,
@@ -20795,6 +20802,28 @@
               "team_id": 3,
               "name": "Willy Vasquez",
               "abbreviation": "Willy Vasquez",
+              "number": null,
+              "dob": null,
+              "height": "",
+              "image": null,
+              "position": ""
+            },
+            {
+              "id": 6450,
+              "team_id": 3,
+              "name": "Anderson de los Santos",
+              "abbreviation": "A. de los Santos",
+              "number": null,
+              "dob": null,
+              "height": "",
+              "image": null,
+              "position": ""
+            },
+            {
+              "id": 6336,
+              "team_id": 3,
+              "name": "John Garcia",
+              "abbreviation": "J. García",
               "number": null,
               "dob": null,
               "height": "",
@@ -21220,6 +21249,27 @@
               "ts": 1797983564
             }
           ]
+        },
+        {
+          "num": 3,
+          "half": "top",
+          "label": "Alta 3ra",
+          "plays": [
+            {
+              "reference_id": "21259-1-19",
+              "text": "Anderson de los Santos  Out: Rodado al Campo Corto - Primera Base",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797983865
+            },
+            {
+              "reference_id": "21259-1-20",
+              "text": "John Garcia al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797983875
+            }
+          ]
         }
       ],
       "plays_summary_by_inning": [
@@ -21249,6 +21299,13 @@
           "half": "bottom",
           "label": "Baja 2da",
           "total_plays": 4,
+          "scoring_plays": 0
+        },
+        {
+          "num": 3,
+          "half": "top",
+          "label": "Alta 3ra",
+          "total_plays": 2,
           "scoring_plays": 0
         }
       ],

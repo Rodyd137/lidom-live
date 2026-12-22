@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2335",
-    "scraped_at": "2026-12-22T23:56:59.070Z",
+    "scraped_at": "2026-12-22T23:58:04.578Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,7 +11,7 @@
     "date": "2026-12-22 19:15:00",
     "roundText": "Alta 3ra",
     "currentInningNum": 3,
-    "lastPlayByPlay": "",
+    "lastPlayByPlay": "Anderson de los Santos  Out: Rodado al Campo Corto - Primera Base",
     "counts": {
       "balls": 0,
       "strikes": 0,
@@ -125,6 +125,28 @@
             "team_id": 3,
             "name": "Willy Vasquez",
             "abbreviation": "Willy Vasquez",
+            "number": null,
+            "dob": null,
+            "height": "",
+            "image": null,
+            "position": ""
+          },
+          {
+            "id": 6450,
+            "team_id": 3,
+            "name": "Anderson de los Santos",
+            "abbreviation": "A. de los Santos",
+            "number": null,
+            "dob": null,
+            "height": "",
+            "image": null,
+            "position": ""
+          },
+          {
+            "id": 6336,
+            "team_id": 3,
+            "name": "John Garcia",
+            "abbreviation": "J. García",
             "number": null,
             "dob": null,
             "height": "",
@@ -550,6 +572,27 @@
             "ts": 1797983564
           }
         ]
+      },
+      {
+        "num": 3,
+        "half": "top",
+        "label": "Alta 3ra",
+        "plays": [
+          {
+            "reference_id": "21259-1-19",
+            "text": "Anderson de los Santos  Out: Rodado al Campo Corto - Primera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797983865
+          },
+          {
+            "reference_id": "21259-1-20",
+            "text": "John Garcia al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797983875
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -579,6 +622,13 @@
         "half": "bottom",
         "label": "Baja 2da",
         "total_plays": 4,
+        "scoring_plays": 0
+      },
+      {
+        "num": 3,
+        "half": "top",
+        "label": "Alta 3ra",
+        "total_plays": 2,
         "scoring_plays": 0
       }
     ],
