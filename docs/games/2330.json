@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2330",
-    "scraped_at": "2026-12-22T00:34:43.707Z",
+    "scraped_at": "2026-12-22T00:35:50.425Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,7 +11,7 @@
     "date": "2026-12-21 19:15:00",
     "roundText": "Baja 5ta",
     "currentInningNum": 5,
-    "lastPlayByPlay": "",
+    "lastPlayByPlay": "Miguel Andujar Doble! Jardinero Izquierdo",
     "counts": {
       "balls": 0,
       "strikes": 0,
@@ -19,14 +19,14 @@
     },
     "base_state": {
       "battingTeam": "homeTeam",
-      "base": 1
+      "base": 3
     },
     "base_runners": {
       "on1B": false,
-      "on2B": false,
+      "on2B": true,
       "on3B": false,
-      "runners": 0,
-      "mask": 1
+      "runners": 1,
+      "mask": 3
     },
     "betting": {
       "moneyline": {
@@ -175,7 +175,7 @@
         "permalink": "/equipo/tigres-del-licey",
         "totals": {
           "R": 0,
-          "H": 0,
+          "H": 1,
           "E": 0,
           "H2": 0
         },
@@ -346,7 +346,7 @@
         },
         "home": {
           "R": 0,
-          "H": 0,
+          "H": 1,
           "E": 0
         }
       },
@@ -717,10 +717,24 @@
         "plays": [
           {
             "reference_id": "21216-2-32",
-            "text": "Elier Hernandez al bate",
+            "text": "Elier Hernandez Out: Línea al Segunda Base",
             "scored": false,
             "is_primary": true,
-            "ts": 1797899616
+            "ts": 1797899684
+          },
+          {
+            "reference_id": "21216-2-33",
+            "text": "Miguel Andujar Doble! Jardinero Izquierdo",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797899714
+          },
+          {
+            "reference_id": "21216-2-34",
+            "text": "Korey Lee al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797899718
           }
         ]
       }
@@ -793,7 +807,7 @@
         "num": 5,
         "half": "bottom",
         "label": "Baja 5ta",
-        "total_plays": 1,
+        "total_plays": 3,
         "scoring_plays": 0
       }
     ],
@@ -893,7 +907,7 @@
         "id": 2332,
         "date": "2026-12-21 19:15:00",
         "status": 2,
-        "roundText": "Alta 4ta",
+        "roundText": "Baja 4ta",
         "awayTeam": {
           "id": 5,
           "name": "Gigantes",
