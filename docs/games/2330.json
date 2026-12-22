@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2330",
-    "scraped_at": "2026-12-22T02:07:28.920Z",
+    "scraped_at": "2026-12-22T02:08:35.557Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,22 +11,22 @@
     "date": "2026-12-21 19:15:00",
     "roundText": "Baja 8va",
     "currentInningNum": 8,
-    "lastPlayByPlay": "",
+    "lastPlayByPlay": "Domingo Leyba Sencillo Jardinero Izquierdo",
     "counts": {
       "balls": 0,
       "strikes": 0,
-      "outs": 0
+      "outs": 2
     },
     "base_state": {
       "battingTeam": "homeTeam",
-      "base": 1
+      "base": 2
     },
     "base_runners": {
-      "on1B": false,
+      "on1B": true,
       "on2B": false,
       "on3B": false,
-      "runners": 0,
-      "mask": 1
+      "runners": 1,
+      "mask": 2
     },
     "betting": {
       "moneyline": {
@@ -175,7 +175,7 @@
         "permalink": "/equipo/tigres-del-licey",
         "totals": {
           "R": 8,
-          "H": 7,
+          "H": 8,
           "E": 2,
           "H2": 7
         },
@@ -187,10 +187,10 @@
         },
         "players": [
           {
-            "id": 6016,
+            "id": 6308,
             "team_id": 1,
-            "name": "Gustavo Nuñez",
-            "abbreviation": "Gustavo Nuñez",
+            "name": "Michel de Leon",
+            "abbreviation": "Michel de Leon",
             "number": null,
             "dob": null,
             "height": "",
@@ -346,7 +346,7 @@
         },
         "home": {
           "R": 8,
-          "H": 7,
+          "H": 8,
           "E": 2
         }
       },
@@ -1039,10 +1039,31 @@
         "plays": [
           {
             "reference_id": "21219-2-70",
-            "text": "Player al bate",
+            "text": "Michel de Leon  Out: Rodado al Segunda Base - Primera Base",
             "scored": false,
             "is_primary": true,
-            "ts": 1797905189
+            "ts": 1797905281
+          },
+          {
+            "reference_id": "21219-2-71",
+            "text": "E. Florial Out: Elevado al Tercera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797905289
+          },
+          {
+            "reference_id": "21219-2-72",
+            "text": "Domingo Leyba Sencillo Jardinero Izquierdo",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797905303
+          },
+          {
+            "reference_id": "21219-2-73",
+            "text": "Ronny Mauricio al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797905305
           }
         ]
       }
@@ -1157,7 +1178,7 @@
         "num": 8,
         "half": "bottom",
         "label": "Baja 8va",
-        "total_plays": 1,
+        "total_plays": 4,
         "scoring_plays": 0
       }
     ],
@@ -1231,7 +1252,7 @@
         "id": 2331,
         "date": "2026-12-21 19:15:00",
         "status": 2,
-        "roundText": "Alta 7ma",
+        "roundText": "Baja 7ma",
         "awayTeam": {
           "id": 4,
           "name": "Leones",
