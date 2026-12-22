@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2331",
-    "scraped_at": "2026-12-22T01:42:11.553Z",
+    "scraped_at": "2026-12-22T01:43:17.497Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,22 +11,22 @@
     "date": "2026-12-21 19:15:00",
     "roundText": "Baja 6ta",
     "currentInningNum": 6,
-    "lastPlayByPlay": "J. C. Escarra Doble! 1 Carrera Impulsada ",
+    "lastPlayByPlay": "Rober Moore Base por Bolas ",
     "counts": {
-      "balls": 1,
+      "balls": 0,
       "strikes": 0,
       "outs": 0
     },
     "base_state": {
       "battingTeam": "homeTeam",
-      "base": 3
+      "base": 5
     },
     "base_runners": {
-      "on1B": false,
+      "on1B": true,
       "on2B": true,
       "on3B": false,
-      "runners": 1,
-      "mask": 3
+      "runners": 2,
+      "mask": 5
     },
     "betting": {
       "moneyline": {
@@ -878,10 +878,17 @@
           },
           {
             "reference_id": "21226-2-53",
-            "text": "Rober Moore al bate",
+            "text": "Rober Moore Base por Bolas ",
             "scored": false,
             "is_primary": true,
-            "ts": 1797903690
+            "ts": 1797903786
+          },
+          {
+            "reference_id": "21226-2-54",
+            "text": "Steward Berroa al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797903790
           }
         ]
       }
@@ -968,7 +975,7 @@
         "num": 6,
         "half": "bottom",
         "label": "Baja 6ta",
-        "total_plays": 3,
+        "total_plays": 4,
         "scoring_plays": 1
       }
     ],
@@ -1042,7 +1049,7 @@
         "id": 2330,
         "date": "2026-12-21 19:15:00",
         "status": 2,
-        "roundText": "Alta 7ma",
+        "roundText": "Baja 7ma",
         "awayTeam": {
           "id": 7,
           "name": "Estrellas",
@@ -1074,7 +1081,7 @@
           "name": "Gigantes",
           "abbr": "GC",
           "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/d8b8a0a312b685f33e63d453b0d2db83.png",
-          "runs": 0,
+          "runs": 1,
           "hits": 3,
           "errors": 1,
           "permalink": "/equipo/gigantes-del-cibao"
