@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-22T00:45:50.073Z",
+    "scraped_at": "2026-12-22T00:46:57.622Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -586,7 +586,7 @@
         "date": "2026-12-21 19:15:00",
         "part": 1,
         "lastPlayByPlay": "",
-        "atBat": null,
+        "atBat": "Marco Hernandez",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -642,12 +642,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 2,
+        "base": 5,
         "status": 2,
         "date": "2026-12-21 19:15:00",
         "part": 1,
-        "lastPlayByPlay": "Hendry Mendez  Out: Rodado al Campo Corto - Primera Base",
-        "atBat": null,
+        "lastPlayByPlay": "Pablo Reyes Sencillo Tercera Base",
+        "atBat": "Noelvi Marte ",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -19492,7 +19492,7 @@
         "status": 2,
         "date": "2026-12-21 19:15:00",
         "part": 1,
-        "lastPlayByPlay": "",
+        "lastPlayByPlay": "Marco Hernandez Ponche (K) ",
         "atBat": null,
         "comment": "",
         "winningPitcher": null,
@@ -19549,12 +19549,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 2,
+        "base": 5,
         "status": 2,
         "date": "2026-12-21 19:15:00",
         "part": 1,
-        "lastPlayByPlay": "Hendry Mendez  Out: Rodado al Campo Corto - Primera Base",
-        "atBat": "Yordany de los Santos",
+        "lastPlayByPlay": "Pablo Reyes Sencillo Tercera Base",
+        "atBat": "Noelvi Marte ",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -20913,7 +20913,7 @@
       "date": "2026-12-21 19:15:00",
       "roundText": "Alta 4ta",
       "currentInningNum": 4,
-      "lastPlayByPlay": "",
+      "lastPlayByPlay": "Marco Hernandez Ponche (K) ",
       "counts": {
         "balls": 0,
         "strikes": 0,
@@ -21576,6 +21576,20 @@
               "ts": 1797899651
             }
           ]
+        },
+        {
+          "num": 4,
+          "half": "top",
+          "label": "Alta 4ta",
+          "plays": [
+            {
+              "reference_id": "21224-1-30",
+              "text": "Marco Hernandez Ponche (K) ",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797900414
+            }
+          ]
         }
       ],
       "plays_summary_by_inning": [
@@ -21619,6 +21633,13 @@
           "half": "bottom",
           "label": "Baja 3ra",
           "total_plays": 3,
+          "scoring_plays": 0
+        },
+        {
+          "num": 4,
+          "half": "top",
+          "label": "Alta 4ta",
+          "total_plays": 1,
           "scoring_plays": 0
         }
       ],
@@ -21808,7 +21829,7 @@
       "date": "2026-12-21 19:15:00",
       "roundText": "Alta 5ta",
       "currentInningNum": 5,
-      "lastPlayByPlay": "Hendry Mendez  Out: Rodado al Campo Corto - Primera Base",
+      "lastPlayByPlay": "Pablo Reyes Sencillo Tercera Base",
       "counts": {
         "balls": 0,
         "strikes": 0,
@@ -21816,14 +21837,14 @@
       },
       "base_state": {
         "battingTeam": "awayTeam",
-        "base": 2
+        "base": 5
       },
       "base_runners": {
         "on1B": true,
-        "on2B": false,
+        "on2B": true,
         "on3B": false,
-        "runners": 1,
-        "mask": 2
+        "runners": 2,
+        "mask": 5
       },
       "betting": {
         "moneyline": {
@@ -22535,10 +22556,24 @@
             },
             {
               "reference_id": "21234-1-35",
-              "text": "Yordany de los Santos al bate",
+              "text": "Yordany de los Santos se embasa por Error del Tercera Base",
               "scored": false,
               "is_primary": true,
-              "ts": 1797900347
+              "ts": 1797900354
+            },
+            {
+              "reference_id": "21234-1-36",
+              "text": "Pablo Reyes Sencillo Tercera Base",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797900366
+            },
+            {
+              "reference_id": "21234-1-37",
+              "text": "Noelvi Marte  al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797900374
             }
           ]
         }
@@ -22604,7 +22639,7 @@
           "num": 5,
           "half": "top",
           "label": "Alta 5ta",
-          "total_plays": 3,
+          "total_plays": 5,
           "scoring_plays": 0
         }
       ],
