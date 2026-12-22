@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-22T00:44:43.405Z",
+    "scraped_at": "2026-12-22T00:45:50.073Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -642,12 +642,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 2,
         "status": 2,
         "date": "2026-12-21 19:15:00",
         "part": 1,
-        "lastPlayByPlay": "Deyvinson de los Santos Out: Elevado al Segunda Base",
-        "atBat": "Hendry Mendez",
+        "lastPlayByPlay": "Hendry Mendez  Out: Rodado al Campo Corto - Primera Base",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -684,16 +684,16 @@
           "permalink": "/equipo/toros-del-este",
           "runs": 2,
           "runs_half": 2,
-          "errors": 0,
+          "errors": 1,
           "hits": 4,
           "pitcher": "Justin Courney",
           "era": "",
           "debut": 0,
           "record": ""
         },
-        "balls": 2,
-        "outs": 1,
-        "strikes": 2
+        "balls": 0,
+        "outs": 2,
+        "strikes": 0
       }
     ],
     "upcoming": [
@@ -19549,12 +19549,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 2,
         "status": 2,
         "date": "2026-12-21 19:15:00",
         "part": 1,
-        "lastPlayByPlay": "Deyvinson de los Santos Out: Elevado al Segunda Base",
-        "atBat": "Hendry Mendez",
+        "lastPlayByPlay": "Hendry Mendez  Out: Rodado al Campo Corto - Primera Base",
+        "atBat": "Yordany de los Santos",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -19591,16 +19591,16 @@
           "permalink": "/equipo/toros-del-este",
           "runs": 2,
           "runs_half": 2,
-          "errors": 0,
+          "errors": 1,
           "hits": 4,
           "pitcher": "Justin Courney",
           "era": "",
           "debut": 0,
           "record": ""
         },
-        "balls": 2,
-        "outs": 1,
-        "strikes": 2
+        "balls": 0,
+        "outs": 2,
+        "strikes": 0
       }
     ],
     "2026-12-22": [
@@ -20841,7 +20841,7 @@
             "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/0d180431331e93a791f23a77d4b94122.png",
             "runs": 2,
             "hits": 4,
-            "errors": 0,
+            "errors": 1,
             "permalink": "/equipo/toros-del-este"
           }
         }
@@ -21736,7 +21736,7 @@
             "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/0d180431331e93a791f23a77d4b94122.png",
             "runs": 2,
             "hits": 4,
-            "errors": 0,
+            "errors": 1,
             "permalink": "/equipo/toros-del-este"
           }
         }
@@ -21808,22 +21808,22 @@
       "date": "2026-12-21 19:15:00",
       "roundText": "Alta 5ta",
       "currentInningNum": 5,
-      "lastPlayByPlay": "Deyvinson de los Santos Out: Elevado al Segunda Base",
+      "lastPlayByPlay": "Hendry Mendez  Out: Rodado al Campo Corto - Primera Base",
       "counts": {
-        "balls": 2,
-        "strikes": 2,
-        "outs": 1
+        "balls": 0,
+        "strikes": 0,
+        "outs": 2
       },
       "base_state": {
         "battingTeam": "awayTeam",
-        "base": 1
+        "base": 2
       },
       "base_runners": {
-        "on1B": false,
+        "on1B": true,
         "on2B": false,
         "on3B": false,
-        "runners": 0,
-        "mask": 1
+        "runners": 1,
+        "mask": 2
       },
       "betting": {
         "moneyline": {
@@ -21973,7 +21973,7 @@
           "totals": {
             "R": 2,
             "H": 4,
-            "E": 0,
+            "E": 1,
             "H2": 2
           },
           "probables": {
@@ -22144,7 +22144,7 @@
           "home": {
             "R": 2,
             "H": 4,
-            "E": 0
+            "E": 1
           }
         },
         "cumulative": {
@@ -22528,10 +22528,17 @@
             },
             {
               "reference_id": "21234-1-34",
-              "text": "Hendry Mendez al bate",
+              "text": "Hendry Mendez  Out: Rodado al Campo Corto - Primera Base",
               "scored": false,
               "is_primary": true,
-              "ts": 1797900205
+              "ts": 1797900343
+            },
+            {
+              "reference_id": "21234-1-35",
+              "text": "Yordany de los Santos al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797900347
             }
           ]
         }
@@ -22597,7 +22604,7 @@
           "num": 5,
           "half": "top",
           "label": "Alta 5ta",
-          "total_plays": 2,
+          "total_plays": 3,
           "scoring_plays": 0
         }
       ],
