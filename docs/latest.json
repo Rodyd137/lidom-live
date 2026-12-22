@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-22T00:43:36.442Z",
+    "scraped_at": "2026-12-22T00:44:43.405Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -517,12 +517,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 3,
+        "base": 5,
         "status": 2,
         "date": "2026-12-21 19:15:00",
         "part": 2,
-        "lastPlayByPlay": "Gustavo Nuñez Doble! 2 Carreras Impulsadas ",
-        "atBat": "E. Florial",
+        "lastPlayByPlay": "E. Florial Base por Bolas ",
+        "atBat": "V. Guerrero Jr",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -533,7 +533,10 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": "",
+        "gameAlert": {
+          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/5a81ade1bc235d3d3edaf9081cba9bdd.png",
+          "text": "Cambio de Lanzador"
+        },
         "awayTeam": {
           "id": 7,
           "name": "Estrellas",
@@ -566,9 +569,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 3,
+        "balls": 0,
         "outs": 1,
-        "strikes": 2
+        "strikes": 0
       },
       {
         "id": 2331,
@@ -688,9 +691,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
-        "outs": 0,
-        "strikes": 0
+        "balls": 2,
+        "outs": 1,
+        "strikes": 2
       }
     ],
     "upcoming": [
@@ -19421,12 +19424,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 3,
+        "base": 5,
         "status": 2,
         "date": "2026-12-21 19:15:00",
         "part": 2,
-        "lastPlayByPlay": "Gustavo Nuñez Doble! 2 Carreras Impulsadas ",
-        "atBat": "E. Florial",
+        "lastPlayByPlay": "E. Florial Base por Bolas ",
+        "atBat": "V. Guerrero Jr",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -19437,7 +19440,10 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": "",
+        "gameAlert": {
+          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/5a81ade1bc235d3d3edaf9081cba9bdd.png",
+          "text": "Cambio de Lanzador"
+        },
         "awayTeam": {
           "id": 7,
           "name": "Estrellas",
@@ -19470,9 +19476,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 3,
+        "balls": 0,
         "outs": 1,
-        "strikes": 2
+        "strikes": 0
       },
       {
         "id": 2331,
@@ -19592,9 +19598,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
-        "outs": 0,
-        "strikes": 0
+        "balls": 2,
+        "outs": 1,
+        "strikes": 2
       }
     ],
     "2026-12-22": [
@@ -19893,22 +19899,22 @@
       "date": "2026-12-21 19:15:00",
       "roundText": "Baja 5ta",
       "currentInningNum": 5,
-      "lastPlayByPlay": "Gustavo Nuñez Doble! 2 Carreras Impulsadas ",
+      "lastPlayByPlay": "E. Florial Base por Bolas ",
       "counts": {
-        "balls": 3,
-        "strikes": 2,
+        "balls": 0,
+        "strikes": 0,
         "outs": 1
       },
       "base_state": {
         "battingTeam": "homeTeam",
-        "base": 3
+        "base": 5
       },
       "base_runners": {
-        "on1B": false,
+        "on1B": true,
         "on2B": true,
         "on3B": false,
-        "runners": 1,
-        "mask": 3
+        "runners": 2,
+        "mask": 5
       },
       "betting": {
         "moneyline": {
@@ -20634,10 +20640,17 @@
             },
             {
               "reference_id": "21216-2-37",
-              "text": "E. Florial al bate",
+              "text": "E. Florial Base por Bolas ",
               "scored": false,
               "is_primary": true,
-              "ts": 1797900162
+              "ts": 1797900254
+            },
+            {
+              "reference_id": "21216-2-38",
+              "text": "V. Guerrero Jr al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797900256
             }
           ]
         }
@@ -20710,7 +20723,7 @@
           "num": 5,
           "half": "bottom",
           "label": "Baja 5ta",
-          "total_plays": 6,
+          "total_plays": 7,
           "scoring_plays": 2
         }
       ],
@@ -21797,9 +21810,9 @@
       "currentInningNum": 5,
       "lastPlayByPlay": "Deyvinson de los Santos Out: Elevado al Segunda Base",
       "counts": {
-        "balls": 0,
-        "strikes": 0,
-        "outs": 0
+        "balls": 2,
+        "strikes": 2,
+        "outs": 1
       },
       "base_state": {
         "battingTeam": "awayTeam",
