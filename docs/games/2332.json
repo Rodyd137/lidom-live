@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2332",
-    "scraped_at": "2026-12-22T02:28:24.012Z",
+    "scraped_at": "2026-12-22T02:29:30.106Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -9,16 +9,16 @@
     "season_id": 23,
     "status": 2,
     "date": "2026-12-21 19:15:00",
-    "roundText": "Alta 8va",
+    "roundText": "Baja 8va",
     "currentInningNum": 8,
-    "lastPlayByPlay": "Hendry Mendez Ponche (K) ",
+    "lastPlayByPlay": "Francisco Urbaez Out: Línea al Jardinero Central",
     "counts": {
-      "balls": 2,
-      "strikes": 2,
-      "outs": 3
+      "balls": 0,
+      "strikes": 0,
+      "outs": 1
     },
     "base_state": {
-      "battingTeam": "awayTeam",
+      "battingTeam": "homeTeam",
       "base": 1
     },
     "base_runners": {
@@ -1094,6 +1094,34 @@
             "ts": 1797906370
           }
         ]
+      },
+      {
+        "num": 8,
+        "half": "bottom",
+        "label": "Baja 8va",
+        "plays": [
+          {
+            "reference_id": "21237-2-76",
+            "text": "Mike Rosario  Out: Rodado al Tercera Base - Primera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797906543
+          },
+          {
+            "reference_id": "21237-2-77",
+            "text": "Francisco Urbaez Out: Línea al Jardinero Central",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797906559
+          },
+          {
+            "reference_id": "21237-2-78",
+            "text": "Thayron Liranzo al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797906567
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -1201,6 +1229,13 @@
         "label": "Alta 8va",
         "total_plays": 3,
         "scoring_plays": 0
+      },
+      {
+        "num": 8,
+        "half": "bottom",
+        "label": "Baja 8va",
+        "total_plays": 3,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
@@ -1255,7 +1290,7 @@
       },
       {
         "num": 8,
-        "part": 1,
+        "part": 2,
         "is_last": 1,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
@@ -1299,7 +1334,7 @@
         "id": 2331,
         "date": "2026-12-21 19:15:00",
         "status": 2,
-        "roundText": "Baja 7ma",
+        "roundText": "Alta 8va",
         "awayTeam": {
           "id": 4,
           "name": "Leones",
