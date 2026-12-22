@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2332",
-    "scraped_at": "2026-12-22T01:31:13.425Z",
+    "scraped_at": "2026-12-22T01:32:19.336Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -9,24 +9,24 @@
     "season_id": 23,
     "status": 2,
     "date": "2026-12-21 19:15:00",
-    "roundText": "Baja 5ta",
-    "currentInningNum": 5,
-    "lastPlayByPlay": "Maick Collado Ponche (K) ",
+    "roundText": "Alta 6ta",
+    "currentInningNum": 6,
+    "lastPlayByPlay": "Marcell Ozuna  Sencillo Jardinero Izquierdo",
     "counts": {
-      "balls": 2,
+      "balls": 0,
       "strikes": 2,
-      "outs": 3
+      "outs": 0
     },
     "base_state": {
-      "battingTeam": "homeTeam",
-      "base": 4
+      "battingTeam": "awayTeam",
+      "base": 3
     },
     "base_runners": {
       "on1B": false,
-      "on2B": false,
-      "on3B": true,
+      "on2B": true,
+      "on3B": false,
       "runners": 1,
-      "mask": 4
+      "mask": 3
     },
     "betting": {
       "moneyline": {
@@ -870,6 +870,34 @@
             "ts": 1797902889
           }
         ]
+      },
+      {
+        "num": 6,
+        "half": "top",
+        "label": "Alta 6ta",
+        "plays": [
+          {
+            "reference_id": "21235-1-50",
+            "text": "Marcell Ozuna  Sencillo Jardinero Izquierdo",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797903125
+          },
+          {
+            "reference_id": "21235-1-51",
+            "text": "Marcell Ozuna  Segunda Base balk",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797903136
+          },
+          {
+            "reference_id": "21235-1-52",
+            "text": "Luis Garcias Jr al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797903138
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -942,6 +970,13 @@
         "label": "Baja 5ta",
         "total_plays": 15,
         "scoring_plays": 5
+      },
+      {
+        "num": 6,
+        "half": "top",
+        "label": "Alta 6ta",
+        "total_plays": 3,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
@@ -976,14 +1011,14 @@
       {
         "num": 5,
         "part": 2,
-        "is_last": 1,
+        "is_last": 0,
         "awayTeamRuns": 0,
         "homeTeamRuns": 8
       },
       {
         "num": 6,
         "part": 1,
-        "is_last": 0,
+        "is_last": 1,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
       },
