@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-22T02:18:27.230Z",
+    "scraped_at": "2026-12-22T02:19:33.186Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -521,8 +521,8 @@
         "status": 2,
         "date": "2026-12-21 19:15:00",
         "part": 2,
-        "lastPlayByPlay": "Aderlin Rodríguez Golpeado por Pelota ",
-        "atBat": "J. C. Escarra",
+        "lastPlayByPlay": "Cavan Biggio al bate",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -566,8 +566,8 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 1,
-        "outs": 0,
+        "balls": 0,
+        "outs": 1,
         "strikes": 0
       },
       {
@@ -578,12 +578,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 2,
         "status": 2,
         "date": "2026-12-21 19:15:00",
         "part": 2,
-        "lastPlayByPlay": "Rainer Nuñez  Out: Rodado al Campo Corto - Primera Base",
-        "atBat": "Rafael Lantigua ",
+        "lastPlayByPlay": "Maick Collado Out: Línea al Jardinero Izquierdo",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -628,7 +628,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 2,
+        "outs": 3,
         "strikes": 0
       },
       {
@@ -19425,8 +19425,8 @@
         "status": 2,
         "date": "2026-12-21 19:15:00",
         "part": 2,
-        "lastPlayByPlay": "Aderlin Rodríguez Golpeado por Pelota ",
-        "atBat": "J. C. Escarra",
+        "lastPlayByPlay": "Cavan Biggio al bate",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -19470,9 +19470,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 1,
-        "outs": 0,
-        "strikes": 0
+        "balls": 0,
+        "outs": 1,
+        "strikes": 1
       },
       {
         "id": 2332,
@@ -19482,12 +19482,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 2,
         "status": 2,
         "date": "2026-12-21 19:15:00",
         "part": 2,
-        "lastPlayByPlay": "Rainer Nuñez  Out: Rodado al Campo Corto - Primera Base",
-        "atBat": "Rafael Lantigua ",
+        "lastPlayByPlay": "Maick Collado Out: Línea al Jardinero Izquierdo",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -19532,7 +19532,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 2,
+        "outs": 3,
         "strikes": 0
       },
       {
@@ -21285,11 +21285,11 @@
       "date": "2026-12-21 19:15:00",
       "roundText": "Baja 7ma",
       "currentInningNum": 7,
-      "lastPlayByPlay": "Aderlin Rodríguez Golpeado por Pelota ",
+      "lastPlayByPlay": "Cavan Biggio al bate",
       "counts": {
-        "balls": 1,
-        "strikes": 0,
-        "outs": 0
+        "balls": 0,
+        "strikes": 1,
+        "outs": 1
       },
       "base_state": {
         "battingTeam": "homeTeam",
@@ -21538,10 +21538,10 @@
               "position": ""
             },
             {
-              "id": 6277,
+              "id": 6429,
               "team_id": 3,
-              "name": "Rober Moore",
-              "abbreviation": "R. Moore",
+              "name": "Cavan Biggio",
+              "abbreviation": "Cavan Biggio",
               "number": null,
               "dob": null,
               "height": "",
@@ -22264,10 +22264,17 @@
             },
             {
               "reference_id": "21227-2-67",
-              "text": "J. C. Escarra al bate",
+              "text": "J. C. Escarra Ponche (K) ",
               "scored": false,
               "is_primary": true,
-              "ts": 1797905798
+              "ts": 1797905950
+            },
+            {
+              "reference_id": "21227-2-68",
+              "text": "Cavan Biggio al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797905968
             }
           ]
         }
@@ -22368,7 +22375,7 @@
           "num": 7,
           "half": "bottom",
           "label": "Baja 7ma",
-          "total_plays": 4,
+          "total_plays": 5,
           "scoring_plays": 0
         }
       ],
@@ -22558,22 +22565,22 @@
       "date": "2026-12-21 19:15:00",
       "roundText": "Baja 7ma",
       "currentInningNum": 7,
-      "lastPlayByPlay": "Rainer Nuñez  Out: Rodado al Campo Corto - Primera Base",
+      "lastPlayByPlay": "Maick Collado Out: Línea al Jardinero Izquierdo",
       "counts": {
         "balls": 0,
         "strikes": 0,
-        "outs": 2
+        "outs": 3
       },
       "base_state": {
         "battingTeam": "homeTeam",
-        "base": 1
+        "base": 2
       },
       "base_runners": {
-        "on1B": false,
+        "on1B": true,
         "on2B": false,
         "on3B": false,
-        "runners": 0,
-        "mask": 1
+        "runners": 1,
+        "mask": 2
       },
       "betting": {
         "moneyline": {
@@ -23600,10 +23607,17 @@
             },
             {
               "reference_id": "21236-2-70",
-              "text": "Rafael Lantigua  al bate",
+              "text": "Rafael Lantigua  Ponche (K) Wild Pitch",
               "scored": false,
               "is_primary": true,
-              "ts": 1797905819
+              "ts": 1797905936
+            },
+            {
+              "reference_id": "21236-2-71",
+              "text": "Maick Collado Out: Línea al Jardinero Izquierdo",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797905968
             }
           ]
         }
@@ -23704,7 +23718,7 @@
           "num": 7,
           "half": "bottom",
           "label": "Baja 7ma",
-          "total_plays": 3,
+          "total_plays": 4,
           "scoring_plays": 0
         }
       ],
