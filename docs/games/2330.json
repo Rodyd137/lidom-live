@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2330",
-    "scraped_at": "2026-12-22T00:54:52.786Z",
+    "scraped_at": "2026-12-22T00:55:58.528Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,7 +11,7 @@
     "date": "2026-12-21 19:15:00",
     "roundText": "Baja 5ta",
     "currentInningNum": 5,
-    "lastPlayByPlay": "Elier Hernandez Ponche (K) ",
+    "lastPlayByPlay": "Miguel Andujar Base por Bolas ",
     "counts": {
       "balls": 1,
       "strikes": 0,
@@ -19,14 +19,14 @@
     },
     "base_state": {
       "battingTeam": "homeTeam",
-      "base": 3
+      "base": 5
     },
     "base_runners": {
-      "on1B": false,
+      "on1B": true,
       "on2B": true,
       "on3B": false,
-      "runners": 1,
-      "mask": 3
+      "runners": 2,
+      "mask": 5
     },
     "betting": {
       "moneyline": {
@@ -808,10 +808,17 @@
           },
           {
             "reference_id": "21216-2-44",
-            "text": "Miguel Andujar al bate",
+            "text": "Miguel Andujar Base por Bolas ",
             "scored": false,
             "is_primary": true,
-            "ts": 1797900785
+            "ts": 1797900929
+          },
+          {
+            "reference_id": "21216-2-45",
+            "text": "Korey Lee al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797900933
           }
         ]
       }
@@ -884,7 +891,7 @@
         "num": 5,
         "half": "bottom",
         "label": "Baja 5ta",
-        "total_plays": 14,
+        "total_plays": 15,
         "scoring_plays": 4
       }
     ],
@@ -1000,7 +1007,7 @@
           "name": "Toros",
           "abbr": "TE",
           "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/0d180431331e93a791f23a77d4b94122.png",
-          "runs": 2,
+          "runs": 3,
           "hits": 6,
           "errors": 1,
           "permalink": "/equipo/toros-del-este"
