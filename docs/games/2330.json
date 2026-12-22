@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2330",
-    "scraped_at": "2026-12-22T01:55:24.386Z",
+    "scraped_at": "2026-12-22T01:56:30.195Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,22 +11,22 @@
     "date": "2026-12-21 19:15:00",
     "roundText": "Alta 8va",
     "currentInningNum": 8,
-    "lastPlayByPlay": "Magneuris Sierra Triple! Jardinero Derecho ",
+    "lastPlayByPlay": "Junior Perez  Out: Rodado al Tercera Base - Primera Base - Carrera Empujada",
     "counts": {
       "balls": 0,
       "strikes": 0,
-      "outs": 0
+      "outs": 1
     },
     "base_state": {
       "battingTeam": "awayTeam",
-      "base": 4
+      "base": 1
     },
     "base_runners": {
       "on1B": false,
       "on2B": false,
-      "on3B": true,
-      "runners": 1,
-      "mask": 4
+      "on3B": false,
+      "runners": 0,
+      "mask": 1
     },
     "betting": {
       "moneyline": {
@@ -53,7 +53,7 @@
         "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/bc83c5669a23ea41ef5f755bfbd50ebd.png",
         "permalink": "/equipo/estrellas-orientales",
         "totals": {
-          "R": 1,
+          "R": 2,
           "H": 7,
           "E": 0,
           "H2": 0
@@ -328,7 +328,7 @@
         },
         {
           "num": 8,
-          "away": 0,
+          "away": 1,
           "home": 0
         },
         {
@@ -340,7 +340,7 @@
       "extras": false,
       "totals": {
         "away": {
-          "R": 1,
+          "R": 2,
           "H": 7,
           "E": 0
         },
@@ -382,11 +382,11 @@
           },
           {
             "num": 8,
-            "R": 1
+            "R": 2
           },
           {
             "num": 9,
-            "R": 1
+            "R": 2
           }
         ],
         "home": [
@@ -1004,10 +1004,17 @@
           },
           {
             "reference_id": "21219-1-66",
-            "text": "Junior Perez al bate",
+            "text": "Junior Perez  Out: Rodado al Tercera Base - Primera Base - Carrera Empujada",
+            "scored": true,
+            "is_primary": true,
+            "ts": 1797904580
+          },
+          {
+            "reference_id": "21219-1-67",
+            "text": "Euribiel Ángeles  al bate",
             "scored": false,
             "is_primary": true,
-            "ts": 1797904452
+            "ts": 1797904582
           }
         ]
       }
@@ -1115,8 +1122,8 @@
         "num": 8,
         "half": "top",
         "label": "Alta 8va",
-        "total_plays": 2,
-        "scoring_plays": 0
+        "total_plays": 3,
+        "scoring_plays": 1
       }
     ],
     "innings_raw": [
@@ -1173,7 +1180,7 @@
         "num": 8,
         "part": 1,
         "is_last": 1,
-        "awayTeamRuns": 0,
+        "awayTeamRuns": 1,
         "homeTeamRuns": 0
       },
       {
