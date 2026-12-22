@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2335",
-    "scraped_at": "2026-12-22T23:49:21.594Z",
+    "scraped_at": "2026-12-22T23:50:27.149Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -13,8 +13,8 @@
     "currentInningNum": 2,
     "lastPlayByPlay": "",
     "counts": {
-      "balls": 0,
-      "strikes": 0,
+      "balls": 2,
+      "strikes": 2,
       "outs": 1
     },
     "base_state": {
@@ -235,6 +235,17 @@
             "team_id": 6,
             "name": "Bladimir Restituyo ",
             "abbreviation": "B. Restituyo",
+            "number": null,
+            "dob": null,
+            "height": "",
+            "image": null,
+            "position": ""
+          },
+          {
+            "id": 6449,
+            "team_id": 6,
+            "name": "Erick Almonte Jr",
+            "abbreviation": "E. Almonte Jr",
             "number": null,
             "dob": null,
             "height": "",
@@ -504,6 +515,20 @@
             "ts": 1797983047
           }
         ]
+      },
+      {
+        "num": 2,
+        "half": "bottom",
+        "label": "Baja 2da",
+        "plays": [
+          {
+            "reference_id": "21258-2-15",
+            "text": "Erick Almonte Jr al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797983403
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -526,6 +551,13 @@
         "half": "top",
         "label": "Alta 2da",
         "total_plays": 3,
+        "scoring_plays": 0
+      },
+      {
+        "num": 2,
+        "half": "bottom",
+        "label": "Baja 2da",
+        "total_plays": 1,
         "scoring_plays": 0
       }
     ],
@@ -625,7 +657,7 @@
         "id": 2336,
         "date": "2026-12-22 19:15:00",
         "status": 2,
-        "roundText": "Baja 8va",
+        "roundText": "Alta 9na",
         "awayTeam": {
           "id": 7,
           "name": "Estrellas",
