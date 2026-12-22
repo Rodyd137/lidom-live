@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2332",
-    "scraped_at": "2026-12-22T00:25:47.277Z",
+    "scraped_at": "2026-12-22T00:26:54.232Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -9,24 +9,24 @@
     "season_id": 23,
     "status": 2,
     "date": "2026-12-21 19:15:00",
-    "roundText": "Baja 3ra",
-    "currentInningNum": 3,
-    "lastPlayByPlay": "Thayron Liranzo Out: Elevado al Jardinero Izquierdo",
+    "roundText": "Alta 4ta",
+    "currentInningNum": 4,
+    "lastPlayByPlay": "Marcell Ozuna  Out: Línea al Jardinero Izquierdo",
     "counts": {
-      "balls": 1,
-      "strikes": 1,
-      "outs": 3
+      "balls": 0,
+      "strikes": 0,
+      "outs": 1
     },
     "base_state": {
-      "battingTeam": "homeTeam",
-      "base": 3
+      "battingTeam": "awayTeam",
+      "base": 1
     },
     "base_runners": {
       "on1B": false,
-      "on2B": true,
+      "on2B": false,
       "on3B": false,
-      "runners": 1,
-      "mask": 3
+      "runners": 0,
+      "mask": 1
     },
     "betting": {
       "moneyline": {
@@ -653,6 +653,27 @@
             "ts": 1797899041
           }
         ]
+      },
+      {
+        "num": 4,
+        "half": "top",
+        "label": "Alta 4ta",
+        "plays": [
+          {
+            "reference_id": "21233-1-26",
+            "text": "Marcell Ozuna  Out: Línea al Jardinero Izquierdo",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797899209
+          },
+          {
+            "reference_id": "21233-1-27",
+            "text": "Luis Garcias Jr al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797899211
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -697,6 +718,13 @@
         "label": "Baja 3ra",
         "total_plays": 8,
         "scoring_plays": 2
+      },
+      {
+        "num": 4,
+        "half": "top",
+        "label": "Alta 4ta",
+        "total_plays": 2,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
@@ -717,14 +745,14 @@
       {
         "num": 3,
         "part": 2,
-        "is_last": 1,
+        "is_last": 0,
         "awayTeamRuns": 0,
         "homeTeamRuns": 2
       },
       {
         "num": 4,
         "part": 1,
-        "is_last": 0,
+        "is_last": 1,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
       },
@@ -776,7 +804,7 @@
           "abbr": "EO",
           "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/bc83c5669a23ea41ef5f755bfbd50ebd.png",
           "runs": 0,
-          "hits": 2,
+          "hits": 3,
           "errors": 0,
           "permalink": "/equipo/estrellas-orientales"
         },
@@ -802,7 +830,7 @@
           "abbr": "LE",
           "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/3657a463e594aec7d83697355ad2e541.png",
           "runs": 7,
-          "hits": 8,
+          "hits": 9,
           "errors": 0,
           "permalink": "/equipo/leones-del-escogido"
         },

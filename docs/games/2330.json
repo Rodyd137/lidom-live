@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2330",
-    "scraped_at": "2026-12-22T00:25:47.207Z",
+    "scraped_at": "2026-12-22T00:26:54.129Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,7 +11,7 @@
     "date": "2026-12-21 19:15:00",
     "roundText": "Alta 5ta",
     "currentInningNum": 5,
-    "lastPlayByPlay": "Oscar Gonzalez Out: Elevado al Campo Corto",
+    "lastPlayByPlay": "Juan Santana Sencillo Campo Corto",
     "counts": {
       "balls": 0,
       "strikes": 0,
@@ -19,14 +19,14 @@
     },
     "base_state": {
       "battingTeam": "awayTeam",
-      "base": 1
+      "base": 2
     },
     "base_runners": {
-      "on1B": false,
+      "on1B": true,
       "on2B": false,
       "on3B": false,
-      "runners": 0,
-      "mask": 1
+      "runners": 1,
+      "mask": 2
     },
     "betting": {
       "moneyline": {
@@ -54,7 +54,7 @@
         "permalink": "/equipo/estrellas-orientales",
         "totals": {
           "R": 0,
-          "H": 2,
+          "H": 3,
           "E": 0,
           "H2": 0
         },
@@ -341,7 +341,7 @@
       "totals": {
         "away": {
           "R": 0,
-          "H": 2,
+          "H": 3,
           "E": 0
         },
         "home": {
@@ -689,10 +689,17 @@
           },
           {
             "reference_id": "21216-1-29",
-            "text": "Juan Santana al bate",
+            "text": "Juan Santana Sencillo Campo Corto",
             "scored": false,
             "is_primary": true,
-            "ts": 1797899120
+            "ts": 1797899172
+          },
+          {
+            "reference_id": "21216-1-30",
+            "text": "Rafael Ramirez Jr al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797899175
           }
         ]
       }
@@ -758,7 +765,7 @@
         "num": 5,
         "half": "top",
         "label": "Alta 5ta",
-        "total_plays": 2,
+        "total_plays": 3,
         "scoring_plays": 0
       }
     ],
@@ -839,7 +846,7 @@
           "abbr": "LE",
           "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/3657a463e594aec7d83697355ad2e541.png",
           "runs": 7,
-          "hits": 8,
+          "hits": 9,
           "errors": 0,
           "permalink": "/equipo/leones-del-escogido"
         },
@@ -858,7 +865,7 @@
         "id": 2332,
         "date": "2026-12-21 19:15:00",
         "status": 2,
-        "roundText": "Baja 3ra",
+        "roundText": "Alta 4ta",
         "awayTeam": {
           "id": 5,
           "name": "Gigantes",
