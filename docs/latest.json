@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-22T00:23:29.192Z",
+    "scraped_at": "2026-12-22T00:24:36.259Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -517,19 +517,19 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 3,
+        "base": 1,
         "status": 2,
         "date": "2026-12-21 19:15:00",
-        "part": 2,
-        "lastPlayByPlay": "Jose Barrero Out: Elevado al Primera Base",
+        "part": 1,
+        "lastPlayByPlay": "",
         "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
         "savingPitcher": null,
-        "roundText": "Baja 4ta",
-        "currentInningNum": 4,
-        "battingTeam": "homeTeam",
+        "roundText": "Alta 5ta",
+        "currentInningNum": 5,
+        "battingTeam": "awayTeam",
         "adImage": null,
         "adLink": "",
         "banner": "",
@@ -567,7 +567,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 3,
+        "outs": 0,
         "strikes": 0
       },
       {
@@ -629,7 +629,7 @@
         },
         "balls": 0,
         "outs": 2,
-        "strikes": 0
+        "strikes": 2
       },
       {
         "id": 2332,
@@ -643,8 +643,8 @@
         "status": 2,
         "date": "2026-12-21 19:15:00",
         "part": 2,
-        "lastPlayByPlay": "Francisco Urbaez  Out: Rodado al Campo Corto - Primera Base",
-        "atBat": "Thayron Liranzo",
+        "lastPlayByPlay": "Thayron Liranzo Out: Elevado al Jardinero Izquierdo",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -689,7 +689,7 @@
           "record": ""
         },
         "balls": 1,
-        "outs": 2,
+        "outs": 3,
         "strikes": 1
       }
     ],
@@ -19421,19 +19421,19 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 3,
+        "base": 1,
         "status": 2,
         "date": "2026-12-21 19:15:00",
-        "part": 2,
-        "lastPlayByPlay": "Jose Barrero Out: Elevado al Primera Base",
-        "atBat": null,
+        "part": 1,
+        "lastPlayByPlay": "",
+        "atBat": "Oscar Gonzalez",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
         "savingPitcher": null,
-        "roundText": "Baja 4ta",
-        "currentInningNum": 4,
-        "battingTeam": "homeTeam",
+        "roundText": "Alta 5ta",
+        "currentInningNum": 5,
+        "battingTeam": "awayTeam",
         "adImage": null,
         "adLink": "",
         "banner": "",
@@ -19471,7 +19471,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 3,
+        "outs": 0,
         "strikes": 0
       },
       {
@@ -19533,7 +19533,7 @@
         },
         "balls": 0,
         "outs": 2,
-        "strikes": 0
+        "strikes": 2
       },
       {
         "id": 2332,
@@ -19547,8 +19547,8 @@
         "status": 2,
         "date": "2026-12-21 19:15:00",
         "part": 2,
-        "lastPlayByPlay": "Francisco Urbaez  Out: Rodado al Campo Corto - Primera Base",
-        "atBat": "Thayron Liranzo",
+        "lastPlayByPlay": "Thayron Liranzo Out: Elevado al Jardinero Izquierdo",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -19593,7 +19593,7 @@
           "record": ""
         },
         "balls": 1,
-        "outs": 2,
+        "outs": 3,
         "strikes": 1
       }
     ],
@@ -19891,24 +19891,24 @@
       "season_id": 23,
       "status": 2,
       "date": "2026-12-21 19:15:00",
-      "roundText": "Baja 4ta",
-      "currentInningNum": 4,
-      "lastPlayByPlay": "Jose Barrero Out: Elevado al Primera Base",
+      "roundText": "Alta 5ta",
+      "currentInningNum": 5,
+      "lastPlayByPlay": "",
       "counts": {
         "balls": 0,
         "strikes": 0,
-        "outs": 3
+        "outs": 0
       },
       "base_state": {
-        "battingTeam": "homeTeam",
-        "base": 3
+        "battingTeam": "awayTeam",
+        "base": 1
       },
       "base_runners": {
         "on1B": false,
-        "on2B": true,
+        "on2B": false,
         "on3B": false,
-        "runners": 1,
-        "mask": 3
+        "runners": 0,
+        "mask": 1
       },
       "betting": {
         "moneyline": {
@@ -20556,6 +20556,20 @@
               "ts": 1797898904
             }
           ]
+        },
+        {
+          "num": 5,
+          "half": "top",
+          "label": "Alta 5ta",
+          "plays": [
+            {
+              "reference_id": "21216-1-28",
+              "text": "Oscar Gonzalez al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797899073
+            }
+          ]
         }
       ],
       "plays_summary_by_inning": [
@@ -20614,6 +20628,13 @@
           "label": "Baja 4ta",
           "total_plays": 4,
           "scoring_plays": 0
+        },
+        {
+          "num": 5,
+          "half": "top",
+          "label": "Alta 5ta",
+          "total_plays": 1,
+          "scoring_plays": 0
         }
       ],
       "innings_raw": [
@@ -20641,14 +20662,14 @@
         {
           "num": 4,
           "part": 2,
-          "is_last": 1,
+          "is_last": 0,
           "awayTeamRuns": 0,
           "homeTeamRuns": 0
         },
         {
           "num": 5,
           "part": 1,
-          "is_last": 0,
+          "is_last": 1,
           "awayTeamRuns": 0,
           "homeTeamRuns": 0
         },
@@ -20805,7 +20826,7 @@
       "lastPlayByPlay": "M. De la Cruz Ponche (K) ",
       "counts": {
         "balls": 0,
-        "strikes": 0,
+        "strikes": 2,
         "outs": 2
       },
       "base_state": {
@@ -21521,7 +21542,7 @@
           "id": 2330,
           "date": "2026-12-21 19:15:00",
           "status": 2,
-          "roundText": "Baja 4ta",
+          "roundText": "Alta 5ta",
           "awayTeam": {
             "id": 7,
             "name": "Estrellas",
@@ -21637,11 +21658,11 @@
       "date": "2026-12-21 19:15:00",
       "roundText": "Baja 3ra",
       "currentInningNum": 3,
-      "lastPlayByPlay": "Francisco Urbaez  Out: Rodado al Campo Corto - Primera Base",
+      "lastPlayByPlay": "Thayron Liranzo Out: Elevado al Jardinero Izquierdo",
       "counts": {
         "balls": 1,
         "strikes": 1,
-        "outs": 2
+        "outs": 3
       },
       "base_state": {
         "battingTeam": "homeTeam",
@@ -22273,10 +22294,10 @@
             },
             {
               "reference_id": "21232-2-25",
-              "text": "Thayron Liranzo al bate",
+              "text": "Thayron Liranzo Out: Elevado al Jardinero Izquierdo",
               "scored": false,
               "is_primary": true,
-              "ts": 1797898869
+              "ts": 1797899041
             }
           ]
         }
@@ -22395,7 +22416,7 @@
           "id": 2330,
           "date": "2026-12-21 19:15:00",
           "status": 2,
-          "roundText": "Baja 4ta",
+          "roundText": "Alta 5ta",
           "awayTeam": {
             "id": 7,
             "name": "Estrellas",
