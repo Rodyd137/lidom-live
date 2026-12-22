@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2331",
-    "scraped_at": "2026-12-22T00:31:22.871Z",
+    "scraped_at": "2026-12-22T00:32:29.587Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,11 +11,11 @@
     "date": "2026-12-21 19:15:00",
     "roundText": "Baja 3ra",
     "currentInningNum": 3,
-    "lastPlayByPlay": "",
+    "lastPlayByPlay": "Steward Berroa Ponche (K) ",
     "counts": {
       "balls": 0,
       "strikes": 0,
-      "outs": 0
+      "outs": 1
     },
     "base_state": {
       "battingTeam": "homeTeam",
@@ -268,6 +268,17 @@
             "team_id": 3,
             "name": "Rober Moore",
             "abbreviation": "R. Moore",
+            "number": null,
+            "dob": null,
+            "height": "",
+            "image": null,
+            "position": ""
+          },
+          {
+            "id": 6121,
+            "team_id": 3,
+            "name": "Steward Berroa",
+            "abbreviation": "S. Berroa",
             "number": null,
             "dob": null,
             "height": "",
@@ -635,6 +646,27 @@
             "ts": 1797899306
           }
         ]
+      },
+      {
+        "num": 3,
+        "half": "bottom",
+        "label": "Baja 3ra",
+        "plays": [
+          {
+            "reference_id": "21223-2-27",
+            "text": "Steward Berroa Ponche (K) ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797899534
+          },
+          {
+            "reference_id": "21223-2-28",
+            "text": "Geraldo Perdomo al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797899537
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -672,6 +704,13 @@
         "label": "Alta 3ra",
         "total_plays": 6,
         "scoring_plays": 1
+      },
+      {
+        "num": 3,
+        "half": "bottom",
+        "label": "Baja 3ra",
+        "total_plays": 2,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
