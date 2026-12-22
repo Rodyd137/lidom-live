@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2335",
-    "scraped_at": "2026-12-22T23:58:04.578Z",
+    "scraped_at": "2026-12-22T23:59:10.280Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -9,16 +9,16 @@
     "season_id": 23,
     "status": 2,
     "date": "2026-12-22 19:15:00",
-    "roundText": "Alta 3ra",
+    "roundText": "Baja 3ra",
     "currentInningNum": 3,
-    "lastPlayByPlay": "Anderson de los Santos  Out: Rodado al Campo Corto - Primera Base",
+    "lastPlayByPlay": "",
     "counts": {
       "balls": 0,
       "strikes": 0,
-      "outs": 2
+      "outs": 0
     },
     "base_state": {
-      "battingTeam": "awayTeam",
+      "battingTeam": "homeTeam",
       "base": 1
     },
     "base_runners": {
@@ -152,6 +152,17 @@
             "height": "",
             "image": null,
             "position": ""
+          },
+          {
+            "id": 6203,
+            "team_id": 3,
+            "name": "Alfredo Reyes",
+            "abbreviation": "A. Reyes",
+            "number": null,
+            "dob": null,
+            "height": "",
+            "image": null,
+            "position": ""
           }
         ]
       },
@@ -164,7 +175,7 @@
         "permalink": "/equipo/toros-del-este",
         "totals": {
           "R": 4,
-          "H": 4,
+          "H": 6,
           "E": 0,
           "H2": 4
         },
@@ -335,7 +346,7 @@
         },
         "home": {
           "R": 4,
-          "H": 4,
+          "H": 6,
           "E": 0
         }
       },
@@ -587,10 +598,17 @@
           },
           {
             "reference_id": "21259-1-20",
-            "text": "John Garcia al bate",
+            "text": "John Garcia  Out: Rodado al Campo Corto - Primera Base",
             "scored": false,
             "is_primary": true,
-            "ts": 1797983875
+            "ts": 1797983886
+          },
+          {
+            "reference_id": "21259-1-21",
+            "text": "Alfredo Reyes  Out: Rodado al Campo Corto - Primera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797983914
           }
         ]
       }
@@ -628,7 +646,7 @@
         "num": 3,
         "half": "top",
         "label": "Alta 3ra",
-        "total_plays": 2,
+        "total_plays": 3,
         "scoring_plays": 0
       }
     ],
@@ -649,7 +667,7 @@
       },
       {
         "num": 3,
-        "part": 1,
+        "part": 2,
         "is_last": 1,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
