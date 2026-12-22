@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2331",
-    "scraped_at": "2026-12-22T02:10:48.180Z",
+    "scraped_at": "2026-12-22T02:11:54.582Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,22 +11,22 @@
     "date": "2026-12-21 19:15:00",
     "roundText": "Baja 7ma",
     "currentInningNum": 7,
-    "lastPlayByPlay": "",
+    "lastPlayByPlay": "Ezequiel Duran se embasa por Error del Tercera Base",
     "counts": {
       "balls": 0,
-      "strikes": 0,
+      "strikes": 2,
       "outs": 0
     },
     "base_state": {
       "battingTeam": "homeTeam",
-      "base": 1
+      "base": 2
     },
     "base_runners": {
-      "on1B": false,
+      "on1B": true,
       "on2B": false,
       "on3B": false,
-      "runners": 0,
-      "mask": 1
+      "runners": 1,
+      "mask": 2
     },
     "betting": {
       "moneyline": {
@@ -55,7 +55,7 @@
         "totals": {
           "R": 8,
           "H": 12,
-          "E": 0,
+          "E": 2,
           "H2": 7
         },
         "probables": {
@@ -342,7 +342,7 @@
         "away": {
           "R": 8,
           "H": 12,
-          "E": 0
+          "E": 2
         },
         "home": {
           "R": 4,
@@ -961,6 +961,27 @@
             "ts": 1797905280
           }
         ]
+      },
+      {
+        "num": 7,
+        "half": "bottom",
+        "label": "Baja 7ma",
+        "plays": [
+          {
+            "reference_id": "21227-2-64",
+            "text": "Ezequiel Duran se embasa por Error del Tercera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797905479
+          },
+          {
+            "reference_id": "21227-2-65",
+            "text": "Adael Amador al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797905482
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -1054,6 +1075,13 @@
         "label": "Alta 7ma",
         "total_plays": 6,
         "scoring_plays": 1
+      },
+      {
+        "num": 7,
+        "half": "bottom",
+        "label": "Baja 7ma",
+        "total_plays": 2,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
@@ -1126,7 +1154,7 @@
         "id": 2330,
         "date": "2026-12-21 19:15:00",
         "status": 2,
-        "roundText": "Baja 8va",
+        "roundText": "Alta 9na",
         "awayTeam": {
           "id": 7,
           "name": "Estrellas",
