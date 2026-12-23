@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2335",
-    "scraped_at": "2026-12-23T00:01:20.902Z",
+    "scraped_at": "2026-12-23T00:02:26.894Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,11 +11,11 @@
     "date": "2026-12-22 19:15:00",
     "roundText": "Baja 3ra",
     "currentInningNum": 3,
-    "lastPlayByPlay": "",
+    "lastPlayByPlay": "Manuel Peña Out: Elevado al Jardinero Izquierdo",
     "counts": {
       "balls": 0,
       "strikes": 0,
-      "outs": 0
+      "outs": 1
     },
     "base_state": {
       "battingTeam": "homeTeam",
@@ -611,6 +611,34 @@
             "ts": 1797983914
           }
         ]
+      },
+      {
+        "num": 3,
+        "half": "bottom",
+        "label": "Baja 3ra",
+        "plays": [
+          {
+            "reference_id": "21259-2-22",
+            "text": "Rainer Nuñez Sencillo ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797984089
+          },
+          {
+            "reference_id": "21259-2-23",
+            "text": "Manuel Peña Out: Elevado al Jardinero Izquierdo",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797984137
+          },
+          {
+            "reference_id": "21259-2-24",
+            "text": "Carlos Castro al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797984142
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -646,6 +674,13 @@
         "num": 3,
         "half": "top",
         "label": "Alta 3ra",
+        "total_plays": 3,
+        "scoring_plays": 0
+      },
+      {
+        "num": 3,
+        "half": "bottom",
+        "label": "Baja 3ra",
         "total_plays": 3,
         "scoring_plays": 0
       }
@@ -720,7 +755,7 @@
         "id": 2333,
         "date": "2026-12-22 19:15:00",
         "status": 2,
-        "roundText": "Alta 2da",
+        "roundText": "Baja 2da",
         "awayTeam": {
           "id": 4,
           "name": "Leones",
