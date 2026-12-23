@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2333",
-    "scraped_at": "2026-12-23T01:19:51.494Z",
+    "scraped_at": "2026-12-23T01:20:58.492Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,22 +11,22 @@
     "date": "2026-12-22 19:15:00",
     "roundText": "Baja 5ta",
     "currentInningNum": 5,
-    "lastPlayByPlay": "T. Casas Doble! Jardinero Central",
+    "lastPlayByPlay": "Ronny Mauricio Golpeado por Pelota ",
     "counts": {
       "balls": 0,
-      "strikes": 2,
+      "strikes": 0,
       "outs": 0
     },
     "base_state": {
       "battingTeam": "homeTeam",
-      "base": 3
+      "base": 5
     },
     "base_runners": {
-      "on1B": false,
+      "on1B": true,
       "on2B": true,
       "on3B": false,
-      "runners": 1,
-      "mask": 3
+      "runners": 2,
+      "mask": 5
     },
     "betting": {
       "moneyline": {
@@ -857,10 +857,17 @@
           },
           {
             "reference_id": "21243-2-50",
-            "text": "Ronny Mauricio al bate",
+            "text": "Ronny Mauricio Golpeado por Pelota ",
             "scored": false,
             "is_primary": true,
-            "ts": 1797988724
+            "ts": 1797988841
+          },
+          {
+            "reference_id": "21243-2-51",
+            "text": "Francisco Mejia al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797988848
           }
         ]
       }
@@ -933,7 +940,7 @@
         "num": 5,
         "half": "bottom",
         "label": "Baja 5ta",
-        "total_plays": 2,
+        "total_plays": 3,
         "scoring_plays": 0
       }
     ],
