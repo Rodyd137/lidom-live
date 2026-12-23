@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2335",
-    "scraped_at": "2026-12-23T01:00:13.581Z",
+    "scraped_at": "2026-12-23T01:01:19.258Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,22 +11,22 @@
     "date": "2026-12-22 19:15:00",
     "roundText": "Baja 6ta",
     "currentInningNum": 6,
-    "lastPlayByPlay": "",
+    "lastPlayByPlay": "Mike Rosario Golpeado por Pelota ",
     "counts": {
-      "balls": 0,
-      "strikes": 1,
+      "balls": 2,
+      "strikes": 0,
       "outs": 0
     },
     "base_state": {
       "battingTeam": "homeTeam",
-      "base": 1
+      "base": 2
     },
     "base_runners": {
-      "on1B": false,
+      "on1B": true,
       "on2B": false,
       "on3B": false,
-      "runners": 0,
-      "mask": 1
+      "runners": 1,
+      "mask": 2
     },
     "betting": {
       "moneyline": {
@@ -828,6 +828,27 @@
             "ts": 1797987415
           }
         ]
+      },
+      {
+        "num": 6,
+        "half": "bottom",
+        "label": "Baja 6ta",
+        "plays": [
+          {
+            "reference_id": "21262-2-46",
+            "text": "Mike Rosario Golpeado por Pelota ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797987632
+          },
+          {
+            "reference_id": "21262-2-47",
+            "text": "Bladimir Restituyo  al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797987639
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -906,6 +927,13 @@
         "half": "top",
         "label": "Alta 6ta",
         "total_plays": 5,
+        "scoring_plays": 0
+      },
+      {
+        "num": 6,
+        "half": "bottom",
+        "label": "Baja 6ta",
+        "total_plays": 2,
         "scoring_plays": 0
       }
     ],
@@ -995,8 +1023,8 @@
           "name": "Tigres",
           "abbr": "TL",
           "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/9888ecc384811ab5781b0310ae9401a9.png",
-          "runs": 5,
-          "hits": 5,
+          "runs": 7,
+          "hits": 6,
           "errors": 1,
           "permalink": "/equipo/tigres-del-licey"
         }
