@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2335",
-    "scraped_at": "2026-12-23T01:46:00.234Z",
+    "scraped_at": "2026-12-23T01:47:05.792Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -9,16 +9,16 @@
     "season_id": 23,
     "status": 2,
     "date": "2026-12-22 19:15:00",
-    "roundText": "Alta 8va",
+    "roundText": "Baja 8va",
     "currentInningNum": 8,
-    "lastPlayByPlay": "Fernando Peguero Base por Bolas ",
+    "lastPlayByPlay": "",
     "counts": {
       "balls": 0,
       "strikes": 0,
-      "outs": 3
+      "outs": 0
     },
     "base_state": {
-      "battingTeam": "awayTeam",
+      "battingTeam": "homeTeam",
       "base": 1
     },
     "base_runners": {
@@ -976,10 +976,24 @@
           },
           {
             "reference_id": "21264-1-62",
-            "text": "Jhon Núñez al bate",
+            "text": "Jhon Núñez Out: Elevado al Segunda Base",
             "scored": false,
             "is_primary": true,
-            "ts": 1797990347
+            "ts": 1797990360
+          },
+          {
+            "reference_id": "21264-1-63",
+            "text": "Alberto Rodriguez Golpeado por Pelota Carrera Empujada",
+            "scored": true,
+            "is_primary": true,
+            "ts": 1797990377
+          },
+          {
+            "reference_id": "21264-1-64",
+            "text": "Jorge Bonifacio Ponche (K) ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797990383
           }
         ]
       }
@@ -1087,8 +1101,8 @@
         "num": 8,
         "half": "top",
         "label": "Alta 8va",
-        "total_plays": 5,
-        "scoring_plays": 0
+        "total_plays": 7,
+        "scoring_plays": 1
       }
     ],
     "innings_raw": [
@@ -1143,7 +1157,7 @@
       },
       {
         "num": 8,
-        "part": 1,
+        "part": 2,
         "is_last": 1,
         "awayTeamRuns": 1,
         "homeTeamRuns": 0
