@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-23T01:26:22.312Z",
+    "scraped_at": "2026-12-23T01:27:27.896Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -533,7 +533,10 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": "",
+        "gameAlert": {
+          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/5a81ade1bc235d3d3edaf9081cba9bdd.png",
+          "text": "Cambio de Lanzador"
+        },
         "awayTeam": {
           "id": 4,
           "name": "Leones",
@@ -582,8 +585,8 @@
         "status": 2,
         "date": "2026-12-22 19:15:00",
         "part": 2,
-        "lastPlayByPlay": "Thayron Liranzo Base por Bolas ",
-        "atBat": "Rainer Nuñez",
+        "lastPlayByPlay": "Rainer Nuñez Ponche (K) ",
+        "atBat": "Manuel Peña",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -627,9 +630,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 2,
-        "outs": 0,
-        "strikes": 2
+        "balls": 0,
+        "outs": 1,
+        "strikes": 0
       },
       {
         "id": 2336,
@@ -19673,8 +19676,8 @@
         "status": 2,
         "date": "2026-12-22 19:15:00",
         "part": 2,
-        "lastPlayByPlay": "Thayron Liranzo Base por Bolas ",
-        "atBat": "Rainer Nuñez",
+        "lastPlayByPlay": "Rainer Nuñez Ponche (K) ",
+        "atBat": "Manuel Peña",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -21028,7 +21031,7 @@
       "date": "2026-12-22 19:15:00",
       "roundText": "Baja 7ma",
       "currentInningNum": 7,
-      "lastPlayByPlay": "Thayron Liranzo Base por Bolas ",
+      "lastPlayByPlay": "Rainer Nuñez Ponche (K) ",
       "counts": {
         "balls": 0,
         "strikes": 0,
@@ -21937,10 +21940,17 @@
             },
             {
               "reference_id": "21263-2-55",
-              "text": "Rainer Nuñez al bate",
+              "text": "Rainer Nuñez Ponche (K) ",
               "scored": false,
               "is_primary": true,
-              "ts": 1797988980
+              "ts": 1797989188
+            },
+            {
+              "reference_id": "21263-2-56",
+              "text": "Manuel Peña al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1797989194
             }
           ]
         }
@@ -22041,7 +22051,7 @@
           "num": 7,
           "half": "bottom",
           "label": "Baja 7ma",
-          "total_plays": 2,
+          "total_plays": 3,
           "scoring_plays": 0
         }
       ],
