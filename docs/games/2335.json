@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2335",
-    "scraped_at": "2026-12-23T00:29:40.754Z",
+    "scraped_at": "2026-12-23T00:30:45.876Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,10 +11,10 @@
     "date": "2026-12-22 19:15:00",
     "roundText": "Alta 5ta",
     "currentInningNum": 5,
-    "lastPlayByPlay": "",
+    "lastPlayByPlay": "Jorge Bonifacio se embasa por Error del Tercera Base",
     "counts": {
-      "balls": 0,
-      "strikes": 1,
+      "balls": 1,
+      "strikes": 2,
       "outs": 0
     },
     "base_state": {
@@ -702,6 +702,27 @@
             "ts": 1797985599
           }
         ]
+      },
+      {
+        "num": 5,
+        "half": "top",
+        "label": "Alta 5ta",
+        "plays": [
+          {
+            "reference_id": "21261-1-32",
+            "text": "Jorge Bonifacio se embasa por Error del Tercera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797985796
+          },
+          {
+            "reference_id": "21261-1-33",
+            "text": "Abran Almonte al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797985799
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -759,6 +780,13 @@
         "half": "bottom",
         "label": "Baja 4ta",
         "total_plays": 4,
+        "scoring_plays": 0
+      },
+      {
+        "num": 5,
+        "half": "top",
+        "label": "Alta 5ta",
+        "total_plays": 2,
         "scoring_plays": 0
       }
     ],
