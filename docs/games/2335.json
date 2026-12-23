@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2335",
-    "scraped_at": "2026-12-23T01:49:16.793Z",
+    "scraped_at": "2026-12-23T01:50:22.450Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,22 +11,22 @@
     "date": "2026-12-22 19:15:00",
     "roundText": "Baja 8va",
     "currentInningNum": 8,
-    "lastPlayByPlay": "",
+    "lastPlayByPlay": "Mike Rosario Doble! ",
     "counts": {
-      "balls": 1,
-      "strikes": 1,
+      "balls": 0,
+      "strikes": 0,
       "outs": 0
     },
     "base_state": {
       "battingTeam": "homeTeam",
-      "base": 1
+      "base": 3
     },
     "base_runners": {
       "on1B": false,
-      "on2B": false,
+      "on2B": true,
       "on3B": false,
-      "runners": 0,
-      "mask": 1
+      "runners": 1,
+      "mask": 3
     },
     "betting": {
       "moneyline": {
@@ -1004,10 +1004,17 @@
         "plays": [
           {
             "reference_id": "21264-2-65",
-            "text": "Mike Rosario al bate",
+            "text": "Mike Rosario Doble! ",
             "scored": false,
             "is_primary": true,
-            "ts": 1797990520
+            "ts": 1797990589
+          },
+          {
+            "reference_id": "21264-2-66",
+            "text": "Bladimir Restituyo  al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797990598
           }
         ]
       }
@@ -1122,7 +1129,7 @@
         "num": 8,
         "half": "bottom",
         "label": "Baja 8va",
-        "total_plays": 1,
+        "total_plays": 2,
         "scoring_plays": 0
       }
     ],
