@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2333",
-    "scraped_at": "2026-12-23T01:17:39.990Z",
+    "scraped_at": "2026-12-23T01:18:45.897Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,7 +11,7 @@
     "date": "2026-12-22 19:15:00",
     "roundText": "Baja 5ta",
     "currentInningNum": 5,
-    "lastPlayByPlay": "",
+    "lastPlayByPlay": "T. Casas Doble! Jardinero Central",
     "counts": {
       "balls": 0,
       "strikes": 0,
@@ -19,14 +19,14 @@
     },
     "base_state": {
       "battingTeam": "homeTeam",
-      "base": 1
+      "base": 3
     },
     "base_runners": {
       "on1B": false,
-      "on2B": false,
+      "on2B": true,
       "on3B": false,
-      "runners": 0,
-      "mask": 1
+      "runners": 1,
+      "mask": 3
     },
     "betting": {
       "moneyline": {
@@ -59,7 +59,7 @@
           "H2": 6
         },
         "probables": {
-          "pitcher": "Jarlin Garcia",
+          "pitcher": "Derek West ",
           "era": "",
           "record": "",
           "debut": false
@@ -175,7 +175,7 @@
         "permalink": "/equipo/tigres-del-licey",
         "totals": {
           "R": 8,
-          "H": 7,
+          "H": 8,
           "E": 1,
           "H2": 8
         },
@@ -346,7 +346,7 @@
         },
         "home": {
           "R": 8,
-          "H": 7,
+          "H": 8,
           "E": 1
         }
       },
@@ -842,6 +842,20 @@
             "ts": 1797988528
           }
         ]
+      },
+      {
+        "num": 5,
+        "half": "bottom",
+        "label": "Baja 5ta",
+        "plays": [
+          {
+            "reference_id": "21243-2-49",
+            "text": "T. Casas Doble! Jardinero Central",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797988721
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -906,6 +920,13 @@
         "half": "top",
         "label": "Alta 5ta",
         "total_plays": 4,
+        "scoring_plays": 0
+      },
+      {
+        "num": 5,
+        "half": "bottom",
+        "label": "Baja 5ta",
+        "total_plays": 1,
         "scoring_plays": 0
       }
     ],
