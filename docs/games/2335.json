@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2335",
-    "scraped_at": "2026-12-23T01:22:02.484Z",
+    "scraped_at": "2026-12-23T01:23:08.499Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,7 +11,7 @@
     "date": "2026-12-22 19:15:00",
     "roundText": "Baja 7ma",
     "currentInningNum": 7,
-    "lastPlayByPlay": "",
+    "lastPlayByPlay": "Thayron Liranzo Base por Bolas ",
     "counts": {
       "balls": 0,
       "strikes": 0,
@@ -19,14 +19,14 @@
     },
     "base_state": {
       "battingTeam": "homeTeam",
-      "base": 1
+      "base": 2
     },
     "base_runners": {
-      "on1B": false,
+      "on1B": true,
       "on2B": false,
       "on3B": false,
-      "runners": 0,
-      "mask": 1
+      "runners": 1,
+      "mask": 2
     },
     "betting": {
       "moneyline": {
@@ -905,6 +905,27 @@
             "ts": 1797988718
           }
         ]
+      },
+      {
+        "num": 7,
+        "half": "bottom",
+        "label": "Baja 7ma",
+        "plays": [
+          {
+            "reference_id": "21263-2-54",
+            "text": "Thayron Liranzo Base por Bolas ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797988977
+          },
+          {
+            "reference_id": "21263-2-55",
+            "text": "Rainer Nuñez al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1797988980
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -997,6 +1018,13 @@
         "half": "top",
         "label": "Alta 7ma",
         "total_plays": 3,
+        "scoring_plays": 0
+      },
+      {
+        "num": 7,
+        "half": "bottom",
+        "label": "Baja 7ma",
+        "total_plays": 2,
         "scoring_plays": 0
       }
     ],
