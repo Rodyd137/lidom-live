@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-28T00:21:29.921Z",
+    "scraped_at": "2026-12-28T00:22:35.282Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -273,10 +273,7 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": {
-          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/5a81ade1bc235d3d3edaf9081cba9bdd.png",
-          "text": "Cambio de Lanzador"
-        },
+        "gameAlert": "",
         "awayTeam": {
           "id": 4,
           "name": "Leones",
@@ -304,7 +301,7 @@
           "runs_half": 1,
           "errors": 0,
           "hits": 5,
-          "pitcher": "Carlos Vargas",
+          "pitcher": "Andrew Perez",
           "era": "",
           "debut": 0,
           "record": ""
@@ -325,8 +322,8 @@
         "status": 2,
         "date": "2026-12-27 17:00:00",
         "part": 1,
-        "lastPlayByPlay": "",
-        "atBat": "Steward Berroa",
+        "lastPlayByPlay": "Steward Berroa Ponche (K) ",
+        "atBat": "Geraldo Perdomo",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -371,8 +368,8 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 0,
-        "strikes": 1
+        "outs": 1,
+        "strikes": 0
       }
     ],
     "upcoming": [
@@ -21746,10 +21743,7 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": {
-          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/5a81ade1bc235d3d3edaf9081cba9bdd.png",
-          "text": "Cambio de Lanzador"
-        },
+        "gameAlert": "",
         "awayTeam": {
           "id": 4,
           "name": "Leones",
@@ -21777,7 +21771,7 @@
           "runs_half": 1,
           "errors": 0,
           "hits": 5,
-          "pitcher": "Carlos Vargas",
+          "pitcher": "Andrew Perez",
           "era": "",
           "debut": 0,
           "record": ""
@@ -21798,8 +21792,8 @@
         "status": 2,
         "date": "2026-12-27 17:00:00",
         "part": 1,
-        "lastPlayByPlay": "",
-        "atBat": "Steward Berroa",
+        "lastPlayByPlay": "Steward Berroa Ponche (K) ",
+        "atBat": "Geraldo Perdomo",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -21843,9 +21837,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 1,
-        "outs": 0,
-        "strikes": 1
+        "balls": 0,
+        "outs": 1,
+        "strikes": 0
       }
     ],
     "2026-12-28": [
@@ -24244,7 +24238,7 @@
             "H2": 1
           },
           "probables": {
-            "pitcher": "Carlos Vargas",
+            "pitcher": "Andrew Perez",
             "era": "",
             "record": "",
             "debut": false
@@ -25468,11 +25462,11 @@
       "date": "2026-12-27 17:00:00",
       "roundText": "Alta 9na",
       "currentInningNum": 9,
-      "lastPlayByPlay": "",
+      "lastPlayByPlay": "Steward Berroa Ponche (K) ",
       "counts": {
         "balls": 0,
-        "strikes": 1,
-        "outs": 0
+        "strikes": 0,
+        "outs": 1
       },
       "base_state": {
         "battingTeam": "awayTeam",
@@ -26496,10 +26490,17 @@
           "plays": [
             {
               "reference_id": "21542-1-71",
-              "text": "Steward Berroa al bate",
+              "text": "Steward Berroa Ponche (K) ",
               "scored": false,
               "is_primary": true,
-              "ts": 1798417283
+              "ts": 1798417322
+            },
+            {
+              "reference_id": "21542-1-72",
+              "text": "Geraldo Perdomo al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1798417339
             }
           ]
         }
@@ -26621,7 +26622,7 @@
           "num": 9,
           "half": "top",
           "label": "Alta 9na",
-          "total_plays": 1,
+          "total_plays": 2,
           "scoring_plays": 0
         }
       ],
