@@ -1,32 +1,32 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2361",
-    "scraped_at": "2026-12-27T20:37:33.693Z",
+    "scraped_at": "2026-12-28T00:18:15.832Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
     "id": 2361,
     "season_id": 23,
-    "status": 3,
+    "status": 2,
     "date": "2026-12-27 17:00:00",
-    "roundText": "Alta 1ra",
-    "currentInningNum": 1,
-    "lastPlayByPlay": "",
+    "roundText": "Alta 10ma",
+    "currentInningNum": 10,
+    "lastPlayByPlay": "Victor Robles Sencillo y 1 Carrera Impulsada ",
     "counts": {
       "balls": 0,
       "strikes": 0,
-      "outs": 0
+      "outs": 1
     },
     "base_state": {
       "battingTeam": "awayTeam",
-      "base": 1
+      "base": 2
     },
     "base_runners": {
-      "on1B": false,
+      "on1B": true,
       "on2B": false,
       "on3B": false,
-      "runners": 0,
-      "mask": 1
+      "runners": 1,
+      "mask": 2
     },
     "betting": {
       "moneyline": {
@@ -53,13 +53,13 @@
         "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/3657a463e594aec7d83697355ad2e541.png",
         "permalink": "/equipo/leones-del-escogido",
         "totals": {
-          "R": 0,
-          "H": 0,
-          "E": 0,
-          "H2": 0
+          "R": 4,
+          "H": 9,
+          "E": 3,
+          "H2": 3
         },
         "probables": {
-          "pitcher": "Winston Santos",
+          "pitcher": "Robinson Martinez",
           "era": "",
           "record": "",
           "debut": false
@@ -132,10 +132,10 @@
             "position": ""
           },
           {
-            "id": 6078,
+            "id": 6117,
             "team_id": 4,
-            "name": "Vidal Brujan",
-            "abbreviation": "Vidal Brujan",
+            "name": "Jonathan Guzman",
+            "abbreviation": "Jonathan Guzman",
             "number": null,
             "dob": null,
             "height": "",
@@ -154,10 +154,10 @@
             "position": ""
           },
           {
-            "id": 6386,
+            "id": 6154,
             "team_id": 4,
-            "name": "Miguel Amaya",
-            "abbreviation": "Miguel Amaya",
+            "name": "M. De la Cruz",
+            "abbreviation": "M. De la Cruz",
             "number": null,
             "dob": null,
             "height": "",
@@ -174,13 +174,13 @@
         "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/9888ecc384811ab5781b0310ae9401a9.png",
         "permalink": "/equipo/tigres-del-licey",
         "totals": {
-          "R": 0,
-          "H": 0,
+          "R": 3,
+          "H": 5,
           "E": 0,
-          "H2": 0
+          "H2": 1
         },
         "probables": {
-          "pitcher": "Adonis Medina",
+          "pitcher": "Carlos Vargas",
           "era": "",
           "record": "",
           "debut": false
@@ -293,7 +293,7 @@
       "innings": [
         {
           "num": 1,
-          "away": 0,
+          "away": 3,
           "home": 0
         },
         {
@@ -304,7 +304,7 @@
         {
           "num": 3,
           "away": 0,
-          "home": 0
+          "home": 1
         },
         {
           "num": 4,
@@ -329,24 +329,29 @@
         {
           "num": 8,
           "away": 0,
-          "home": 0
+          "home": 2
         },
         {
           "num": 9,
           "away": 0,
           "home": 0
+        },
+        {
+          "num": 10,
+          "away": 1,
+          "home": 0
         }
       ],
-      "extras": false,
+      "extras": true,
       "totals": {
         "away": {
-          "R": 0,
-          "H": 0,
-          "E": 0
+          "R": 4,
+          "H": 9,
+          "E": 3
         },
         "home": {
-          "R": 0,
-          "H": 0,
+          "R": 3,
+          "H": 5,
           "E": 0
         }
       },
@@ -354,39 +359,43 @@
         "away": [
           {
             "num": 1,
-            "R": 0
+            "R": 3
           },
           {
             "num": 2,
-            "R": 0
+            "R": 3
           },
           {
             "num": 3,
-            "R": 0
+            "R": 3
           },
           {
             "num": 4,
-            "R": 0
+            "R": 3
           },
           {
             "num": 5,
-            "R": 0
+            "R": 3
           },
           {
             "num": 6,
-            "R": 0
+            "R": 3
           },
           {
             "num": 7,
-            "R": 0
+            "R": 3
           },
           {
             "num": 8,
-            "R": 0
+            "R": 3
           },
           {
             "num": 9,
-            "R": 0
+            "R": 3
+          },
+          {
+            "num": 10,
+            "R": 4
           }
         ],
         "home": [
@@ -400,99 +409,896 @@
           },
           {
             "num": 3,
-            "R": 0
+            "R": 1
           },
           {
             "num": 4,
-            "R": 0
+            "R": 1
           },
           {
             "num": 5,
-            "R": 0
+            "R": 1
           },
           {
             "num": 6,
-            "R": 0
+            "R": 1
           },
           {
             "num": 7,
-            "R": 0
+            "R": 1
           },
           {
             "num": 8,
-            "R": 0
+            "R": 3
           },
           {
             "num": 9,
-            "R": 0
+            "R": 3
+          },
+          {
+            "num": 10,
+            "R": 3
           }
         ]
       }
     },
-    "plays_by_inning": [],
-    "plays_summary_by_inning": [],
+    "plays_by_inning": [
+      {
+        "num": 1,
+        "half": "top",
+        "label": "Alta 1ra",
+        "plays": [
+          {
+            "reference_id": "21525-1-1",
+            "text": "Victor Robles Sencillo Jardinero Central",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798405578
+          },
+          {
+            "reference_id": "21525-1-2",
+            "text": "Erik Gonzales Doble! 1 Carrera Impulsada ",
+            "scored": true,
+            "is_primary": true,
+            "ts": 1798405737
+          },
+          {
+            "reference_id": "21525-1-3",
+            "text": "Marco Hernandez Doble! 1 Carrera Impulsada ",
+            "scored": true,
+            "is_primary": true,
+            "ts": 1798405875
+          },
+          {
+            "reference_id": "21525-1-4",
+            "text": "Carlos Santana  Out: Rodado al Primera Base - (Sin Asistencia)",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798406029
+          },
+          {
+            "reference_id": "21525-1-5",
+            "text": "Gregory Polanco  Out: Rodado al Primera Base - (Sin Asistencia) - Carrera Empujada",
+            "scored": true,
+            "is_primary": true,
+            "ts": 1798406086
+          },
+          {
+            "reference_id": "21525-1-6",
+            "text": "Yamaico Navarro se embasa por Error del Primera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798406207
+          },
+          {
+            "reference_id": "21525-1-7",
+            "text": "Vidal Brujan Ponche (K) ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798406352
+          }
+        ]
+      },
+      {
+        "num": 1,
+        "half": "bottom",
+        "label": "Baja 1ra",
+        "plays": [
+          {
+            "reference_id": "21525-2-8",
+            "text": "Gustavo Nuñez Out: Línea al Jardinero Izquierdo",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798406653
+          },
+          {
+            "reference_id": "21525-2-9",
+            "text": "Sergio Alcantara Out: Elevado al Jardinero Derecho ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798406724
+          },
+          {
+            "reference_id": "21525-2-10",
+            "text": "Noelvi Marte Ponche (K) ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798406897
+          }
+        ]
+      },
+      {
+        "num": 2,
+        "half": "top",
+        "label": "Alta 2da",
+        "plays": [
+          {
+            "reference_id": "21526-1-11",
+            "text": "Gilberto Celestino  Out: Rodado al Segunda Base - Primera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798407128
+          },
+          {
+            "reference_id": "21526-1-12",
+            "text": "Miguel Amaya Out: Elevado al Tercera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798407182
+          },
+          {
+            "reference_id": "21526-1-15",
+            "text": "Victor Robles Out: Elevado al Jardinero Central",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798407466
+          }
+        ]
+      },
+      {
+        "num": 2,
+        "half": "bottom",
+        "label": "Baja 2da",
+        "plays": [
+          {
+            "reference_id": "21526-2-16",
+            "text": "T. Casas  Out: Rodado al Campo Corto - Primera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798407697
+          },
+          {
+            "reference_id": "21526-2-17",
+            "text": "E. Olivares   Out: Rodado al Campo Corto - Primera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798407807
+          },
+          {
+            "reference_id": "21526-2-18",
+            "text": "Francisco Mejia Ponche (K) ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798407905
+          }
+        ]
+      },
+      {
+        "num": 3,
+        "half": "top",
+        "label": "Alta 3ra",
+        "plays": [
+          {
+            "reference_id": "21527-1-19",
+            "text": "Erik Gonzales  Out: Rodado al Lanzador - Primera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798408154
+          },
+          {
+            "reference_id": "21527-1-20",
+            "text": "Marco Hernandez Ponche (K) ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798408269
+          },
+          {
+            "reference_id": "21527-1-21",
+            "text": "Carlos Santana Ponche (K) ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798408384
+          }
+        ]
+      },
+      {
+        "num": 3,
+        "half": "bottom",
+        "label": "Baja 3ra",
+        "plays": [
+          {
+            "reference_id": "21527-2-22",
+            "text": "Ronny Mauricio  Out: Rodado al Campo Corto - Primera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798408628
+          },
+          {
+            "reference_id": "21527-2-24",
+            "text": "Miguel Andujar Doble Play! Jardinero Izquierdo",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798408764
+          },
+          {
+            "reference_id": "21527-2-25",
+            "text": "E. Florial Cuadrangular! Jardinero Derecho ",
+            "scored": true,
+            "is_primary": true,
+            "ts": 1798408897
+          },
+          {
+            "reference_id": "21527-2-26",
+            "text": "Gustavo Nuñez  Out: Rodado al Campo Corto - Primera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798409026
+          }
+        ]
+      },
+      {
+        "num": 4,
+        "half": "top",
+        "label": "Alta 4ta",
+        "plays": [
+          {
+            "reference_id": "21528-1-27",
+            "text": "Gregory Polanco Doble! Jardinero Central",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798409266
+          },
+          {
+            "reference_id": "21528-1-28",
+            "text": "Yamaico Navarro Base por Bolas ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798409477
+          },
+          {
+            "reference_id": "21528-1-29",
+            "text": "Vidal Brujan Out: Elevado al Jardinero Izquierdo",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798409889
+          },
+          {
+            "reference_id": "21528-1-30",
+            "text": "Gilberto Celestino  Out: Rodado al Campo Corto - Segunda Base - Primera Base - Doble Play!",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798409904
+          }
+        ]
+      },
+      {
+        "num": 4,
+        "half": "bottom",
+        "label": "Baja 4ta",
+        "plays": [
+          {
+            "reference_id": "21528-2-31",
+            "text": "Sergio Alcantara  Out: Rodado al Segunda Base - Primera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798410067
+          },
+          {
+            "reference_id": "21528-2-32",
+            "text": "Noelvi Marte  Out: Rodado al Lanzador - Primera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798410166
+          },
+          {
+            "reference_id": "21528-2-33",
+            "text": "T. Casas  Out: Rodado al Lanzador - Primera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798410254
+          }
+        ]
+      },
+      {
+        "num": 5,
+        "half": "top",
+        "label": "Alta 5ta",
+        "plays": [
+          {
+            "reference_id": "21529-1-34",
+            "text": "Miguel Amaya Out: Elevado al Jardinero Izquierdo",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798410496
+          },
+          {
+            "reference_id": "21529-1-35",
+            "text": "Victor Robles Out: Elevado al Jardinero Central",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798410575
+          },
+          {
+            "reference_id": "21529-1-36",
+            "text": "Erik Gonzales  Out: Rodado al Campo Corto - Primera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798410645
+          }
+        ]
+      },
+      {
+        "num": 5,
+        "half": "bottom",
+        "label": "Baja 5ta",
+        "plays": [
+          {
+            "reference_id": "21529-2-37",
+            "text": "E. Olivares  Sencillo Campo Corto",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798410912
+          },
+          {
+            "reference_id": "21529-2-38",
+            "text": "Francisco Mejia Out: Elevado al Jardinero Central",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798410995
+          },
+          {
+            "reference_id": "21529-2-39",
+            "text": "Ronny Mauricio Out: Elevado al Jardinero Central",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798411092
+          },
+          {
+            "reference_id": "21529-2-40",
+            "text": "Miguel Andujar Ponche (K) ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798411201
+          }
+        ]
+      },
+      {
+        "num": 6,
+        "half": "top",
+        "label": "Alta 6ta",
+        "plays": [
+          {
+            "reference_id": "21530-1-41",
+            "text": "Marco Hernandez Sencillo Lanzador",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798411419
+          },
+          {
+            "reference_id": "21530-1-42",
+            "text": "Carlos Santana Ponche (K) ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798411615
+          },
+          {
+            "reference_id": "21530-1-42-311587",
+            "text": "Marco Hernandez Out Robando Base! Receptor - Segunda Base",
+            "scored": false,
+            "is_primary": false,
+            "ts": 1798411741
+          },
+          {
+            "reference_id": "21530-1-43",
+            "text": "Gregory Polanco Out: Elevado al Jardinero Central",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798411827
+          }
+        ]
+      },
+      {
+        "num": 6,
+        "half": "bottom",
+        "label": "Baja 6ta",
+        "plays": [
+          {
+            "reference_id": "21530-2-44",
+            "text": "E. Florial  Out: Rodado al Segunda Base - Primera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798412126
+          },
+          {
+            "reference_id": "21530-2-45",
+            "text": "Gustavo Nuñez  Out: Rodado al Segunda Base - Primera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798412239
+          },
+          {
+            "reference_id": "21530-2-46",
+            "text": "Sergio Alcantara Sencillo Jardinero Central",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798412375
+          },
+          {
+            "reference_id": "21530-2-47",
+            "text": "Noelvi Marte Out: Línea al Jardinero Izquierdo",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798412659
+          }
+        ]
+      },
+      {
+        "num": 7,
+        "half": "top",
+        "label": "Alta 7ma",
+        "plays": [
+          {
+            "reference_id": "21531-1-48",
+            "text": "Yamaico Navarro Ponche (K) ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798413002
+          },
+          {
+            "reference_id": "21531-1-49",
+            "text": "Vidal Brujan Sencillo Tercera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798413109
+          },
+          {
+            "reference_id": "21531-1-50",
+            "text": "Gilberto Celestino Ponche (K) ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798413390
+          },
+          {
+            "reference_id": "21531-1-51",
+            "text": "Miguel Amaya Golpeado por Pelota ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798413469
+          },
+          {
+            "reference_id": "21531-1-51-311629",
+            "text": "Vidal Brujan Robo de Base Tercera Base",
+            "scored": false,
+            "is_primary": false,
+            "ts": 1798413658
+          },
+          {
+            "reference_id": "21531-1-52",
+            "text": "Victor Robles Ponche (K) ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798413697
+          }
+        ]
+      },
+      {
+        "num": 7,
+        "half": "bottom",
+        "label": "Baja 7ma",
+        "plays": [
+          {
+            "reference_id": "21531-2-53",
+            "text": "T. Casas Ponche (K) ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798413947
+          },
+          {
+            "reference_id": "21531-2-54",
+            "text": "E. Olivares  Out: Elevado al Jardinero Derecho ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798414057
+          },
+          {
+            "reference_id": "21531-2-55",
+            "text": "Francisco Mejia Ponche (K) ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798414150
+          }
+        ]
+      },
+      {
+        "num": 8,
+        "half": "top",
+        "label": "Alta 8va",
+        "plays": [
+          {
+            "reference_id": "21532-1-56",
+            "text": "Erik Gonzales  Out: Rodado al Tercera Base - Primera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798414417
+          },
+          {
+            "reference_id": "21532-1-57",
+            "text": "Marco Hernandez  Out: Rodado al Primera Base - Lanzador",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798414517
+          },
+          {
+            "reference_id": "21532-1-58",
+            "text": "Carlos Santana  Out: Rodado al Segunda Base - Primera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798414676
+          }
+        ]
+      },
+      {
+        "num": 8,
+        "half": "bottom",
+        "label": "Baja 8va",
+        "plays": [
+          {
+            "reference_id": "21532-2-59",
+            "text": "Ronny Mauricio Doble! Jardinero Central",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798414905
+          },
+          {
+            "reference_id": "21532-2-60",
+            "text": "Miguel Andujar Doble! 1 Carrera Impulsada ",
+            "scored": true,
+            "is_primary": true,
+            "ts": 1798415018
+          },
+          {
+            "reference_id": "21532-2-61",
+            "text": "E. Florial Ponche (K) ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798415279
+          },
+          {
+            "reference_id": "21532-2-62",
+            "text": "Gustavo Nuñez Out: Elevado al Lanzador",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798415400
+          },
+          {
+            "reference_id": "21532-2-63",
+            "text": "Sergio Alcantara se embasa por Error del Lanzador - Carrera Empujada",
+            "scored": true,
+            "is_primary": true,
+            "ts": 1798415523
+          },
+          {
+            "reference_id": "21532-2-64",
+            "text": "Noelvi Marte Out: Elevado al Primera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798415586
+          }
+        ]
+      },
+      {
+        "num": 9,
+        "half": "top",
+        "label": "Alta 9na",
+        "plays": [
+          {
+            "reference_id": "21533-1-65",
+            "text": "Gregory Polanco Ponche (K) ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798415885
+          },
+          {
+            "reference_id": "21533-1-66",
+            "text": "Yamaico Navarro Sencillo Jardinero Central",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798415952
+          },
+          {
+            "reference_id": "21533-1-67",
+            "text": "Jonathan Guzman Out! Rodado de Selección.  Tercera Base - Segunda Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798416047
+          },
+          {
+            "reference_id": "21533-1-68",
+            "text": "Gilberto Celestino  Out: Rodado al Tercera Base - Primera Base",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798416078
+          }
+        ]
+      },
+      {
+        "num": 9,
+        "half": "bottom",
+        "label": "Baja 9na",
+        "plays": [
+          {
+            "reference_id": "21533-2-69",
+            "text": "T. Casas Base por Bolas ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798416422
+          },
+          {
+            "reference_id": "21533-2-70",
+            "text": "E. Olivares   Out: Rodado al Campo Corto - Segunda Base - Primera Base - Doble Play!",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798416516
+          },
+          {
+            "reference_id": "21533-2-71",
+            "text": "Francisco Mejia Ponche (K) ",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798416646
+          }
+        ]
+      },
+      {
+        "num": 10,
+        "half": "top",
+        "label": "Alta 10ma",
+        "plays": [
+          {
+            "reference_id": "21849-1-72",
+            "text": "M. De la Cruz Out: Elevado al Jardinero Izquierdo",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798416904
+          },
+          {
+            "reference_id": "21849-1-72-311712",
+            "text": "Gilberto Celestino Tercera Base Wild Pitch",
+            "scored": false,
+            "is_primary": false,
+            "ts": 1798417003
+          },
+          {
+            "reference_id": "21849-1-73",
+            "text": "Victor Robles Sencillo y 1 Carrera Impulsada ",
+            "scored": true,
+            "is_primary": true,
+            "ts": 1798417036
+          },
+          {
+            "reference_id": "21849-1-74",
+            "text": "Erik Gonzales al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798417039
+          }
+        ]
+      }
+    ],
+    "plays_summary_by_inning": [
+      {
+        "num": 1,
+        "half": "top",
+        "label": "Alta 1ra",
+        "total_plays": 7,
+        "scoring_plays": 3
+      },
+      {
+        "num": 1,
+        "half": "bottom",
+        "label": "Baja 1ra",
+        "total_plays": 3,
+        "scoring_plays": 0
+      },
+      {
+        "num": 2,
+        "half": "top",
+        "label": "Alta 2da",
+        "total_plays": 3,
+        "scoring_plays": 0
+      },
+      {
+        "num": 2,
+        "half": "bottom",
+        "label": "Baja 2da",
+        "total_plays": 3,
+        "scoring_plays": 0
+      },
+      {
+        "num": 3,
+        "half": "top",
+        "label": "Alta 3ra",
+        "total_plays": 3,
+        "scoring_plays": 0
+      },
+      {
+        "num": 3,
+        "half": "bottom",
+        "label": "Baja 3ra",
+        "total_plays": 4,
+        "scoring_plays": 1
+      },
+      {
+        "num": 4,
+        "half": "top",
+        "label": "Alta 4ta",
+        "total_plays": 4,
+        "scoring_plays": 0
+      },
+      {
+        "num": 4,
+        "half": "bottom",
+        "label": "Baja 4ta",
+        "total_plays": 3,
+        "scoring_plays": 0
+      },
+      {
+        "num": 5,
+        "half": "top",
+        "label": "Alta 5ta",
+        "total_plays": 3,
+        "scoring_plays": 0
+      },
+      {
+        "num": 5,
+        "half": "bottom",
+        "label": "Baja 5ta",
+        "total_plays": 4,
+        "scoring_plays": 0
+      },
+      {
+        "num": 6,
+        "half": "top",
+        "label": "Alta 6ta",
+        "total_plays": 4,
+        "scoring_plays": 0
+      },
+      {
+        "num": 6,
+        "half": "bottom",
+        "label": "Baja 6ta",
+        "total_plays": 4,
+        "scoring_plays": 0
+      },
+      {
+        "num": 7,
+        "half": "top",
+        "label": "Alta 7ma",
+        "total_plays": 6,
+        "scoring_plays": 0
+      },
+      {
+        "num": 7,
+        "half": "bottom",
+        "label": "Baja 7ma",
+        "total_plays": 3,
+        "scoring_plays": 0
+      },
+      {
+        "num": 8,
+        "half": "top",
+        "label": "Alta 8va",
+        "total_plays": 3,
+        "scoring_plays": 0
+      },
+      {
+        "num": 8,
+        "half": "bottom",
+        "label": "Baja 8va",
+        "total_plays": 6,
+        "scoring_plays": 2
+      },
+      {
+        "num": 9,
+        "half": "top",
+        "label": "Alta 9na",
+        "total_plays": 4,
+        "scoring_plays": 0
+      },
+      {
+        "num": 9,
+        "half": "bottom",
+        "label": "Baja 9na",
+        "total_plays": 3,
+        "scoring_plays": 0
+      },
+      {
+        "num": 10,
+        "half": "top",
+        "label": "Alta 10ma",
+        "total_plays": 4,
+        "scoring_plays": 1
+      }
+    ],
     "innings_raw": [
       {
         "num": 1,
-        "part": 1,
-        "is_last": 1,
-        "awayTeamRuns": 0,
+        "part": 2,
+        "is_last": 0,
+        "awayTeamRuns": 3,
         "homeTeamRuns": 0
       },
       {
         "num": 2,
-        "part": 1,
+        "part": 2,
         "is_last": 0,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
       },
       {
         "num": 3,
-        "part": 1,
+        "part": 2,
         "is_last": 0,
         "awayTeamRuns": 0,
-        "homeTeamRuns": 0
+        "homeTeamRuns": 1
       },
       {
         "num": 4,
-        "part": 1,
+        "part": 2,
         "is_last": 0,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
       },
       {
         "num": 5,
-        "part": 1,
+        "part": 2,
         "is_last": 0,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
       },
       {
         "num": 6,
-        "part": 1,
+        "part": 2,
         "is_last": 0,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
       },
       {
         "num": 7,
-        "part": 1,
+        "part": 2,
         "is_last": 0,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
       },
       {
         "num": 8,
-        "part": 1,
+        "part": 2,
+        "is_last": 0,
+        "awayTeamRuns": 0,
+        "homeTeamRuns": 2
+      },
+      {
+        "num": 9,
+        "part": 2,
         "is_last": 0,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
       },
       {
-        "num": 9,
+        "num": 10,
         "part": 1,
-        "is_last": 0,
-        "awayTeamRuns": 0,
+        "is_last": 1,
+        "awayTeamRuns": 1,
         "homeTeamRuns": 0
       }
     ],
@@ -500,15 +1306,15 @@
       {
         "id": 2362,
         "date": "2026-12-27 17:00:00",
-        "status": 1,
-        "roundText": "Alta 1ra",
+        "status": 2,
+        "roundText": "Alta 9na",
         "awayTeam": {
           "id": 3,
           "name": "Aguilas",
           "abbr": "AC",
           "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/f0fb0b8bc2a38afca24fa01fd5f74635.png",
-          "runs": 0,
-          "hits": 0,
+          "runs": 1,
+          "hits": 3,
           "errors": 0,
           "permalink": "/equipo/aguilas-cibaenas"
         },
@@ -517,8 +1323,8 @@
           "name": "Estrellas",
           "abbr": "EO",
           "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/bc83c5669a23ea41ef5f755bfbd50ebd.png",
-          "runs": 0,
-          "hits": 0,
+          "runs": 5,
+          "hits": 9,
           "errors": 0,
           "permalink": "/equipo/estrellas-orientales"
         }
