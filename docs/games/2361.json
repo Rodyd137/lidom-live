@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2361",
-    "scraped_at": "2026-12-28T00:45:16.682Z",
+    "scraped_at": "2026-12-28T00:46:21.120Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,22 +11,22 @@
     "date": "2026-12-27 17:00:00",
     "roundText": "Baja 10ma",
     "currentInningNum": 10,
-    "lastPlayByPlay": "E. Florial Base por Bolas ",
+    "lastPlayByPlay": "Gustavo Nuñez Elevado de Sacrificio Carrera Empujada",
     "counts": {
-      "balls": 0,
+      "balls": 1,
       "strikes": 0,
-      "outs": 1
+      "outs": 2
     },
     "base_state": {
       "battingTeam": "homeTeam",
-      "base": 8
+      "base": 5
     },
     "base_runners": {
       "on1B": true,
       "on2B": true,
-      "on3B": true,
-      "runners": 3,
-      "mask": 8
+      "on3B": false,
+      "runners": 2,
+      "mask": 5
     },
     "betting": {
       "moneyline": {
@@ -174,7 +174,7 @@
         "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/9888ecc384811ab5781b0310ae9401a9.png",
         "permalink": "/equipo/tigres-del-licey",
         "totals": {
-          "R": 3,
+          "R": 4,
           "H": 6,
           "E": 0,
           "H2": 1
@@ -339,7 +339,7 @@
         {
           "num": 10,
           "away": 4,
-          "home": 0
+          "home": 1
         }
       ],
       "extras": true,
@@ -350,7 +350,7 @@
           "E": 2
         },
         "home": {
-          "R": 3,
+          "R": 4,
           "H": 6,
           "E": 0
         }
@@ -437,7 +437,7 @@
           },
           {
             "num": 10,
-            "R": 3
+            "R": 4
           }
         ]
       }
@@ -1157,10 +1157,17 @@
           },
           {
             "reference_id": "21849-2-84",
-            "text": "Gustavo Nuñez al bate",
+            "text": "Gustavo Nuñez Elevado de Sacrificio Carrera Empujada",
+            "scored": true,
+            "is_primary": true,
+            "ts": 1798418757
+          },
+          {
+            "reference_id": "21849-2-85",
+            "text": "Sergio Alcantara al bate",
             "scored": false,
             "is_primary": true,
-            "ts": 1798418487
+            "ts": 1798418765
           }
         ]
       }
@@ -1303,8 +1310,8 @@
         "num": 10,
         "half": "bottom",
         "label": "Baja 10ma",
-        "total_plays": 4,
-        "scoring_plays": 0
+        "total_plays": 5,
+        "scoring_plays": 1
       }
     ],
     "innings_raw": [
@@ -1376,7 +1383,7 @@
         "part": 2,
         "is_last": 1,
         "awayTeamRuns": 4,
-        "homeTeamRuns": 0
+        "homeTeamRuns": 1
       }
     ],
     "siblingGames": [
