@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2361",
-    "scraped_at": "2026-12-28T00:33:32.195Z",
+    "scraped_at": "2026-12-28T00:34:36.438Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -9,24 +9,24 @@
     "season_id": 23,
     "status": 2,
     "date": "2026-12-27 17:00:00",
-    "roundText": "Alta 10ma",
+    "roundText": "Baja 10ma",
     "currentInningNum": 10,
-    "lastPlayByPlay": "Jonathan Guzman Out: Elevado al Primera Base",
+    "lastPlayByPlay": "",
     "counts": {
-      "balls": 1,
-      "strikes": 1,
-      "outs": 3
+      "balls": 0,
+      "strikes": 0,
+      "outs": 0
     },
     "base_state": {
-      "battingTeam": "awayTeam",
-      "base": 6
+      "battingTeam": "homeTeam",
+      "base": 3
     },
     "base_runners": {
-      "on1B": true,
-      "on2B": false,
-      "on3B": true,
-      "runners": 2,
-      "mask": 6
+      "on1B": false,
+      "on2B": true,
+      "on3B": false,
+      "runners": 1,
+      "mask": 3
     },
     "betting": {
       "moneyline": {
@@ -59,7 +59,7 @@
           "H2": 3
         },
         "probables": {
-          "pitcher": "Robinson Martinez",
+          "pitcher": "Juan Mercedes",
           "era": "",
           "record": "",
           "debut": false
@@ -1128,6 +1128,20 @@
             "ts": 1798417927
           }
         ]
+      },
+      {
+        "num": 10,
+        "half": "bottom",
+        "label": "Baja 10ma",
+        "plays": [
+          {
+            "reference_id": "21849-2-80",
+            "text": "Ronny Mauricio al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798418053
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -1263,6 +1277,13 @@
         "label": "Alta 10ma",
         "total_plays": 9,
         "scoring_plays": 4
+      },
+      {
+        "num": 10,
+        "half": "bottom",
+        "label": "Baja 10ma",
+        "total_plays": 1,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
@@ -1331,7 +1352,7 @@
       },
       {
         "num": 10,
-        "part": 1,
+        "part": 2,
         "is_last": 1,
         "awayTeamRuns": 4,
         "homeTeamRuns": 0
