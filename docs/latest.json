@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-28T00:24:45.382Z",
+    "scraped_at": "2026-12-28T00:25:50.729Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -273,7 +273,10 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": "",
+        "gameAlert": {
+          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/62805e34fcdf70fbf980df29eb65c92a.png",
+          "text": "Revisión Jugada"
+        },
         "awayTeam": {
           "id": 4,
           "name": "Leones",
@@ -322,8 +325,8 @@
         "status": 2,
         "date": "2026-12-27 17:00:00",
         "part": 1,
-        "lastPlayByPlay": "Steward Berroa Ponche (K) ",
-        "atBat": "Geraldo Perdomo",
+        "lastPlayByPlay": "Geraldo Perdomo Ponche (K) ",
+        "atBat": "Santiago Espinal",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -367,9 +370,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 2,
-        "outs": 1,
-        "strikes": 2
+        "balls": 0,
+        "outs": 2,
+        "strikes": 0
       }
     ],
     "upcoming": [
@@ -21743,7 +21746,10 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": "",
+        "gameAlert": {
+          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/62805e34fcdf70fbf980df29eb65c92a.png",
+          "text": "Revisión Jugada"
+        },
         "awayTeam": {
           "id": 4,
           "name": "Leones",
@@ -21792,8 +21798,8 @@
         "status": 2,
         "date": "2026-12-27 17:00:00",
         "part": 1,
-        "lastPlayByPlay": "Steward Berroa Ponche (K) ",
-        "atBat": "Geraldo Perdomo",
+        "lastPlayByPlay": "Geraldo Perdomo Ponche (K) ",
+        "atBat": "Santiago Espinal",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -21837,9 +21843,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 2,
-        "outs": 1,
-        "strikes": 2
+        "balls": 0,
+        "outs": 2,
+        "strikes": 0
       }
     ],
     "2026-12-28": [
@@ -25462,11 +25468,11 @@
       "date": "2026-12-27 17:00:00",
       "roundText": "Alta 9na",
       "currentInningNum": 9,
-      "lastPlayByPlay": "Steward Berroa Ponche (K) ",
+      "lastPlayByPlay": "Geraldo Perdomo Ponche (K) ",
       "counts": {
-        "balls": 2,
-        "strikes": 2,
-        "outs": 1
+        "balls": 0,
+        "strikes": 0,
+        "outs": 2
       },
       "base_state": {
         "battingTeam": "awayTeam",
@@ -26497,10 +26503,17 @@
             },
             {
               "reference_id": "21542-1-72",
-              "text": "Geraldo Perdomo al bate",
+              "text": "Geraldo Perdomo Ponche (K) ",
               "scored": false,
               "is_primary": true,
-              "ts": 1798417339
+              "ts": 1798417523
+            },
+            {
+              "reference_id": "21542-1-73",
+              "text": "Santiago Espinal al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1798417540
             }
           ]
         }
@@ -26622,7 +26635,7 @@
           "num": 9,
           "half": "top",
           "label": "Alta 9na",
-          "total_plays": 2,
+          "total_plays": 3,
           "scoring_plays": 0
         }
       ],
