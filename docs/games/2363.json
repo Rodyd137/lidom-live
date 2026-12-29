@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2363",
-    "scraped_at": "2026-12-29T03:19:26.457Z",
+    "scraped_at": "2026-12-29T03:20:33.803Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -9,16 +9,16 @@
     "season_id": 23,
     "status": 2,
     "date": "2026-12-28 19:15:00",
-    "roundText": "Alta 9na",
+    "roundText": "Baja 9na",
     "currentInningNum": 9,
-    "lastPlayByPlay": "Raimel Tapia  Out: Rodado al Primera Base - (Sin Asistencia)",
+    "lastPlayByPlay": "",
     "counts": {
       "balls": 1,
       "strikes": 1,
-      "outs": 3
+      "outs": 0
     },
     "base_state": {
-      "battingTeam": "awayTeam",
+      "battingTeam": "homeTeam",
       "base": 1
     },
     "base_runners": {
@@ -59,7 +59,7 @@
           "H2": 2
         },
         "probables": {
-          "pitcher": "Gregory Santos ",
+          "pitcher": "Luis Garcias",
           "era": "",
           "record": "",
           "debut": false
@@ -1059,6 +1059,20 @@
             "ts": 1798514260
           }
         ]
+      },
+      {
+        "num": 9,
+        "half": "bottom",
+        "label": "Baja 9na",
+        "plays": [
+          {
+            "reference_id": "21551-2-73",
+            "text": "Gregory Polanco al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798514414
+          }
+        ]
       }
     ],
     "plays_summary_by_inning": [
@@ -1173,6 +1187,13 @@
         "label": "Alta 9na",
         "total_plays": 3,
         "scoring_plays": 0
+      },
+      {
+        "num": 9,
+        "half": "bottom",
+        "label": "Baja 9na",
+        "total_plays": 1,
+        "scoring_plays": 0
       }
     ],
     "innings_raw": [
@@ -1234,7 +1255,7 @@
       },
       {
         "num": 9,
-        "part": 1,
+        "part": 2,
         "is_last": 1,
         "awayTeamRuns": 0,
         "homeTeamRuns": 0
@@ -1251,8 +1272,8 @@
           "name": "Tigres",
           "abbr": "TL",
           "logo": "https://s3.amazonaws.com/cdn.baseball-new.com/9888ecc384811ab5781b0310ae9401a9.png",
-          "runs": 5,
-          "hits": 10,
+          "runs": 6,
+          "hits": 11,
           "errors": 3,
           "permalink": "/equipo/tigres-del-licey"
         },
