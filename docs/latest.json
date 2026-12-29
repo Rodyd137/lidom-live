@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-29T01:23:10.520Z",
+    "scraped_at": "2026-12-29T01:24:14.727Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -261,8 +261,8 @@
         "status": 2,
         "date": "2026-12-28 19:15:00",
         "part": 1,
-        "lastPlayByPlay": "Fernando Tatis Jr  Out: Rodado al Receptor - Primera Base",
-        "atBat": "Raimel Tapia",
+        "lastPlayByPlay": "Raimel Tapia Out: Línea al Campo Corto",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -273,10 +273,7 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": {
-          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/874270c2a6112adca2a2af54cd9588c4.png",
-          "text": "Discusión Arbitral"
-        },
+        "gameAlert": "",
         "awayTeam": {
           "id": 7,
           "name": "Estrellas",
@@ -310,7 +307,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 2,
+        "outs": 3,
         "strikes": 0
       },
       {
@@ -326,7 +323,7 @@
         "date": "2026-12-28 19:30:00",
         "part": 2,
         "lastPlayByPlay": "",
-        "atBat": null,
+        "atBat": "Jasson Dominguez",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -370,9 +367,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 1,
         "outs": 0,
-        "strikes": 0
+        "strikes": 1
       }
     ],
     "upcoming": [
@@ -21858,8 +21855,8 @@
         "status": 2,
         "date": "2026-12-28 19:15:00",
         "part": 1,
-        "lastPlayByPlay": "Fernando Tatis Jr  Out: Rodado al Receptor - Primera Base",
-        "atBat": "Raimel Tapia",
+        "lastPlayByPlay": "Raimel Tapia Out: Línea al Campo Corto",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -21870,10 +21867,7 @@
         "adImage": null,
         "adLink": "",
         "banner": "",
-        "gameAlert": {
-          "icon": "https://s3.amazonaws.com/cdn.baseball-new.com/874270c2a6112adca2a2af54cd9588c4.png",
-          "text": "Discusión Arbitral"
-        },
+        "gameAlert": "",
         "awayTeam": {
           "id": 7,
           "name": "Estrellas",
@@ -21907,7 +21901,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 2,
+        "outs": 3,
         "strikes": 0
       },
       {
@@ -21923,7 +21917,7 @@
         "date": "2026-12-28 19:30:00",
         "part": 2,
         "lastPlayByPlay": "",
-        "atBat": null,
+        "atBat": "Jasson Dominguez",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -21967,9 +21961,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 0,
+        "balls": 1,
         "outs": 0,
-        "strikes": 0
+        "strikes": 1
       }
     ],
     "2026-12-29": [
@@ -24074,11 +24068,11 @@
       "date": "2026-12-28 19:15:00",
       "roundText": "Alta 6ta",
       "currentInningNum": 6,
-      "lastPlayByPlay": "Fernando Tatis Jr  Out: Rodado al Receptor - Primera Base",
+      "lastPlayByPlay": "Raimel Tapia Out: Línea al Campo Corto",
       "counts": {
         "balls": 0,
         "strikes": 0,
-        "outs": 2
+        "outs": 3
       },
       "base_state": {
         "battingTeam": "awayTeam",
@@ -24927,10 +24921,10 @@
             },
             {
               "reference_id": "21548-1-51",
-              "text": "Raimel Tapia al bate",
+              "text": "Raimel Tapia Out: Línea al Campo Corto",
               "scored": false,
               "is_primary": true,
-              "ts": 1798507335
+              "ts": 1798507408
             }
           ]
         }
@@ -25176,8 +25170,8 @@
       "currentInningNum": 4,
       "lastPlayByPlay": "",
       "counts": {
-        "balls": 0,
-        "strikes": 0,
+        "balls": 1,
+        "strikes": 1,
         "outs": 0
       },
       "base_state": {
@@ -25921,6 +25915,20 @@
               "ts": 1798507274
             }
           ]
+        },
+        {
+          "num": 4,
+          "half": "bottom",
+          "label": "Baja 4ta",
+          "plays": [
+            {
+              "reference_id": "21555-2-38",
+              "text": "Jasson Dominguez al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1798507438
+            }
+          ]
         }
       ],
       "plays_summary_by_inning": [
@@ -25971,6 +25979,13 @@
           "half": "top",
           "label": "Alta 4ta",
           "total_plays": 3,
+          "scoring_plays": 0
+        },
+        {
+          "num": 4,
+          "half": "bottom",
+          "label": "Baja 4ta",
+          "total_plays": 1,
           "scoring_plays": 0
         }
       ],
