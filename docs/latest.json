@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-29T01:21:01.373Z",
+    "scraped_at": "2026-12-29T01:22:05.946Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -257,12 +257,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 3,
         "status": 2,
         "date": "2026-12-28 19:15:00",
         "part": 1,
-        "lastPlayByPlay": "Jorge Mateo Ponche (K) ",
-        "atBat": "Ronny Simon",
+        "lastPlayByPlay": "Ronny Simon Base por Bolas ",
+        "atBat": "Fernando Tatis Jr",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -306,9 +306,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 3,
-        "outs": 1,
-        "strikes": 1
+        "balls": 0,
+        "outs": 2,
+        "strikes": 0
       },
       {
         "id": 2364,
@@ -321,16 +321,16 @@
         "base": 1,
         "status": 2,
         "date": "2026-12-28 19:30:00",
-        "part": 1,
-        "lastPlayByPlay": "Ronny Mauricio Ponche (K) ",
-        "atBat": "Bryan Lavastida",
+        "part": 2,
+        "lastPlayByPlay": "",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
         "savingPitcher": null,
-        "roundText": "Alta 4ta",
+        "roundText": "Baja 4ta",
         "currentInningNum": 4,
-        "battingTeam": "awayTeam",
+        "battingTeam": "homeTeam",
         "adImage": null,
         "adLink": "",
         "banner": "",
@@ -367,9 +367,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 2,
-        "outs": 2,
-        "strikes": 2
+        "balls": 0,
+        "outs": 0,
+        "strikes": 0
       }
     ],
     "upcoming": [
@@ -21851,12 +21851,12 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 1,
+        "base": 3,
         "status": 2,
         "date": "2026-12-28 19:15:00",
         "part": 1,
-        "lastPlayByPlay": "Jorge Mateo Ponche (K) ",
-        "atBat": "Ronny Simon",
+        "lastPlayByPlay": "Ronny Simon Base por Bolas ",
+        "atBat": "Fernando Tatis Jr",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
@@ -21900,9 +21900,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 3,
-        "outs": 1,
-        "strikes": 1
+        "balls": 0,
+        "outs": 2,
+        "strikes": 0
       },
       {
         "id": 2364,
@@ -21915,16 +21915,16 @@
         "base": 1,
         "status": 2,
         "date": "2026-12-28 19:30:00",
-        "part": 1,
-        "lastPlayByPlay": "Ronny Mauricio Ponche (K) ",
-        "atBat": "Bryan Lavastida",
+        "part": 2,
+        "lastPlayByPlay": "",
+        "atBat": null,
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
         "savingPitcher": null,
-        "roundText": "Alta 4ta",
+        "roundText": "Baja 4ta",
         "currentInningNum": 4,
-        "battingTeam": "awayTeam",
+        "battingTeam": "homeTeam",
         "adImage": null,
         "adLink": "",
         "banner": "",
@@ -21961,9 +21961,9 @@
           "debut": 0,
           "record": ""
         },
-        "balls": 2,
-        "outs": 2,
-        "strikes": 2
+        "balls": 0,
+        "outs": 0,
+        "strikes": 0
       }
     ],
     "2026-12-29": [
@@ -24068,22 +24068,22 @@
       "date": "2026-12-28 19:15:00",
       "roundText": "Alta 6ta",
       "currentInningNum": 6,
-      "lastPlayByPlay": "Jorge Mateo Ponche (K) ",
+      "lastPlayByPlay": "Ronny Simon Base por Bolas ",
       "counts": {
-        "balls": 3,
-        "strikes": 1,
-        "outs": 1
+        "balls": 0,
+        "strikes": 0,
+        "outs": 2
       },
       "base_state": {
         "battingTeam": "awayTeam",
-        "base": 1
+        "base": 3
       },
       "base_runners": {
         "on1B": false,
-        "on2B": false,
+        "on2B": true,
         "on3B": false,
-        "runners": 0,
-        "mask": 1
+        "runners": 1,
+        "mask": 3
       },
       "betting": {
         "moneyline": {
@@ -24907,10 +24907,17 @@
             },
             {
               "reference_id": "21548-1-49",
-              "text": "Ronny Simon al bate",
+              "text": "Ronny Simon Base por Bolas ",
               "scored": false,
               "is_primary": true,
-              "ts": 1798507105
+              "ts": 1798507269
+            },
+            {
+              "reference_id": "21548-1-50",
+              "text": "Fernando Tatis Jr al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1798507271
             }
           ]
         }
@@ -24990,7 +24997,7 @@
           "num": 6,
           "half": "top",
           "label": "Alta 6ta",
-          "total_plays": 3,
+          "total_plays": 4,
           "scoring_plays": 1
         }
       ],
@@ -25064,7 +25071,7 @@
           "id": 2364,
           "date": "2026-12-28 19:30:00",
           "status": 2,
-          "roundText": "Alta 4ta",
+          "roundText": "Baja 4ta",
           "awayTeam": {
             "id": 1,
             "name": "Tigres",
@@ -25152,16 +25159,16 @@
       "season_id": 23,
       "status": 2,
       "date": "2026-12-28 19:30:00",
-      "roundText": "Alta 4ta",
+      "roundText": "Baja 4ta",
       "currentInningNum": 4,
-      "lastPlayByPlay": "Ronny Mauricio Ponche (K) ",
+      "lastPlayByPlay": "",
       "counts": {
-        "balls": 2,
-        "strikes": 2,
-        "outs": 2
+        "balls": 0,
+        "strikes": 0,
+        "outs": 0
       },
       "base_state": {
-        "battingTeam": "awayTeam",
+        "battingTeam": "homeTeam",
         "base": 1
       },
       "base_runners": {
@@ -25895,10 +25902,10 @@
             },
             {
               "reference_id": "21555-1-37",
-              "text": "Bryan Lavastida al bate",
+              "text": "Bryan Lavastida  Out: Rodado al Campo Corto - Primera Base",
               "scored": false,
               "is_primary": true,
-              "ts": 1798507139
+              "ts": 1798507274
             }
           ]
         }
@@ -25978,7 +25985,7 @@
         },
         {
           "num": 4,
-          "part": 1,
+          "part": 2,
           "is_last": 1,
           "awayTeamRuns": 0,
           "homeTeamRuns": 0
