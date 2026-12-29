@@ -1,7 +1,7 @@
 {
   "source": {
     "url": "https://pelotainvernal.com/2363",
-    "scraped_at": "2026-12-29T01:17:48.194Z",
+    "scraped_at": "2026-12-29T01:18:54.651Z",
     "tz": "America/Santo_Domingo"
   },
   "game": {
@@ -11,11 +11,11 @@
     "date": "2026-12-28 19:15:00",
     "roundText": "Alta 6ta",
     "currentInningNum": 6,
-    "lastPlayByPlay": "",
+    "lastPlayByPlay": "Jorge Mateo Ponche (K) ",
     "counts": {
-      "balls": 0,
-      "strikes": 0,
-      "outs": 0
+      "balls": 1,
+      "strikes": 2,
+      "outs": 1
     },
     "base_state": {
       "battingTeam": "awayTeam",
@@ -836,10 +836,24 @@
         "plays": [
           {
             "reference_id": "21548-1-47",
-            "text": "Leonardo Bernal  al bate",
+            "text": "Leonardo Bernal  Cuadrangular! ",
+            "scored": true,
+            "is_primary": true,
+            "ts": 1798507065
+          },
+          {
+            "reference_id": "21548-1-48",
+            "text": "Jorge Mateo Ponche (K) ",
             "scored": false,
             "is_primary": true,
-            "ts": 1798507047
+            "ts": 1798507103
+          },
+          {
+            "reference_id": "21548-1-49",
+            "text": "Ronny Simon al bate",
+            "scored": false,
+            "is_primary": true,
+            "ts": 1798507105
           }
         ]
       }
@@ -919,8 +933,8 @@
         "num": 6,
         "half": "top",
         "label": "Alta 6ta",
-        "total_plays": 1,
-        "scoring_plays": 0
+        "total_plays": 3,
+        "scoring_plays": 1
       }
     ],
     "innings_raw": [
