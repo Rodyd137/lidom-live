@@ -1,7 +1,7 @@
 {
   "source": {
     "homepage": "https://pelotainvernal.com/",
-    "scraped_at": "2026-12-30T03:03:43.455Z",
+    "scraped_at": "2026-12-30T03:04:46.935Z",
     "tz": "America/Santo_Domingo"
   },
   "league": {
@@ -318,19 +318,19 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 2,
+        "base": 1,
         "status": 2,
         "date": "2026-12-29 19:30:00",
-        "part": 2,
-        "lastPlayByPlay": "Marco Luciano   Out: Rodado al Tercera Base - Segunda Base - Primera Base - Doble Play!",
-        "atBat": null,
+        "part": 1,
+        "lastPlayByPlay": "",
+        "atBat": "C. Adames",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
         "savingPitcher": null,
-        "roundText": "Baja 8va",
-        "currentInningNum": 8,
-        "battingTeam": "homeTeam",
+        "roundText": "Alta 9na",
+        "currentInningNum": 9,
+        "battingTeam": "awayTeam",
         "adImage": null,
         "adLink": "",
         "banner": "",
@@ -368,7 +368,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 3,
+        "outs": 0,
         "strikes": 0
       }
     ],
@@ -21914,19 +21914,19 @@
         "handicap_g": null,
         "handicap_h": null,
         "over_under": null,
-        "base": 2,
+        "base": 1,
         "status": 2,
         "date": "2026-12-29 19:30:00",
-        "part": 2,
-        "lastPlayByPlay": "Marco Luciano   Out: Rodado al Tercera Base - Segunda Base - Primera Base - Doble Play!",
-        "atBat": null,
+        "part": 1,
+        "lastPlayByPlay": "",
+        "atBat": "C. Adames",
         "comment": "",
         "winningPitcher": null,
         "losingPitcher": null,
         "savingPitcher": null,
-        "roundText": "Baja 8va",
-        "currentInningNum": 8,
-        "battingTeam": "homeTeam",
+        "roundText": "Alta 9na",
+        "currentInningNum": 9,
+        "battingTeam": "awayTeam",
         "adImage": null,
         "adLink": "",
         "banner": "",
@@ -21964,7 +21964,7 @@
           "record": ""
         },
         "balls": 0,
-        "outs": 3,
+        "outs": 0,
         "strikes": 0
       }
     ],
@@ -25203,7 +25203,7 @@
           "id": 2366,
           "date": "2026-12-29 19:30:00",
           "status": 2,
-          "roundText": "Baja 8va",
+          "roundText": "Alta 9na",
           "awayTeam": {
             "id": 1,
             "name": "Tigres",
@@ -25291,24 +25291,24 @@
       "season_id": 23,
       "status": 2,
       "date": "2026-12-29 19:30:00",
-      "roundText": "Baja 8va",
-      "currentInningNum": 8,
-      "lastPlayByPlay": "Marco Luciano   Out: Rodado al Tercera Base - Segunda Base - Primera Base - Doble Play!",
+      "roundText": "Alta 9na",
+      "currentInningNum": 9,
+      "lastPlayByPlay": "",
       "counts": {
         "balls": 0,
         "strikes": 0,
-        "outs": 3
+        "outs": 0
       },
       "base_state": {
-        "battingTeam": "homeTeam",
-        "base": 2
+        "battingTeam": "awayTeam",
+        "base": 1
       },
       "base_runners": {
-        "on1B": true,
+        "on1B": false,
         "on2B": false,
         "on3B": false,
-        "runners": 1,
-        "mask": 2
+        "runners": 0,
+        "mask": 1
       },
       "betting": {
         "moneyline": {
@@ -26355,6 +26355,20 @@
               "ts": 1798599638
             }
           ]
+        },
+        {
+          "num": 9,
+          "half": "top",
+          "label": "Alta 9na",
+          "plays": [
+            {
+              "reference_id": "21578-1-76",
+              "text": "C. Adames al bate",
+              "scored": false,
+              "is_primary": true,
+              "ts": 1798599848
+            }
+          ]
         }
       ],
       "plays_summary_by_inning": [
@@ -26469,6 +26483,13 @@
           "label": "Baja 8va",
           "total_plays": 3,
           "scoring_plays": 0
+        },
+        {
+          "num": 9,
+          "half": "top",
+          "label": "Alta 9na",
+          "total_plays": 1,
+          "scoring_plays": 0
         }
       ],
       "innings_raw": [
@@ -26524,14 +26545,14 @@
         {
           "num": 8,
           "part": 2,
-          "is_last": 1,
+          "is_last": 0,
           "awayTeamRuns": 0,
           "homeTeamRuns": 0
         },
         {
           "num": 9,
           "part": 1,
-          "is_last": 0,
+          "is_last": 1,
           "awayTeamRuns": 0,
           "homeTeamRuns": 0
         }
